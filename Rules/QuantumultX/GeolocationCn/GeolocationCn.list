@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
 # HOST: 14
-# HOST-SUFFIX: 8125
+# HOST-SUFFIX: 8123
 # URL-REGEX: 3
-# TOTAL: 8142
+# TOTAL: 8140
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -5742,8 +5742,6 @@ HOST-SUFFIX,qwdjapp.com,GeolocationCn
 HOST-SUFFIX,qweather.com,GeolocationCn
 HOST-SUFFIX,qweather.net,GeolocationCn
 HOST-SUFFIX,qweatherapi.com,GeolocationCn
-HOST-SUFFIX,qwen.ai,GeolocationCn
-HOST-SUFFIX,qwenlm.ai,GeolocationCn
 HOST-SUFFIX,qwps.cn,GeolocationCn
 HOST-SUFFIX,qy.net,GeolocationCn
 HOST-SUFFIX,qyer.com,GeolocationCn

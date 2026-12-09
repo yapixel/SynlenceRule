@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
-# DOMAIN: 137
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
+# DOMAIN: 139
 # DOMAIN-SUFFIX: 24097
-# TOTAL: 24234
+# TOTAL: 24236
 # SOURCES: dlc
 
 payload:
@@ -67,10 +67,10 @@ payload:
   - 'medone-education.thieme.com'
   - 'muse.jhu.edu'
   - 'nbbb1bb7.pmhcjk.com'
-  - 'ntp-c.colorado.edu'
   - 'ntp.aliyun.com'
   - 'ntp.tencent.com'
   - 'ntp.time.nl'
+  - 'ntp.ufe.cz'
   - 'ntp0.ntp-servers.net'
   - 'ntp1.aliyun.com'
   - 'ntp1.ntp-servers.net'
@@ -128,13 +128,15 @@ payload:
   - 'rsshub2.asailor.org'
   - 'sa78gs.wpc.edgecastcdn.net'
   - 'sni1dcb6gl.wpc.edgecastcdn.net'
+  - 'stdtime.gov.hk'
   - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'
   - 'supercell.helpshift.com'
+  - 'time.chu.nrc.ca'
+  - 'time.hko.hk'
+  - 'time.nrc.ca'
+  - 'time.smg.gov.mo'
+  - 'time.ufe.cz'
   - 'ubisoft.siteintercept.qualtrics.com'
-  - 'ut1-time.colorado.edu'
-  - 'utcnist.colorado.edu'
-  - 'utcnist2.colorado.edu'
-  - 'utcnist3.colorado.edu'
   - 'vsmarketplacebadge.apphb.com'
   - 'widgets.stripst.com'
   - 'wrds-www.wharton.upenn.edu'
@@ -15858,7 +15860,6 @@ payload:
   - '+.ntp.t.ring.gr.jp'
   - '+.ntp.tohoku.ac.jp'
   - '+.ntp.tut.ac.jp'
-  - '+.ntp.ufe.cz'
   - '+.ntp0.ring.gr.jp'
   - '+.ntp1.jst.mfeed.ad.jp'
   - '+.ntp1.plala.or.jp'
@@ -17892,6 +17893,8 @@ payload:
   - '+.qwant.fr'
   - '+.qwant.it'
   - '+.qwapi.com'
+  - '+.qwen.ai'
+  - '+.qwenlm.ai'
   - '+.qysg.cc'
   - '+.qysg7.buzz'
   - '+.qysg8.buzz'
@@ -20705,7 +20708,6 @@ payload:
   - '+.tiltbrush.com'
   - '+.time-messenger.ru'
   - '+.time.gov'
-  - '+.time.nrc.ca'
   - '+.timefxapp.com'
   - '+.timelinestoryteller.com'
   - '+.timerbank.ru'

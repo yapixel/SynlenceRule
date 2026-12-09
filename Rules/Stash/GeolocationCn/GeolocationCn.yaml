@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8125
-# TOTAL: 8139
+# DOMAIN-SUFFIX: 8123
+# TOTAL: 8137
 # SOURCES: dlc
 
 payload:
@@ -5742,8 +5742,6 @@ payload:
   - DOMAIN-SUFFIX,qweather.com
   - DOMAIN-SUFFIX,qweather.net
   - DOMAIN-SUFFIX,qweatherapi.com
-  - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qwps.cn
   - DOMAIN-SUFFIX,qy.net
   - DOMAIN-SUFFIX,qyer.com

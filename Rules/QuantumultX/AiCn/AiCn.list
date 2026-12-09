@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-30
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
 # HOST: 2
-# HOST-SUFFIX: 131
-# TOTAL: 133
+# HOST-SUFFIX: 129
+# TOTAL: 131
 # SOURCES: dlc
 
 HOST,ai.zhaomi.cn,AiCn
@@ -103,8 +103,6 @@ HOST-SUFFIX,pixeldance.com,AiCn
 HOST-SUFFIX,qianwen.aliyun.com,AiCn
 HOST-SUFFIX,qianwen.com,AiCn
 HOST-SUFFIX,qianwenai.com,AiCn
-HOST-SUFFIX,qwen.ai,AiCn
-HOST-SUFFIX,qwenlm.ai,AiCn
 HOST-SUFFIX,rwkv.cn,AiCn
 HOST-SUFFIX,rwkv.com,AiCn
 HOST-SUFFIX,safeskill.cn,AiCn

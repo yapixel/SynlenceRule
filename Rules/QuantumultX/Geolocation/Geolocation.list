@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
-# HOST: 137
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
+# HOST: 139
 # HOST-SUFFIX: 24097
 # URL-REGEX: 158
-# TOTAL: 24392
+# TOTAL: 24394
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -67,10 +67,10 @@ HOST,lv.queniujq.cn,Geolocation
 HOST,medone-education.thieme.com,Geolocation
 HOST,muse.jhu.edu,Geolocation
 HOST,nbbb1bb7.pmhcjk.com,Geolocation
-HOST,ntp-c.colorado.edu,Geolocation
 HOST,ntp.aliyun.com,Geolocation
 HOST,ntp.tencent.com,Geolocation
 HOST,ntp.time.nl,Geolocation
+HOST,ntp.ufe.cz,Geolocation
 HOST,ntp0.ntp-servers.net,Geolocation
 HOST,ntp1.aliyun.com,Geolocation
 HOST,ntp1.ntp-servers.net,Geolocation
@@ -128,13 +128,15 @@ HOST,rsshub.woodland.cafe,Geolocation
 HOST,rsshub2.asailor.org,Geolocation
 HOST,sa78gs.wpc.edgecastcdn.net,Geolocation
 HOST,sni1dcb6gl.wpc.edgecastcdn.net,Geolocation
+HOST,stdtime.gov.hk,Geolocation
 HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,Geolocation
 HOST,supercell.helpshift.com,Geolocation
+HOST,time.chu.nrc.ca,Geolocation
+HOST,time.hko.hk,Geolocation
+HOST,time.nrc.ca,Geolocation
+HOST,time.smg.gov.mo,Geolocation
+HOST,time.ufe.cz,Geolocation
 HOST,ubisoft.siteintercept.qualtrics.com,Geolocation
-HOST,ut1-time.colorado.edu,Geolocation
-HOST,utcnist.colorado.edu,Geolocation
-HOST,utcnist2.colorado.edu,Geolocation
-HOST,utcnist3.colorado.edu,Geolocation
 HOST,vsmarketplacebadge.apphb.com,Geolocation
 HOST,widgets.stripst.com,Geolocation
 HOST,wrds-www.wharton.upenn.edu,Geolocation
@@ -15858,7 +15860,6 @@ HOST-SUFFIX,ntp.se,Geolocation
 HOST-SUFFIX,ntp.t.ring.gr.jp,Geolocation
 HOST-SUFFIX,ntp.tohoku.ac.jp,Geolocation
 HOST-SUFFIX,ntp.tut.ac.jp,Geolocation
-HOST-SUFFIX,ntp.ufe.cz,Geolocation
 HOST-SUFFIX,ntp0.ring.gr.jp,Geolocation
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,Geolocation
 HOST-SUFFIX,ntp1.plala.or.jp,Geolocation
@@ -17892,6 +17893,8 @@ HOST-SUFFIX,qwant.de,Geolocation
 HOST-SUFFIX,qwant.fr,Geolocation
 HOST-SUFFIX,qwant.it,Geolocation
 HOST-SUFFIX,qwapi.com,Geolocation
+HOST-SUFFIX,qwen.ai,Geolocation
+HOST-SUFFIX,qwenlm.ai,Geolocation
 HOST-SUFFIX,qysg.cc,Geolocation
 HOST-SUFFIX,qysg7.buzz,Geolocation
 HOST-SUFFIX,qysg8.buzz,Geolocation
@@ -20705,7 +20708,6 @@ HOST-SUFFIX,tildacdn.net,Geolocation
 HOST-SUFFIX,tiltbrush.com,Geolocation
 HOST-SUFFIX,time-messenger.ru,Geolocation
 HOST-SUFFIX,time.gov,Geolocation
-HOST-SUFFIX,time.nrc.ca,Geolocation
 HOST-SUFFIX,timefxapp.com,Geolocation
 HOST-SUFFIX,timelinestoryteller.com,Geolocation
 HOST-SUFFIX,timerbank.ru,Geolocation

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-30
+# UPDATED: 2026-12-09
+# UPSTREAM: 2026-12-09
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 131
-# TOTAL: 133
+# DOMAIN-SUFFIX: 129
+# TOTAL: 131
 # SOURCES: dlc
 
 domain_set:
@@ -105,8 +105,6 @@ domain_suffix_set:
   - qianwen.aliyun.com
   - qianwen.com
   - qianwenai.com
-  - qwen.ai
-  - qwenlm.ai
   - rwkv.cn
   - rwkv.com
   - safeskill.cn

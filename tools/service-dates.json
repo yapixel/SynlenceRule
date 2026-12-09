@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "801992aaa91d7655",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "09624ab485fdf83f",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -330,9 +330,9 @@
   "upstream": "2026-10-27"
  },
  "AiCn": {
-  "rules_hash": "4e114710247d5dba",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-30"
+  "rules_hash": "d844ef0092fd8863",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "AiQiCha": {
   "rules_hash": "f1507b6b30e3a0f1",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "400733c57abb6fdc",
-  "updated": "2026-12-07",
-  "upstream": "2026-12-07"
+  "rules_hash": "3aee473c2804a292",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "9757fe860c107e55",
-  "updated": "2026-12-07",
-  "upstream": "2026-12-07"
+  "rules_hash": "a2d274ebdbf97646",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "769d9b4351c01e03",
-  "updated": "2026-12-07",
-  "upstream": "2026-12-07"
+  "rules_hash": "4c1db1ba22c10167",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "1411f383a054a950",
-  "updated": "2026-12-07",
-  "upstream": "2026-12-07"
+  "rules_hash": "235ba8ab0801956e",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "e7dd08d3ccd22c11",
-  "updated": "2026-12-07",
-  "upstream": "2026-12-07"
+  "rules_hash": "898fc9551a5590d5",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "72282ca33671a487",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "e39c23773af177d7",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "GeolocationCn": {
-  "rules_hash": "e6028a772823ff60",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "7e3267bb878b5acb",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -5695,9 +5695,9 @@
   "upstream": "2026-10-27"
  },
  "Ntp": {
-  "rules_hash": "480496c0fad64350",
-  "updated": "2026-12-01",
-  "upstream": "2026-04-09"
+  "rules_hash": "ce3293242b1dda24",
+  "updated": "2026-12-09",
+  "upstream": "2026-12-09"
  },
  "NtpCn": {
   "rules_hash": "21cfbef0f671233d",

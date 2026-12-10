@@ -2,14 +2,14 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-06
-# UPSTREAM: 2026-12-06
-# DOMAIN: 98
+# UPDATED: 2026-12-10
+# UPSTREAM: 2026-12-10
+# DOMAIN: 100
 # DOMAIN-KEYWORD: 22
 # DOMAIN-SUFFIX: 29114
 # IP-CIDR: 96
 # IP-CIDR6: 4
-# TOTAL: 29334
+# TOTAL: 29336
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,1password.drift.click
@@ -58,8 +58,8 @@ DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
 DOMAIN,nbbb1bb7.pmhcjk.com
-DOMAIN,ntp-c.colorado.edu
 DOMAIN,ntp.time.nl
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN,ntp1.ntp-servers.net
 DOMAIN,ntp1.time.nl
@@ -96,12 +96,14 @@ DOMAIN,rsshub.rssforever.com
 DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
+DOMAIN,stdtime.gov.hk
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+DOMAIN,time.chu.nrc.ca
+DOMAIN,time.hko.hk
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,ubisoft.siteintercept.qualtrics.com
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,widgets.stripst.com
 DOMAIN,wrds-www.wharton.upenn.edu
@@ -18763,7 +18765,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -21181,6 +21182,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qx.net
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qysg.cc
@@ -24790,7 +24793,6 @@ DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timeinc.net
 DOMAIN-SUFFIX,timelinestoryteller.com

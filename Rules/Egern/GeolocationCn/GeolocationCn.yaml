@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-09
-# UPSTREAM: 2026-12-09
+# UPDATED: 2026-12-10
+# UPSTREAM: 2026-12-10
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8123
+# DOMAIN-SUFFIX: 8124
 # URL-REGEX: 3
-# TOTAL: 8140
+# TOTAL: 8141
 # SOURCES: dlc
 
 domain_set:
@@ -5655,6 +5655,7 @@ domain_suffix_set:
   - qingstor.com
   - qingting.fm
   - qingtingai.net
+  - qingtingfm.com
   - qingtingtrip.com
   - qingzhouip.com
   - qiniu.com

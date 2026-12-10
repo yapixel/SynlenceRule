@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-10
+# UPSTREAM: 2026-12-10
 # HOST: 12
-# HOST-SUFFIX: 876
+# HOST-SUFFIX: 877
 # URL-REGEX: 1
-# TOTAL: 889
+# TOTAL: 890
 # SOURCES: dlc
 
 HOST,ads3-normal-hl.zijieapi.com,EntertainmentCn
@@ -668,6 +668,7 @@ HOST-SUFFIX,qidian.com,EntertainmentCn
 HOST-SUFFIX,qimao.com,EntertainmentCn
 HOST-SUFFIX,qingque.cn,EntertainmentCn
 HOST-SUFFIX,qingting.fm,EntertainmentCn
+HOST-SUFFIX,qingtingfm.com,EntertainmentCn
 HOST-SUFFIX,qishui.cn,EntertainmentCn
 HOST-SUFFIX,qishui.com,EntertainmentCn
 HOST-SUFFIX,qishui.com.cn,EntertainmentCn

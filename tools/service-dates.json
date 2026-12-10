@@ -2595,9 +2595,9 @@
   "upstream": "2026-10-22"
  },
  "EntertainmentCn": {
-  "rules_hash": "8e9bffa4f956e0ab",
-  "updated": "2026-12-02",
-  "upstream": "2026-12-01"
+  "rules_hash": "7a7a3cb7c8cc044a",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "EntertainmentRu": {
   "rules_hash": "6f3eb63233f65b9f",
@@ -3180,9 +3180,9 @@
   "upstream": "2026-12-09"
  },
  "GeolocationCn": {
-  "rules_hash": "7e3267bb878b5acb",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "f6b429254fb10c5b",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -6290,9 +6290,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "88e0a5abdf50ece2",
-  "updated": "2026-12-06",
-  "upstream": "2026-12-06"
+  "rules_hash": "6f82217ffbb43ae6",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "ProxyGFWlist": {
   "rules_hash": "72b17b8def657a61",
@@ -6390,9 +6390,9 @@
   "upstream": "2026-10-27"
  },
  "Qingtingfm": {
-  "rules_hash": "a7f324b314a2d4fd",
-  "updated": "2026-12-01",
-  "upstream": "2024-03-24"
+  "rules_hash": "d8b49c2f5d296432",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "Qiniu": {
   "rules_hash": "885e27d35e52940d",

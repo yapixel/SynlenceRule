@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-09
-# UPSTREAM: 2026-12-09
+# UPDATED: 2026-12-10
+# UPSTREAM: 2026-12-10
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8123
-# TOTAL: 8137
+# DOMAIN-SUFFIX: 8124
+# TOTAL: 8138
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -5652,6 +5652,7 @@ DOMAIN-SUFFIX,qingsongchou.com
 DOMAIN-SUFFIX,qingstor.com
 DOMAIN-SUFFIX,qingting.fm
 DOMAIN-SUFFIX,qingtingai.net
+DOMAIN-SUFFIX,qingtingfm.com
 DOMAIN-SUFFIX,qingtingtrip.com
 DOMAIN-SUFFIX,qingzhouip.com
 DOMAIN-SUFFIX,qiniu.com

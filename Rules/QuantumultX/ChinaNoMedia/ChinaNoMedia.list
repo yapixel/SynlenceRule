@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-09
-# UPSTREAM: 2026-12-09
-# HOST: 309
+# UPDATED: 2026-12-11
+# UPSTREAM: 2026-12-11
+# HOST: 312
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108688
+# HOST-SUFFIX: 108618
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 109048
+# TOTAL: 108981
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 HOST,2mdn-cn.net,ChinaNoMedia
@@ -89,6 +89,7 @@ HOST,cn-smp-paymentservices.apple.com,ChinaNoMedia
 HOST,cn.download.nvidia.com,ChinaNoMedia
 HOST,cn.widevine.com,ChinaNoMedia
 HOST,cn.windowssearch.com,ChinaNoMedia
+HOST,collaborateppe.download.prss.microsoft.com,ChinaNoMedia
 HOST,communities.apple.com,ChinaNoMedia
 HOST,configuration.apple.com,ChinaNoMedia
 HOST,configuration.ls.apple.com,ChinaNoMedia
@@ -209,6 +210,7 @@ HOST,mensura.cdn-apple.com,ChinaNoMedia
 HOST,mesu.apple.com,ChinaNoMedia
 HOST,misc-assets.itunes.apple.com,ChinaNoMedia
 HOST,ml.cdn-apple.com,ChinaNoMedia
+HOST,msdn.download.prss.microsoft.com,ChinaNoMedia
 HOST,music.apple.com,ChinaNoMedia
 HOST,musicstatus.itunes.apple.com,ChinaNoMedia
 HOST,musicstatus.music.apple.com,ChinaNoMedia
@@ -287,6 +289,7 @@ HOST,storeedgefd.dsx.mp.microsoft.com,ChinaNoMedia
 HOST,streamingaudio.itunes.apple.com,ChinaNoMedia
 HOST,su.itunes.apple.com,ChinaNoMedia
 HOST,support.apple.com,ChinaNoMedia
+HOST,surface.download.prss.microsoft.com,ChinaNoMedia
 HOST,swallow.apple.com,ChinaNoMedia
 HOST,swcatalog.apple.com,ChinaNoMedia
 HOST,swcdn.apple.com,ChinaNoMedia
@@ -606,7 +609,6 @@ HOST-SUFFIX,027chx.com,ChinaNoMedia
 HOST-SUFFIX,027cloud.com,ChinaNoMedia
 HOST-SUFFIX,027dir.com,ChinaNoMedia
 HOST-SUFFIX,027eat.com,ChinaNoMedia
-HOST-SUFFIX,027hpedu.com,ChinaNoMedia
 HOST-SUFFIX,027hpit.com,ChinaNoMedia
 HOST-SUFFIX,027htxt.com,ChinaNoMedia
 HOST-SUFFIX,027hxzy.com,ChinaNoMedia
@@ -1315,7 +1317,6 @@ HOST-SUFFIX,1000fun.com,ChinaNoMedia
 HOST-SUFFIX,1000my.com,ChinaNoMedia
 HOST-SUFFIX,1000phone.com,ChinaNoMedia
 HOST-SUFFIX,1000phone.net,ChinaNoMedia
-HOST-SUFFIX,1000plan.org,ChinaNoMedia
 HOST-SUFFIX,1000qm.vip,ChinaNoMedia
 HOST-SUFFIX,1000qs.com,ChinaNoMedia
 HOST-SUFFIX,1000su.com,ChinaNoMedia
@@ -3683,7 +3684,6 @@ HOST-SUFFIX,3500.com,ChinaNoMedia
 HOST-SUFFIX,350200.com,ChinaNoMedia
 HOST-SUFFIX,3503.com,ChinaNoMedia
 HOST-SUFFIX,35091.cc,ChinaNoMedia
-HOST-SUFFIX,350abc.net,ChinaNoMedia
 HOST-SUFFIX,350c.com,ChinaNoMedia
 HOST-SUFFIX,3516w.com,ChinaNoMedia
 HOST-SUFFIX,35195.vip,ChinaNoMedia
@@ -5166,7 +5166,6 @@ HOST-SUFFIX,51lingji.com,ChinaNoMedia
 HOST-SUFFIX,51link.com,ChinaNoMedia
 HOST-SUFFIX,51liucheng.com,ChinaNoMedia
 HOST-SUFFIX,51losangeles.com,ChinaNoMedia
-HOST-SUFFIX,51lxrc.com,ChinaNoMedia
 HOST-SUFFIX,51lzr.com,ChinaNoMedia
 HOST-SUFFIX,51mag.com,ChinaNoMedia
 HOST-SUFFIX,51maiquan.com,ChinaNoMedia
@@ -5447,7 +5446,6 @@ HOST-SUFFIX,51zywl.com,ChinaNoMedia
 HOST-SUFFIX,51zyzy.com,ChinaNoMedia
 HOST-SUFFIX,51zzyjs.com,ChinaNoMedia
 HOST-SUFFIX,52-ic.com,ChinaNoMedia
-HOST-SUFFIX,52.vip,ChinaNoMedia
 HOST-SUFFIX,520.com,ChinaNoMedia
 HOST-SUFFIX,520.net,ChinaNoMedia
 HOST-SUFFIX,520.skin,ChinaNoMedia
@@ -7423,7 +7421,6 @@ HOST-SUFFIX,800mei.net,ChinaNoMedia
 HOST-SUFFIX,800pharm.com,ChinaNoMedia
 HOST-SUFFIX,800tuan.com,ChinaNoMedia
 HOST-SUFFIX,800tzw.com,ChinaNoMedia
-HOST-SUFFIX,800vdc.com,ChinaNoMedia
 HOST-SUFFIX,800wen.com,ChinaNoMedia
 HOST-SUFFIX,800xiaoshuo.com,ChinaNoMedia
 HOST-SUFFIX,800xs.net,ChinaNoMedia
@@ -7454,7 +7451,6 @@ HOST-SUFFIX,8090yxs.com,ChinaNoMedia
 HOST-SUFFIX,80982.org,ChinaNoMedia
 HOST-SUFFIX,80baicai.biz,ChinaNoMedia
 HOST-SUFFIX,80bi.com,ChinaNoMedia
-HOST-SUFFIX,80cz.net,ChinaNoMedia
 HOST-SUFFIX,80data.net,ChinaNoMedia
 HOST-SUFFIX,80day.com,ChinaNoMedia
 HOST-SUFFIX,80dongli.com,ChinaNoMedia
@@ -7684,7 +7680,6 @@ HOST-SUFFIX,87130000.com,ChinaNoMedia
 HOST-SUFFIX,87131.vip,ChinaNoMedia
 HOST-SUFFIX,87161.vip,ChinaNoMedia
 HOST-SUFFIX,87188718.com,ChinaNoMedia
-HOST-SUFFIX,8732365.com,ChinaNoMedia
 HOST-SUFFIX,8756s.com,ChinaNoMedia
 HOST-SUFFIX,875902.vip,ChinaNoMedia
 HOST-SUFFIX,8767.com,ChinaNoMedia
@@ -7707,7 +7702,6 @@ HOST-SUFFIX,87vr.com,ChinaNoMedia
 HOST-SUFFIX,87yy.com,ChinaNoMedia
 HOST-SUFFIX,88-z.com,ChinaNoMedia
 HOST-SUFFIX,88.com,ChinaNoMedia
-HOST-SUFFIX,880.net,ChinaNoMedia
 HOST-SUFFIX,8800.org,ChinaNoMedia
 HOST-SUFFIX,880022.com,ChinaNoMedia
 HOST-SUFFIX,880331.net,ChinaNoMedia
@@ -8545,7 +8539,6 @@ HOST-SUFFIX,987dns.com,ChinaNoMedia
 HOST-SUFFIX,987you.com,ChinaNoMedia
 HOST-SUFFIX,98809.com,ChinaNoMedia
 HOST-SUFFIX,98892.com,ChinaNoMedia
-HOST-SUFFIX,988dns.com,ChinaNoMedia
 HOST-SUFFIX,988sl.com,ChinaNoMedia
 HOST-SUFFIX,9891.com,ChinaNoMedia
 HOST-SUFFIX,989198.com,ChinaNoMedia
@@ -10348,7 +10341,6 @@ HOST-SUFFIX,aixuangu.cloud,ChinaNoMedia
 HOST-SUFFIX,aixue.net,ChinaNoMedia
 HOST-SUFFIX,aixuebanban.com,ChinaNoMedia
 HOST-SUFFIX,aixueche.com,ChinaNoMedia
-HOST-SUFFIX,aixuedai.com,ChinaNoMedia
 HOST-SUFFIX,aixuejun.com,ChinaNoMedia
 HOST-SUFFIX,aixuekku.com,ChinaNoMedia
 HOST-SUFFIX,aixuetang.com,ChinaNoMedia
@@ -10380,7 +10372,6 @@ HOST-SUFFIX,aiyohoo.com,ChinaNoMedia
 HOST-SUFFIX,aiyong.work,ChinaNoMedia
 HOST-SUFFIX,aiyongaiwan.com,ChinaNoMedia
 HOST-SUFFIX,aiyoubucuo.com,ChinaNoMedia
-HOST-SUFFIX,aiyoumi.com,ChinaNoMedia
 HOST-SUFFIX,aiyouxi.com,ChinaNoMedia
 HOST-SUFFIX,aiyouzj.com,ChinaNoMedia
 HOST-SUFFIX,aiyoweia.com,ChinaNoMedia
@@ -10894,7 +10885,6 @@ HOST-SUFFIX,allmed-china.com,ChinaNoMedia
 HOST-SUFFIX,allmei.com,ChinaNoMedia
 HOST-SUFFIX,allnow.com,ChinaNoMedia
 HOST-SUFFIX,alloyteam.com,ChinaNoMedia
-HOST-SUFFIX,allpay.xin,ChinaNoMedia
 HOST-SUFFIX,allpayx.com,ChinaNoMedia
 HOST-SUFFIX,allpku.com,ChinaNoMedia
 HOST-SUFFIX,allposs.com,ChinaNoMedia
@@ -11825,7 +11815,6 @@ HOST-SUFFIX,aqc100.com,ChinaNoMedia
 HOST-SUFFIX,aqd-tv.com,ChinaNoMedia
 HOST-SUFFIX,aqdcdn.com,ChinaNoMedia
 HOST-SUFFIX,aqdesk.com,ChinaNoMedia
-HOST-SUFFIX,aqdstatic.com,ChinaNoMedia
 HOST-SUFFIX,aqdtgc.com,ChinaNoMedia
 HOST-SUFFIX,aqee.net,ChinaNoMedia
 HOST-SUFFIX,aqfen.com,ChinaNoMedia
@@ -13622,7 +13611,6 @@ HOST-SUFFIX,baozun.com,ChinaNoMedia
 HOST-SUFFIX,baozy.com,ChinaNoMedia
 HOST-SUFFIX,baping.com,ChinaNoMedia
 HOST-SUFFIX,baqi28.com,ChinaNoMedia
-HOST-SUFFIX,baqiu.com,ChinaNoMedia
 HOST-SUFFIX,barjiang.com,ChinaNoMedia
 HOST-SUFFIX,barlosi.com,ChinaNoMedia
 HOST-SUFFIX,barman.vip,ChinaNoMedia
@@ -23504,7 +23492,6 @@ HOST-SUFFIX,colineapp.com,ChinaNoMedia
 HOST-SUFFIX,colinker.com,ChinaNoMedia
 HOST-SUFFIX,colipu.com,ChinaNoMedia
 HOST-SUFFIX,collaborate.download.prss.microsoft.com,ChinaNoMedia
-HOST-SUFFIX,collaborateppe.download.prss.microsoft.com,ChinaNoMedia
 HOST-SUFFIX,collect-med.com,ChinaNoMedia
 HOST-SUFFIX,college-ing.com,ChinaNoMedia
 HOST-SUFFIX,collt.org,ChinaNoMedia
@@ -24603,7 +24590,6 @@ HOST-SUFFIX,crazyming.com,ChinaNoMedia
 HOST-SUFFIX,crazymoneys.com,ChinaNoMedia
 HOST-SUFFIX,crazyones.world,ChinaNoMedia
 HOST-SUFFIX,crazyphper.com,ChinaNoMedia
-HOST-SUFFIX,crazypm.com,ChinaNoMedia
 HOST-SUFFIX,crazyrtc.com,ChinaNoMedia
 HOST-SUFFIX,crazywong.com,ChinaNoMedia
 HOST-SUFFIX,crbbg.com,ChinaNoMedia
@@ -25836,7 +25822,6 @@ HOST-SUFFIX,d7w.net,ChinaNoMedia
 HOST-SUFFIX,d8th.com,ChinaNoMedia
 HOST-SUFFIX,d99net.net,ChinaNoMedia
 HOST-SUFFIX,d9b5cc7f82ccfc18.com,ChinaNoMedia
-HOST-SUFFIX,d9j8.com,ChinaNoMedia
 HOST-SUFFIX,d9js.com,ChinaNoMedia
 HOST-SUFFIX,d9k99.com,ChinaNoMedia
 HOST-SUFFIX,d9ym.com,ChinaNoMedia
@@ -27907,6 +27892,7 @@ HOST-SUFFIX,discuz.vip,ChinaNoMedia
 HOST-SUFFIX,discuzfans.net,ChinaNoMedia
 HOST-SUFFIX,discuzlab.com,ChinaNoMedia
 HOST-SUFFIX,disenjn.com,ChinaNoMedia
+HOST-SUFFIX,dishang.com,ChinaNoMedia
 HOST-SUFFIX,dishen.com,ChinaNoMedia
 HOST-SUFFIX,dishu3.com,ChinaNoMedia
 HOST-SUFFIX,dishuge.com,ChinaNoMedia
@@ -30797,7 +30783,6 @@ HOST-SUFFIX,ejoy365.com,ChinaNoMedia
 HOST-SUFFIX,ejoy365hk.com,ChinaNoMedia
 HOST-SUFFIX,ejrfood.com,ChinaNoMedia
 HOST-SUFFIX,ejsoon.win,ChinaNoMedia
-HOST-SUFFIX,ejtsyc.com,ChinaNoMedia
 HOST-SUFFIX,eju.com,ChinaNoMedia
 HOST-SUFFIX,ejuhome.com,ChinaNoMedia
 HOST-SUFFIX,ejustcn.com,ChinaNoMedia
@@ -31745,7 +31730,6 @@ HOST-SUFFIX,ewtp.org,ChinaNoMedia
 HOST-SUFFIX,ewu.cc,ChinaNoMedia
 HOST-SUFFIX,ewuzhen.com,ChinaNoMedia
 HOST-SUFFIX,ewytek.com,ChinaNoMedia
-HOST-SUFFIX,ewzqsyuc.link,ChinaNoMedia
 HOST-SUFFIX,ex-silver.com,ChinaNoMedia
 HOST-SUFFIX,ex-starch.com,ChinaNoMedia
 HOST-SUFFIX,ex360.com,ChinaNoMedia
@@ -34253,7 +34237,6 @@ HOST-SUFFIX,ftourcn.com,ChinaNoMedia
 HOST-SUFFIX,ftp.pet,ChinaNoMedia
 HOST-SUFFIX,ftsafe.com,ChinaNoMedia
 HOST-SUFFIX,ftsfund.com,ChinaNoMedia
-HOST-SUFFIX,ftsup.com,ChinaNoMedia
 HOST-SUFFIX,ftswcc.com,ChinaNoMedia
 HOST-SUFFIX,fttrs.com,ChinaNoMedia
 HOST-SUFFIX,ftuan.com,ChinaNoMedia
@@ -35326,7 +35309,6 @@ HOST-SUFFIX,gcchina.com,ChinaNoMedia
 HOST-SUFFIX,gccmgw.com,ChinaNoMedia
 HOST-SUFFIX,gccrcw.com,ChinaNoMedia
 HOST-SUFFIX,gcdcrs.com,ChinaNoMedia
-HOST-SUFFIX,gcexlab3.com,ChinaNoMedia
 HOST-SUFFIX,gcgd.net,ChinaNoMedia
 HOST-SUFFIX,gchao.com,ChinaNoMedia
 HOST-SUFFIX,gchbs.com,ChinaNoMedia
@@ -35871,7 +35853,6 @@ HOST-SUFFIX,gdzp.org,ChinaNoMedia
 HOST-SUFFIX,gdzqrz.com,ChinaNoMedia
 HOST-SUFFIX,gdzrlj.com,ChinaNoMedia
 HOST-SUFFIX,gdzs2018.cc,ChinaNoMedia
-HOST-SUFFIX,gdzs2018.vip,ChinaNoMedia
 HOST-SUFFIX,gdzskj.tech,ChinaNoMedia
 HOST-SUFFIX,gdzsxx.com,ChinaNoMedia
 HOST-SUFFIX,gdztbz.com,ChinaNoMedia
@@ -36216,7 +36197,6 @@ HOST-SUFFIX,gfnormal05ah.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal05ap.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal05aq.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal05ar.com,ChinaNoMedia
-HOST-SUFFIX,gfnormal06ai.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal06as.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal06at.com,ChinaNoMedia
 HOST-SUFFIX,gfnormal07ac.com,ChinaNoMedia
@@ -36408,7 +36388,6 @@ HOST-SUFFIX,ghostxx.com,ChinaNoMedia
 HOST-SUFFIX,ghoxz.com,ChinaNoMedia
 HOST-SUFFIX,ghparking.com,ChinaNoMedia
 HOST-SUFFIX,ghpepower.com,ChinaNoMedia
-HOST-SUFFIX,ghproxy.cc,ChinaNoMedia
 HOST-SUFFIX,ghpym.com,ChinaNoMedia
 HOST-SUFFIX,ghrepower.com,ChinaNoMedia
 HOST-SUFFIX,ghrlib.com,ChinaNoMedia
@@ -38595,7 +38574,6 @@ HOST-SUFFIX,gxasjn.com,ChinaNoMedia
 HOST-SUFFIX,gxawjmy.com,ChinaNoMedia
 HOST-SUFFIX,gxaxjy.com,ChinaNoMedia
 HOST-SUFFIX,gxaxpc.com,ChinaNoMedia
-HOST-SUFFIX,gxb.icu,ChinaNoMedia
 HOST-SUFFIX,gxb.io,ChinaNoMedia
 HOST-SUFFIX,gxbaichen.com,ChinaNoMedia
 HOST-SUFFIX,gxbaidu.net,ChinaNoMedia
@@ -39967,7 +39945,6 @@ HOST-SUFFIX,gxxyh.net,ChinaNoMedia
 HOST-SUFFIX,gxxyhwhcb.com,ChinaNoMedia
 HOST-SUFFIX,gxxyrbc.com,ChinaNoMedia
 HOST-SUFFIX,gxxyybc.com,ChinaNoMedia
-HOST-SUFFIX,gxxyydl.com,ChinaNoMedia
 HOST-SUFFIX,gxxyzx.com,ChinaNoMedia
 HOST-SUFFIX,gxxzbjy.com,ChinaNoMedia
 HOST-SUFFIX,gxxzbzh.com,ChinaNoMedia
@@ -44585,7 +44562,6 @@ HOST-SUFFIX,hoisen.com,ChinaNoMedia
 HOST-SUFFIX,hojonn.com,ChinaNoMedia
 HOST-SUFFIX,hok5v5.com,ChinaNoMedia
 HOST-SUFFIX,hokai.com,ChinaNoMedia
-HOST-SUFFIX,hokori.online,ChinaNoMedia
 HOST-SUFFIX,hokparts.com,ChinaNoMedia
 HOST-SUFFIX,holder-pharm.com,ChinaNoMedia
 HOST-SUFFIX,holdhr.com,ChinaNoMedia
@@ -47376,7 +47352,6 @@ HOST-SUFFIX,hzins.com,ChinaNoMedia
 HOST-SUFFIX,hzins.net,ChinaNoMedia
 HOST-SUFFIX,hzj7.com,ChinaNoMedia
 HOST-SUFFIX,hzjbzg.com,ChinaNoMedia
-HOST-SUFFIX,hzjcbg.com,ChinaNoMedia
 HOST-SUFFIX,hzjcp.com,ChinaNoMedia
 HOST-SUFFIX,hzjcqczl.com,ChinaNoMedia
 HOST-SUFFIX,hzjcxh.com,ChinaNoMedia
@@ -48338,7 +48313,6 @@ HOST-SUFFIX,idgvc.com,ChinaNoMedia
 HOST-SUFFIX,idianchou.com,ChinaNoMedia
 HOST-SUFFIX,idianfa.com,ChinaNoMedia
 HOST-SUFFIX,idiankj.com,ChinaNoMedia
-HOST-SUFFIX,idianshijia.com,ChinaNoMedia
 HOST-SUFFIX,idiaoyan.com,ChinaNoMedia
 HOST-SUFFIX,idigi.net,ChinaNoMedia
 HOST-SUFFIX,idingju.com,ChinaNoMedia
@@ -51946,7 +51920,6 @@ HOST-SUFFIX,jikexiu.com,ChinaNoMedia
 HOST-SUFFIX,jikexueyuan.com,ChinaNoMedia
 HOST-SUFFIX,jikipedia.com,ChinaNoMedia
 HOST-SUFFIX,jikstatic.com,ChinaNoMedia
-HOST-SUFFIX,jikuai.work,ChinaNoMedia
 HOST-SUFFIX,jilailawyer.com,ChinaNoMedia
 HOST-SUFFIX,jilaoshi.com,ChinaNoMedia
 HOST-SUFFIX,jili20.com,ChinaNoMedia
@@ -52905,7 +52878,6 @@ HOST-SUFFIX,jkllbd.com,ChinaNoMedia
 HOST-SUFFIX,jknanotech.com,ChinaNoMedia
 HOST-SUFFIX,jkouu.com,ChinaNoMedia
 HOST-SUFFIX,jkpan.cc,ChinaNoMedia
-HOST-SUFFIX,jkpj.com,ChinaNoMedia
 HOST-SUFFIX,jkqdl.com,ChinaNoMedia
 HOST-SUFFIX,jkt-tencentclb.cloud,ChinaNoMedia
 HOST-SUFFIX,jkt-tencentclb.com,ChinaNoMedia
@@ -57507,6 +57479,7 @@ HOST-SUFFIX,laizhoujob.com,ChinaNoMedia
 HOST-SUFFIX,laizi.net,ChinaNoMedia
 HOST-SUFFIX,lajoson.com,ChinaNoMedia
 HOST-SUFFIX,lakala.com,ChinaNoMedia
+HOST-SUFFIX,lakecn.com,ChinaNoMedia
 HOST-SUFFIX,lalaba.com,ChinaNoMedia
 HOST-SUFFIX,lalavision.com,ChinaNoMedia
 HOST-SUFFIX,lalawaimai.com,ChinaNoMedia
@@ -59875,7 +59848,6 @@ HOST-SUFFIX,ljk.cc,ChinaNoMedia
 HOST-SUFFIX,ljkangyang.com,ChinaNoMedia
 HOST-SUFFIX,ljkfdx.com,ChinaNoMedia
 HOST-SUFFIX,ljlcd.com,ChinaNoMedia
-HOST-SUFFIX,ljlmdns.com,ChinaNoMedia
 HOST-SUFFIX,ljlqw.com,ChinaNoMedia
 HOST-SUFFIX,ljmeng.site,ChinaNoMedia
 HOST-SUFFIX,ljmyy120.com,ChinaNoMedia
@@ -60055,7 +60027,6 @@ HOST-SUFFIX,lnldsw.com,ChinaNoMedia
 HOST-SUFFIX,lnlib.net,ChinaNoMedia
 HOST-SUFFIX,lnlon-zdh.com,ChinaNoMedia
 HOST-SUFFIX,lnlotto.com,ChinaNoMedia
-HOST-SUFFIX,lnme1q1qa.com,ChinaNoMedia
 HOST-SUFFIX,lnmtc.com,ChinaNoMedia
 HOST-SUFFIX,lnmu3h.com,ChinaNoMedia
 HOST-SUFFIX,lnnoo.com,ChinaNoMedia
@@ -60574,7 +60545,6 @@ HOST-SUFFIX,lsij3km.com,ChinaNoMedia
 HOST-SUFFIX,lsit.net,ChinaNoMedia
 HOST-SUFFIX,lsjgcx.com,ChinaNoMedia
 HOST-SUFFIX,lsjiancai.com,ChinaNoMedia
-HOST-SUFFIX,lsjkj.com,ChinaNoMedia
 HOST-SUFFIX,lsjlp8.com,ChinaNoMedia
 HOST-SUFFIX,lsjnwxly.com,ChinaNoMedia
 HOST-SUFFIX,lsjo.com,ChinaNoMedia
@@ -60965,7 +60935,6 @@ HOST-SUFFIX,luxshare-ict.com,ChinaNoMedia
 HOST-SUFFIX,luxtarget.com,ChinaNoMedia
 HOST-SUFFIX,luxuanart.com,ChinaNoMedia
 HOST-SUFFIX,luxuqing.com,ChinaNoMedia
-HOST-SUFFIX,luxury2008.com,ChinaNoMedia
 HOST-SUFFIX,luxurybrandmall.com,ChinaNoMedia
 HOST-SUFFIX,luxurychina.org,ChinaNoMedia
 HOST-SUFFIX,luxurymany.com,ChinaNoMedia
@@ -63154,7 +63123,6 @@ HOST-SUFFIX,metropolohotels.com,ChinaNoMedia
 HOST-SUFFIX,metroshield.com,ChinaNoMedia
 HOST-SUFFIX,metrowatch.net,ChinaNoMedia
 HOST-SUFFIX,metstr.com,ChinaNoMedia
-HOST-SUFFIX,metword.co,ChinaNoMedia
 HOST-SUFFIX,meu95otw4967t.com,ChinaNoMedia
 HOST-SUFFIX,meuicat.com,ChinaNoMedia
 HOST-SUFFIX,meutu.com,ChinaNoMedia
@@ -64616,7 +64584,6 @@ HOST-SUFFIX,moumi.com,ChinaNoMedia
 HOST-SUFFIX,mounriver.com,ChinaNoMedia
 HOST-SUFFIX,mountor.net,ChinaNoMedia
 HOST-SUFFIX,mounui.com,ChinaNoMedia
-HOST-SUFFIX,mousesquadca.org,ChinaNoMedia
 HOST-SUFFIX,mousycoder.com,ChinaNoMedia
 HOST-SUFFIX,moutaichina.com,ChinaNoMedia
 HOST-SUFFIX,mova-tech.com,ChinaNoMedia
@@ -64762,7 +64729,6 @@ HOST-SUFFIX,mscodecloud.com,ChinaNoMedia
 HOST-SUFFIX,msd-facing.com,ChinaNoMedia
 HOST-SUFFIX,msddp.com,ChinaNoMedia
 HOST-SUFFIX,msdkpass.com,ChinaNoMedia
-HOST-SUFFIX,msdn.download.prss.microsoft.com,ChinaNoMedia
 HOST-SUFFIX,msdnwogaosuni.com,ChinaNoMedia
 HOST-SUFFIX,msdnxitong.com,ChinaNoMedia
 HOST-SUFFIX,msdpmarathon.com,ChinaNoMedia
@@ -66153,7 +66119,6 @@ HOST-SUFFIX,neisha.cc,ChinaNoMedia
 HOST-SUFFIX,neitui.com,ChinaNoMedia
 HOST-SUFFIX,neituixiaowangzi.com,ChinaNoMedia
 HOST-SUFFIX,neixiong8.net,ChinaNoMedia
-HOST-SUFFIX,neko.pub,ChinaNoMedia
 HOST-SUFFIX,nekoarch.cc,ChinaNoMedia
 HOST-SUFFIX,nellit.info,ChinaNoMedia
 HOST-SUFFIX,nellit.net,ChinaNoMedia
@@ -68069,7 +68034,6 @@ HOST-SUFFIX,nuantong8.com,ChinaNoMedia
 HOST-SUFFIX,nuanxinhm.com,ChinaNoMedia
 HOST-SUFFIX,nuanyuehanxing.com,ChinaNoMedia
 HOST-SUFFIX,nubb.com,ChinaNoMedia
-HOST-SUFFIX,nubia.cc,ChinaNoMedia
 HOST-SUFFIX,nubia.com,ChinaNoMedia
 HOST-SUFFIX,nubia.mobi,ChinaNoMedia
 HOST-SUFFIX,nucc.com,ChinaNoMedia
@@ -68385,7 +68349,6 @@ HOST-SUFFIX,oclean.com,ChinaNoMedia
 HOST-SUFFIX,oclkj.com,ChinaNoMedia
 HOST-SUFFIX,ocpuritech.com,ChinaNoMedia
 HOST-SUFFIX,ocsjs.com,ChinaNoMedia
-HOST-SUFFIX,ocsp.us.cdnetworks.com,ChinaNoMedia
 HOST-SUFFIX,ocssaas.com,ChinaNoMedia
 HOST-SUFFIX,oct-asia.com,ChinaNoMedia
 HOST-SUFFIX,oct-cts.com,ChinaNoMedia
@@ -69774,7 +69737,6 @@ HOST-SUFFIX,parkyardhotel.com,ChinaNoMedia
 HOST-SUFFIX,parsein.com,ChinaNoMedia
 HOST-SUFFIX,partinchina.com,ChinaNoMedia
 HOST-SUFFIX,partner-group.com,ChinaNoMedia
-HOST-SUFFIX,partner.cdnetworks.com,ChinaNoMedia
 HOST-SUFFIX,partnerboost.com,ChinaNoMedia
 HOST-SUFFIX,party68.com,ChinaNoMedia
 HOST-SUFFIX,pasertech.com,ChinaNoMedia
@@ -69920,7 +69882,6 @@ HOST-SUFFIX,pcsee.org,ChinaNoMedia
 HOST-SUFFIX,pcsfc.com,ChinaNoMedia
 HOST-SUFFIX,pcshou.com,ChinaNoMedia
 HOST-SUFFIX,pct86.com,ChinaNoMedia
-HOST-SUFFIX,pctutu.net,ChinaNoMedia
 HOST-SUFFIX,pctvx.com,ChinaNoMedia
 HOST-SUFFIX,pcw365.com,ChinaNoMedia
 HOST-SUFFIX,pcwatch.com,ChinaNoMedia
@@ -71037,7 +70998,6 @@ HOST-SUFFIX,pp100.com,ChinaNoMedia
 HOST-SUFFIX,pp1o.com,ChinaNoMedia
 HOST-SUFFIX,pp25.com,ChinaNoMedia
 HOST-SUFFIX,pp250.com,ChinaNoMedia
-HOST-SUFFIX,pp30.com,ChinaNoMedia
 HOST-SUFFIX,pp365.com,ChinaNoMedia
 HOST-SUFFIX,pp373.com,ChinaNoMedia
 HOST-SUFFIX,pp51.com,ChinaNoMedia
@@ -71092,7 +71052,6 @@ HOST-SUFFIX,ppparking.net,ChinaNoMedia
 HOST-SUFFIX,pppet.net,ChinaNoMedia
 HOST-SUFFIX,pppie.com,ChinaNoMedia
 HOST-SUFFIX,pppiii.com,ChinaNoMedia
-HOST-SUFFIX,pppoevps.com,ChinaNoMedia
 HOST-SUFFIX,ppppic.com,ChinaNoMedia
 HOST-SUFFIX,ppppoints.com,ChinaNoMedia
 HOST-SUFFIX,ppqrrs.com,ChinaNoMedia
@@ -72914,7 +72873,6 @@ HOST-SUFFIX,qiyu99.com,ChinaNoMedia
 HOST-SUFFIX,qiyuanai.com,ChinaNoMedia
 HOST-SUFFIX,qiyuange.com,ChinaNoMedia
 HOST-SUFFIX,qiyuanxuetang.net,ChinaNoMedia
-HOST-SUFFIX,qiyucloud.com,ChinaNoMedia
 HOST-SUFFIX,qiyuebio.com,ChinaNoMedia
 HOST-SUFFIX,qiyuesuo.com,ChinaNoMedia
 HOST-SUFFIX,qiyujiasu.com,ChinaNoMedia
@@ -75276,7 +75234,6 @@ HOST-SUFFIX,rolipscn.com,ChinaNoMedia
 HOST-SUFFIX,rollupjs.com,ChinaNoMedia
 HOST-SUFFIX,rom100.com,ChinaNoMedia
 HOST-SUFFIX,romantic-ltd.com,ChinaNoMedia
-HOST-SUFFIX,romantic214.com,ChinaNoMedia
 HOST-SUFFIX,romens.cloud,ChinaNoMedia
 HOST-SUFFIX,romhui.com,ChinaNoMedia
 HOST-SUFFIX,romielf.com,ChinaNoMedia
@@ -75501,7 +75458,6 @@ HOST-SUFFIX,rsl.cc,ChinaNoMedia
 HOST-SUFFIX,rslg-china.com,ChinaNoMedia
 HOST-SUFFIX,rsm.download.prss.microsoft.com,ChinaNoMedia
 HOST-SUFFIX,rsmods.cc,ChinaNoMedia
-HOST-SUFFIX,rsmods.me,ChinaNoMedia
 HOST-SUFFIX,rsmods.net,ChinaNoMedia
 HOST-SUFFIX,rsnschina.com,ChinaNoMedia
 HOST-SUFFIX,rsplcdcs.com,ChinaNoMedia
@@ -75563,7 +75519,6 @@ HOST-SUFFIX,rtxplugins.com,ChinaNoMedia
 HOST-SUFFIX,rtxuc.com,ChinaNoMedia
 HOST-SUFFIX,rtyxpt.com,ChinaNoMedia
 HOST-SUFFIX,rtyy.com,ChinaNoMedia
-HOST-SUFFIX,ru5sq.com,ChinaNoMedia
 HOST-SUFFIX,ruan.cloud,ChinaNoMedia
 HOST-SUFFIX,ruan8.com,ChinaNoMedia
 HOST-SUFFIX,ruanchaomin.com,ChinaNoMedia
@@ -76242,7 +76197,6 @@ HOST-SUFFIX,sanlian-machine.com,ChinaNoMedia
 HOST-SUFFIX,sanlianpump.com,ChinaNoMedia
 HOST-SUFFIX,sanligm.com,ChinaNoMedia
 HOST-SUFFIX,sanlitowel.com,ChinaNoMedia
-HOST-SUFFIX,sanliwenhua.com,ChinaNoMedia
 HOST-SUFFIX,sanlovalve.com,ChinaNoMedia
 HOST-SUFFIX,sanmanuela.com,ChinaNoMedia
 HOST-SUFFIX,sanmanuela.net,ChinaNoMedia
@@ -78896,7 +78850,6 @@ HOST-SUFFIX,shhyanqing.com,ChinaNoMedia
 HOST-SUFFIX,shhyhy.com,ChinaNoMedia
 HOST-SUFFIX,shhzcj.com,ChinaNoMedia
 HOST-SUFFIX,shi-ming.com,ChinaNoMedia
-HOST-SUFFIX,shiabank.com,ChinaNoMedia
 HOST-SUFFIX,shianzhixuan.com,ChinaNoMedia
 HOST-SUFFIX,shibaili.com,ChinaNoMedia
 HOST-SUFFIX,shibangchina.com,ChinaNoMedia
@@ -82996,7 +82949,6 @@ HOST-SUFFIX,suredeliverses.com,ChinaNoMedia
 HOST-SUFFIX,surely.cool,ChinaNoMedia
 HOST-SUFFIX,surerp.com,ChinaNoMedia
 HOST-SUFFIX,surface-microsoftstore.com,ChinaNoMedia
-HOST-SUFFIX,surface.download.prss.microsoft.com,ChinaNoMedia
 HOST-SUFFIX,surface.downloads.prss.microsoft.com,ChinaNoMedia
 HOST-SUFFIX,surfacetreatmentgroup.com,ChinaNoMedia
 HOST-SUFFIX,surfcg.com,ChinaNoMedia
@@ -84956,7 +84908,6 @@ HOST-SUFFIX,taolx.com,ChinaNoMedia
 HOST-SUFFIX,taomanhua.com,ChinaNoMedia
 HOST-SUFFIX,taomee.com,ChinaNoMedia
 HOST-SUFFIX,taomeixie.com,ChinaNoMedia
-HOST-SUFFIX,taomike.com,ChinaNoMedia
 HOST-SUFFIX,taoming.com,ChinaNoMedia
 HOST-SUFFIX,taomingshi.com,ChinaNoMedia
 HOST-SUFFIX,taomingyan.com,ChinaNoMedia
@@ -85097,7 +85048,6 @@ HOST-SUFFIX,tazhe.com,ChinaNoMedia
 HOST-SUFFIX,tazts.com,ChinaNoMedia
 HOST-SUFFIX,tb-whatsapp.com,ChinaNoMedia
 HOST-SUFFIX,tb.biz,ChinaNoMedia
-HOST-SUFFIX,tb4gv2cp5z.com,ChinaNoMedia
 HOST-SUFFIX,tb58.net,ChinaNoMedia
 HOST-SUFFIX,tbaas.tech,ChinaNoMedia
 HOST-SUFFIX,tbadc.com,ChinaNoMedia
@@ -88769,7 +88719,6 @@ HOST-SUFFIX,tyrbw.com,ChinaNoMedia
 HOST-SUFFIX,tyread.com,ChinaNoMedia
 HOST-SUFFIX,tysih.com,ChinaNoMedia
 HOST-SUFFIX,tysj365.com,ChinaNoMedia
-HOST-SUFFIX,tyst.cc,ChinaNoMedia
 HOST-SUFFIX,tyszy.com,ChinaNoMedia
 HOST-SUFFIX,tyt.net,ChinaNoMedia
 HOST-SUFFIX,tytgigty.com,ChinaNoMedia
@@ -89250,7 +89199,6 @@ HOST-SUFFIX,ukiea.com,ChinaNoMedia
 HOST-SUFFIX,ukin-tech.com,ChinaNoMedia
 HOST-SUFFIX,ukingtech.com,ChinaNoMedia
 HOST-SUFFIX,ukluhu.com,ChinaNoMedia
-HOST-SUFFIX,ukongm.com,ChinaNoMedia
 HOST-SUFFIX,ukonline2000.com,ChinaNoMedia
 HOST-SUFFIX,ukoo.net,ChinaNoMedia
 HOST-SUFFIX,ukosgolfcart.com,ChinaNoMedia
@@ -89544,7 +89492,6 @@ HOST-SUFFIX,upanok.com,ChinaNoMedia
 HOST-SUFFIX,upanshadu.com,ChinaNoMedia
 HOST-SUFFIX,upantool.com,ChinaNoMedia
 HOST-SUFFIX,upashance.com,ChinaNoMedia
-HOST-SUFFIX,upbiao.com,ChinaNoMedia
 HOST-SUFFIX,upbz.net,ChinaNoMedia
 HOST-SUFFIX,upcave.com,ChinaNoMedia
 HOST-SUFFIX,upcd.org,ChinaNoMedia
@@ -92572,7 +92519,6 @@ HOST-SUFFIX,wenrouge.com,ChinaNoMedia
 HOST-SUFFIX,wenryxu.com,ChinaNoMedia
 HOST-SUFFIX,wensang.com,ChinaNoMedia
 HOST-SUFFIX,wenshaktv.com,ChinaNoMedia
-HOST-SUFFIX,wenshannet.com,ChinaNoMedia
 HOST-SUFFIX,wenshen.net,ChinaNoMedia
 HOST-SUFFIX,wenshendaka.com,ChinaNoMedia
 HOST-SUFFIX,wenshenxiu.com,ChinaNoMedia
@@ -93766,7 +93712,6 @@ HOST-SUFFIX,wmiao.com,ChinaNoMedia
 HOST-SUFFIX,wmidgroup.com,ChinaNoMedia
 HOST-SUFFIX,wmimg.com,ChinaNoMedia
 HOST-SUFFIX,wming.com,ChinaNoMedia
-HOST-SUFFIX,wmintl.com,ChinaNoMedia
 HOST-SUFFIX,wmiyx.com,ChinaNoMedia
 HOST-SUFFIX,wmjk.net,ChinaNoMedia
 HOST-SUFFIX,wmjrc.com,ChinaNoMedia
@@ -94092,7 +94037,6 @@ HOST-SUFFIX,worldpathclinic.com,ChinaNoMedia
 HOST-SUFFIX,worldpowerliftingchina.com,ChinaNoMedia
 HOST-SUFFIX,worldrobotconference.com,ChinaNoMedia
 HOST-SUFFIX,worldscientific.com,ChinaNoMedia
-HOST-SUFFIX,worldsteel.net,ChinaNoMedia
 HOST-SUFFIX,worldwarner.com,ChinaNoMedia
 HOST-SUFFIX,worldwayhk.com,ChinaNoMedia
 HOST-SUFFIX,worldwu.com,ChinaNoMedia
@@ -94315,7 +94259,6 @@ HOST-SUFFIX,wshbe.com,ChinaNoMedia
 HOST-SUFFIX,wshbzc.com,ChinaNoMedia
 HOST-SUFFIX,wshengda2009.com,ChinaNoMedia
 HOST-SUFFIX,wshenm.com,ChinaNoMedia
-HOST-SUFFIX,wshifen.com,ChinaNoMedia
 HOST-SUFFIX,wshili.com,ChinaNoMedia
 HOST-SUFFIX,wshost.cc,ChinaNoMedia
 HOST-SUFFIX,wshoto.com,ChinaNoMedia
@@ -96050,7 +95993,6 @@ HOST-SUFFIX,xiangpeach.com,ChinaNoMedia
 HOST-SUFFIX,xiangpi.com,ChinaNoMedia
 HOST-SUFFIX,xiangqiai.com,ChinaNoMedia
 HOST-SUFFIX,xiangqianpos.com,ChinaNoMedia
-HOST-SUFFIX,xiangqigame.com,ChinaNoMedia
 HOST-SUFFIX,xiangqin7.com,ChinaNoMedia
 HOST-SUFFIX,xiangqishan.com,ChinaNoMedia
 HOST-SUFFIX,xiangqu.com,ChinaNoMedia
@@ -96159,7 +96101,6 @@ HOST-SUFFIX,xianyuwang.com,ChinaNoMedia
 HOST-SUFFIX,xianyuyouxi.com,ChinaNoMedia
 HOST-SUFFIX,xianzhanget.com,ChinaNoMedia
 HOST-SUFFIX,xianzhi.net,ChinaNoMedia
-HOST-SUFFIX,xianzhice.com,ChinaNoMedia
 HOST-SUFFIX,xianzhid.com,ChinaNoMedia
 HOST-SUFFIX,xianzhongwang.com,ChinaNoMedia
 HOST-SUFFIX,xianzidaer.com,ChinaNoMedia
@@ -96332,7 +96273,6 @@ HOST-SUFFIX,xiaoji.com,ChinaNoMedia
 HOST-SUFFIX,xiaoji001.com,ChinaNoMedia
 HOST-SUFFIX,xiaojiaokeji.com,ChinaNoMedia
 HOST-SUFFIX,xiaojiaoyar.com,ChinaNoMedia
-HOST-SUFFIX,xiaojiaoyu.com,ChinaNoMedia
 HOST-SUFFIX,xiaojiaoyu100.com,ChinaNoMedia
 HOST-SUFFIX,xiaojing.work,ChinaNoMedia
 HOST-SUFFIX,xiaojing360.com,ChinaNoMedia
@@ -97036,7 +96976,6 @@ HOST-SUFFIX,xingtan001.com,ChinaNoMedia
 HOST-SUFFIX,xingtangzp.com,ChinaNoMedia
 HOST-SUFFIX,xingtu.com,ChinaNoMedia
 HOST-SUFFIX,xingtui520.com,ChinaNoMedia
-HOST-SUFFIX,xinguad.com,ChinaNoMedia
 HOST-SUFFIX,xinguangjian.com,ChinaNoMedia
 HOST-SUFFIX,xinguge.com,ChinaNoMedia
 HOST-SUFFIX,xinguida.com,ChinaNoMedia
@@ -97878,7 +97817,6 @@ HOST-SUFFIX,xmfev.com,ChinaNoMedia
 HOST-SUFFIX,xmfish.com,ChinaNoMedia
 HOST-SUFFIX,xmfls.net,ChinaNoMedia
 HOST-SUFFIX,xmfunny.com,ChinaNoMedia
-HOST-SUFFIX,xmfxgjzx.com,ChinaNoMedia
 HOST-SUFFIX,xmgd.com,ChinaNoMedia
 HOST-SUFFIX,xmgdjt.net,ChinaNoMedia
 HOST-SUFFIX,xmgps.com,ChinaNoMedia
@@ -98050,7 +97988,6 @@ HOST-SUFFIX,xn--9krt00a,ChinaNoMedia
 HOST-SUFFIX,xn--9myo55bi8l.com,ChinaNoMedia
 HOST-SUFFIX,xn--9pr56vfna007k.com,ChinaNoMedia
 HOST-SUFFIX,xn--9pry86bq5ex68c.org,ChinaNoMedia
-HOST-SUFFIX,xn--b0t462i.com,ChinaNoMedia
 HOST-SUFFIX,xn--b0tp7p3met2a.com,ChinaNoMedia
 HOST-SUFFIX,xn--b0tp7p3met2a.net,ChinaNoMedia
 HOST-SUFFIX,xn--bjq584at06c.shop,ChinaNoMedia
@@ -98160,7 +98097,6 @@ HOST-SUFFIX,xn--swts8irvtrtr.com,ChinaNoMedia
 HOST-SUFFIX,xn--tfr181fg2az43a.com,ChinaNoMedia
 HOST-SUFFIX,xn--tkr55q2oa097dyxe209c.com,ChinaNoMedia
 HOST-SUFFIX,xn--tlq092au7hsi3a.com,ChinaNoMedia
-HOST-SUFFIX,xn--tlqz3aj77agil76ww4ni2k.com,ChinaNoMedia
 HOST-SUFFIX,xn--tqq89g2tjj5x8xs.com,ChinaNoMedia
 HOST-SUFFIX,xn--unup4y,ChinaNoMedia
 HOST-SUFFIX,xn--vcsu51b3zccpm.com,ChinaNoMedia
@@ -105174,7 +105110,6 @@ HOST-SUFFIX,zgxledu.com,ChinaNoMedia
 HOST-SUFFIX,zgxmlsp.com,ChinaNoMedia
 HOST-SUFFIX,zgxnnews.com,ChinaNoMedia
 HOST-SUFFIX,zgxrjy.com,ChinaNoMedia
-HOST-SUFFIX,zgxsczdldak.com,ChinaNoMedia
 HOST-SUFFIX,zgxue.com,ChinaNoMedia
 HOST-SUFFIX,zgxytc.com,ChinaNoMedia
 HOST-SUFFIX,zgxzhjx.com,ChinaNoMedia
@@ -105573,7 +105508,6 @@ HOST-SUFFIX,zhenggang.org,ChinaNoMedia
 HOST-SUFFIX,zhenggui.com,ChinaNoMedia
 HOST-SUFFIX,zhengguzhishen.com,ChinaNoMedia
 HOST-SUFFIX,zhenghai-ht.com,ChinaNoMedia
-HOST-SUFFIX,zhenghangplc.com,ChinaNoMedia
 HOST-SUFFIX,zhenghangyq.net,ChinaNoMedia
 HOST-SUFFIX,zhenghe.biz,ChinaNoMedia
 HOST-SUFFIX,zhenghewuye.com,ChinaNoMedia
@@ -106323,7 +106257,6 @@ HOST-SUFFIX,zhongzhen56.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhenjiaoyu.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhensen.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhi-faqian.com,ChinaNoMedia
-HOST-SUFFIX,zhongzhide.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhifaqian.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhiiov.com,ChinaNoMedia
 HOST-SUFFIX,zhongzhilin.com,ChinaNoMedia

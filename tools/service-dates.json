@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "3aee473c2804a292",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "ba518affd66f32fe",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "a2d274ebdbf97646",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "758a018fd186125d",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "4c1db1ba22c10167",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "2091bc365f6fba51",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "235ba8ab0801956e",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "5bb829c4c7bd5a11",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "898fc9551a5590d5",
-  "updated": "2026-12-09",
-  "upstream": "2026-12-09"
+  "rules_hash": "0b2f485b772deb46",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -3070,9 +3070,9 @@
   "upstream": "2021-07-27"
  },
  "GFW": {
-  "rules_hash": "06e39781c5301236",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "a7ebd1de965cd5f0",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "Gaijin": {
   "rules_hash": "8ecebd2dd623582a",
@@ -6295,9 +6295,9 @@
   "upstream": "2026-12-10"
  },
  "ProxyGFWlist": {
-  "rules_hash": "72b17b8def657a61",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "338d783429d34eb7",
+  "updated": "2026-12-11",
+  "upstream": "2026-12-11"
  },
  "ProxyTunnels": {
   "rules_hash": "b4a6d933576b3c85",

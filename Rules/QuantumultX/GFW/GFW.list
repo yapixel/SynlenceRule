@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
-# HOST-SUFFIX: 4469
-# TOTAL: 4469
+# UPDATED: 2026-12-11
+# UPSTREAM: 2026-12-11
+# HOST-SUFFIX: 4471
+# TOTAL: 4471
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 HOST-SUFFIX,000webhost.com,GFW
@@ -619,6 +619,7 @@ HOST-SUFFIX,business.page,GFW
 HOST-SUFFIX,businessinsider.com,GFW
 HOST-SUFFIX,businesstoday.com.tw,GFW
 HOST-SUFFIX,busu.org,GFW
+HOST-SUFFIX,buygpt.pro,GFW
 HOST-SUFFIX,buzzorange.com,GFW
 HOST-SUFFIX,buzzsprout.com,GFW
 HOST-SUFFIX,bvpn.com,GFW
@@ -858,6 +859,7 @@ HOST-SUFFIX,codeshare.io,GFW
 HOST-SUFFIX,codeskulptor.org,GFW
 HOST-SUFFIX,cofacts.tw,GFW
 HOST-SUFFIX,coffeemanga.to,GFW
+HOST-SUFFIX,cohere.com,GFW
 HOST-SUFFIX,coinbase.com,GFW
 HOST-SUFFIX,coinbene.com,GFW
 HOST-SUFFIX,coinex.com,GFW

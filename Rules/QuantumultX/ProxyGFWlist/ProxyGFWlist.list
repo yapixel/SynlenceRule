@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
-# HOST-SUFFIX: 4393
-# TOTAL: 4393
+# UPDATED: 2026-12-11
+# UPSTREAM: 2026-12-11
+# HOST-SUFFIX: 4395
+# TOTAL: 4395
 # SOURCES: acl4ssr
 
 HOST-SUFFIX,000webhost.com,ProxyGFWlist
@@ -553,6 +553,7 @@ HOST-SUFFIX,business.page,ProxyGFWlist
 HOST-SUFFIX,businessinsider.com,ProxyGFWlist
 HOST-SUFFIX,businesstoday.com.tw,ProxyGFWlist
 HOST-SUFFIX,busu.org,ProxyGFWlist
+HOST-SUFFIX,buygpt.pro,ProxyGFWlist
 HOST-SUFFIX,buzzorange.com,ProxyGFWlist
 HOST-SUFFIX,buzzsprout.com,ProxyGFWlist
 HOST-SUFFIX,bvpn.com,ProxyGFWlist
@@ -793,6 +794,7 @@ HOST-SUFFIX,codeshare.io,ProxyGFWlist
 HOST-SUFFIX,codeskulptor.org,ProxyGFWlist
 HOST-SUFFIX,cofacts.tw,ProxyGFWlist
 HOST-SUFFIX,coffeemanga.to,ProxyGFWlist
+HOST-SUFFIX,cohere.com,ProxyGFWlist
 HOST-SUFFIX,coinbase.com,ProxyGFWlist
 HOST-SUFFIX,coinbene.com,ProxyGFWlist
 HOST-SUFFIX,coinex.com,ProxyGFWlist

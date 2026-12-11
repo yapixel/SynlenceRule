@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
-# DOMAIN-SUFFIX: 4469
-# TOTAL: 4469
+# UPDATED: 2026-12-11
+# UPSTREAM: 2026-12-11
+# DOMAIN-SUFFIX: 4471
+# TOTAL: 4471
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 domain_suffix_set:
@@ -620,6 +620,7 @@ domain_suffix_set:
   - businessinsider.com
   - businesstoday.com.tw
   - busu.org
+  - buygpt.pro
   - buzzorange.com
   - buzzsprout.com
   - bvpn.com
@@ -859,6 +860,7 @@ domain_suffix_set:
   - codeskulptor.org
   - cofacts.tw
   - coffeemanga.to
+  - cohere.com
   - coinbase.com
   - coinbene.com
   - coinex.com

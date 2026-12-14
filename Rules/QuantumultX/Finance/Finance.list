@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # HOST: 2
-# HOST-SUFFIX: 657
-# TOTAL: 659
+# HOST-SUFFIX: 660
+# TOTAL: 662
 # SOURCES: dlc
 
 HOST,standchartbank.sc.omtrdc.net,Finance
@@ -35,6 +35,7 @@ HOST-SUFFIX,albank.ru,Finance
 HOST-SUFFIX,alefbank.com,Finance
 HOST-SUFFIX,alfa.me,Finance
 HOST-SUFFIX,alfabank.ru,Finance
+HOST-SUFFIX,alfabank.sale,Finance
 HOST-SUFFIX,alfabank.st,Finance
 HOST-SUFFIX,alfadirect.ru,Finance
 HOST-SUFFIX,ankb.ru,Finance
@@ -560,6 +561,7 @@ HOST-SUFFIX,t-investlab.ru,Finance
 HOST-SUFFIX,t-j.ru,Finance
 HOST-SUFFIX,t-ofp.ru,Finance
 HOST-SUFFIX,t-pulse.ru,Finance
+HOST-SUFFIX,t-static-wv.ru,Finance
 HOST-SUFFIX,t-static.ru,Finance
 HOST-SUFFIX,t-stekovka.ru,Finance
 HOST-SUFFIX,t-tech.dev,Finance
@@ -572,6 +574,7 @@ HOST-SUFFIX,tagbank.ru,Finance
 HOST-SUFFIX,tajimabank.co.jp,Finance
 HOST-SUFFIX,tatsotsbank.ru,Finance
 HOST-SUFFIX,tb-esim.ru,Finance
+HOST-SUFFIX,tb.ru,Finance
 HOST-SUFFIX,tbank-online.com,Finance
 HOST-SUFFIX,tbank.ru,Finance
 HOST-SUFFIX,tconf.ru,Finance

@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# HOST-SUFFIX: 354
-# TOTAL: 354
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# HOST-SUFFIX: 357
+# TOTAL: 357
 # SOURCES: dlc
 
 HOST-SUFFIX,2w.ru,BankRu
@@ -22,6 +22,7 @@ HOST-SUFFIX,albank.ru,BankRu
 HOST-SUFFIX,alefbank.com,BankRu
 HOST-SUFFIX,alfa.me,BankRu
 HOST-SUFFIX,alfabank.ru,BankRu
+HOST-SUFFIX,alfabank.sale,BankRu
 HOST-SUFFIX,alfabank.st,BankRu
 HOST-SUFFIX,alfadirect.ru,BankRu
 HOST-SUFFIX,ankb.ru,BankRu
@@ -282,6 +283,7 @@ HOST-SUFFIX,t-investlab.ru,BankRu
 HOST-SUFFIX,t-j.ru,BankRu
 HOST-SUFFIX,t-ofp.ru,BankRu
 HOST-SUFFIX,t-pulse.ru,BankRu
+HOST-SUFFIX,t-static-wv.ru,BankRu
 HOST-SUFFIX,t-static.ru,BankRu
 HOST-SUFFIX,t-stekovka.ru,BankRu
 HOST-SUFFIX,t-tech.dev,BankRu
@@ -293,6 +295,7 @@ HOST-SUFFIX,t.finance,BankRu
 HOST-SUFFIX,tagbank.ru,BankRu
 HOST-SUFFIX,tatsotsbank.ru,BankRu
 HOST-SUFFIX,tb-esim.ru,BankRu
+HOST-SUFFIX,tb.ru,BankRu
 HOST-SUFFIX,tbank-online.com,BankRu
 HOST-SUFFIX,tbank.ru,BankRu
 HOST-SUFFIX,tconf.ru,BankRu

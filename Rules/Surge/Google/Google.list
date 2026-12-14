@@ -3,17 +3,17 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Google 相关域名与 IP规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/80/2c/58802c5d-b492-89d5-62f9-1cd04ea84077/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 3
-# DOMAIN-SUFFIX: 879
+# DOMAIN-SUFFIX: 880
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
 # URL-REGEX: 2
 # USER-AGENT: 3
-# TOTAL: 899
+# TOTAL: 900
 # SOURCES: acl4ssr, dlc, fork
 
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -234,6 +234,7 @@ DOMAIN-SUFFIX,foofle.com
 DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev

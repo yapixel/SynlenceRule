@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: TbankRu 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-04-12
-# HOST-SUFFIX: 110
-# TOTAL: 110
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# HOST-SUFFIX: 112
+# TOTAL: 112
 # SOURCES: dlc
 
 HOST-SUFFIX,2w.ru,TbankRu
@@ -80,6 +80,7 @@ HOST-SUFFIX,t-investlab.ru,TbankRu
 HOST-SUFFIX,t-j.ru,TbankRu
 HOST-SUFFIX,t-ofp.ru,TbankRu
 HOST-SUFFIX,t-pulse.ru,TbankRu
+HOST-SUFFIX,t-static-wv.ru,TbankRu
 HOST-SUFFIX,t-static.ru,TbankRu
 HOST-SUFFIX,t-stekovka.ru,TbankRu
 HOST-SUFFIX,t-tech.dev,TbankRu
@@ -89,6 +90,7 @@ HOST-SUFFIX,t-technologies.ru,TbankRu
 HOST-SUFFIX,t-tolk.ru,TbankRu
 HOST-SUFFIX,t.finance,TbankRu
 HOST-SUFFIX,tb-esim.ru,TbankRu
+HOST-SUFFIX,tb.ru,TbankRu
 HOST-SUFFIX,tbank-online.com,TbankRu
 HOST-SUFFIX,tbank.ru,TbankRu
 HOST-SUFFIX,tconf.ru,TbankRu

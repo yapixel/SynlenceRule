@@ -2,17 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 893
-# TOTAL: 896
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 899
+# TOTAL: 901
 # SOURCES: dlc
 
 payload:
   - 'kp-config-smart-tv.akamaized.net'
   - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'
-  - 'mvideo.edna.io'
   - '+.1917live.red'
   - '+.24h.tv'
   - '+.2gis.ae'
@@ -40,6 +39,7 @@ payload:
   - '+.ahilesva.info'
   - '+.alefbank.com'
   - '+.alfa.me'
+  - '+.alfabank.sale'
   - '+.alfabank.st'
   - '+.algoritmika.org'
   - '+.amt-insurance.com'
@@ -168,6 +168,8 @@ payload:
   - '+.eadaily.net'
   - '+.eadaily.org'
   - '+.eaptechka.online'
+  - '+.edna.id'
+  - '+.edna.io'
   - '+.edu22.info'
   - '+.eligens.cl'
   - '+.eligens.com.br'
@@ -372,6 +374,7 @@ payload:
   - '+.koshelek.app'
   - '+.ktalk.host'
   - '+.ktech.team'
+  - '+.kvantora.ai'
   - '+.lenta.com'
   - '+.lenta.tech'
   - '+.lexgarant.com'
@@ -681,10 +684,12 @@ payload:
   - '+.tinkoff.ai'
   - '+.tinkoffmobile.com'
   - '+.tips.tips'
+  - '+.tiwi.pro'
   - '+.tochka-tech.com'
   - '+.tochka.com'
   - '+.tok.media'
   - '+.tokenator.top'
+  - '+.tomyo.app'
   - '+.trbcdn.net'
   - '+.turbopages.org'
   - '+.tvoyodbo.online'

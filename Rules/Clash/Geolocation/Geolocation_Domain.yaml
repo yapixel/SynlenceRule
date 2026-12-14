@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24098
-# TOTAL: 24237
+# DOMAIN-SUFFIX: 24102
+# TOTAL: 24241
 # SOURCES: dlc
 
 payload:
@@ -1383,6 +1383,7 @@ payload:
   - '+.alexanderstreet.com'
   - '+.alfa.me'
   - '+.alfabank.ru'
+  - '+.alfabank.sale'
   - '+.alfabank.st'
   - '+.alfadirect.ru'
   - '+.alfera.com.hk'
@@ -9065,6 +9066,7 @@ payload:
   - '+.g-tun.com'
   - '+.g-tvapp.com'
   - '+.g-xxxhub.com'
+  - '+.g.ai'
   - '+.g.cn'
   - '+.g.co'
   - '+.g.dev'
@@ -20220,6 +20222,7 @@ payload:
   - '+.t-ofp.ru'
   - '+.t-pulse.ru'
   - '+.t-splines.com'
+  - '+.t-static-wv.ru'
   - '+.t-static.ru'
   - '+.t-stekovka.ru'
   - '+.t-tech.dev'
@@ -20303,6 +20306,7 @@ payload:
   - '+.taylorfrancis.com'
   - '+.tb-esim.ru'
   - '+.tb.pro'
+  - '+.tb.ru'
   - '+.tbank-online.com'
   - '+.tbank.ru'
   - '+.tbib.org'

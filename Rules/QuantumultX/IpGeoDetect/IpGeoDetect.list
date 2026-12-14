@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: IpGeoDetect 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-28
-# HOST: 120
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# HOST: 121
 # HOST-SUFFIX: 1583
-# TOTAL: 1703
+# TOTAL: 1704
 # SOURCES: dlc
 
 HOST,2ip.kamensky-lab.ru,IpGeoDetect
@@ -122,6 +122,7 @@ HOST,myip.sdu.dk,IpGeoDetect
 HOST,myip.serverplus.tw,IpGeoDetect
 HOST,myip.telespex.com,IpGeoDetect
 HOST,myip.valkos.by,IpGeoDetect
+HOST,stat.ripe.net,IpGeoDetect
 HOST,twojeip.wp.pl,IpGeoDetect
 HOST,v6ip.mail.ru,IpGeoDetect
 HOST,v6test.ipgg.cn,IpGeoDetect

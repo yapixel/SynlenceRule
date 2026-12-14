@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24098
+# DOMAIN-SUFFIX: 24102
 # URL-REGEX: 158
-# TOTAL: 24395
+# TOTAL: 24399
 # SOURCES: dlc
 
 domain_set:
@@ -1385,6 +1385,7 @@ domain_suffix_set:
   - alexanderstreet.com
   - alfa.me
   - alfabank.ru
+  - alfabank.sale
   - alfabank.st
   - alfadirect.ru
   - alfera.com.hk
@@ -9067,6 +9068,7 @@ domain_suffix_set:
   - g-tun.com
   - g-tvapp.com
   - g-xxxhub.com
+  - g.ai
   - g.cn
   - g.co
   - g.dev
@@ -20222,6 +20224,7 @@ domain_suffix_set:
   - t-ofp.ru
   - t-pulse.ru
   - t-splines.com
+  - t-static-wv.ru
   - t-static.ru
   - t-stekovka.ru
   - t-tech.dev
@@ -20305,6 +20308,7 @@ domain_suffix_set:
   - taylorfrancis.com
   - tb-esim.ru
   - tb.pro
+  - tb.ru
   - tbank-online.com
   - tbank.ru
   - tbib.org

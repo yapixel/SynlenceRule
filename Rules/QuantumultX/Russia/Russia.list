@@ -2,16 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# HOST: 3
-# HOST-SUFFIX: 893
-# TOTAL: 896
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# HOST: 2
+# HOST-SUFFIX: 899
+# TOTAL: 901
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Russia
-HOST,mvideo.edna.io,Russia
 HOST-SUFFIX,1917live.red,Russia
 HOST-SUFFIX,24h.tv,Russia
 HOST-SUFFIX,2gis.ae,Russia
@@ -39,6 +38,7 @@ HOST-SUFFIX,adygtelecom.com,Russia
 HOST-SUFFIX,ahilesva.info,Russia
 HOST-SUFFIX,alefbank.com,Russia
 HOST-SUFFIX,alfa.me,Russia
+HOST-SUFFIX,alfabank.sale,Russia
 HOST-SUFFIX,alfabank.st,Russia
 HOST-SUFFIX,algoritmika.org,Russia
 HOST-SUFFIX,amt-insurance.com,Russia
@@ -167,6 +167,8 @@ HOST-SUFFIX,eadaily.info,Russia
 HOST-SUFFIX,eadaily.net,Russia
 HOST-SUFFIX,eadaily.org,Russia
 HOST-SUFFIX,eaptechka.online,Russia
+HOST-SUFFIX,edna.id,Russia
+HOST-SUFFIX,edna.io,Russia
 HOST-SUFFIX,edu22.info,Russia
 HOST-SUFFIX,eligens.cl,Russia
 HOST-SUFFIX,eligens.com.br,Russia
@@ -371,6 +373,7 @@ HOST-SUFFIX,koronapay.com,Russia
 HOST-SUFFIX,koshelek.app,Russia
 HOST-SUFFIX,ktalk.host,Russia
 HOST-SUFFIX,ktech.team,Russia
+HOST-SUFFIX,kvantora.ai,Russia
 HOST-SUFFIX,lenta.com,Russia
 HOST-SUFFIX,lenta.tech,Russia
 HOST-SUFFIX,lexgarant.com,Russia
@@ -680,10 +683,12 @@ HOST-SUFFIX,tinkoff-group.com,Russia
 HOST-SUFFIX,tinkoff.ai,Russia
 HOST-SUFFIX,tinkoffmobile.com,Russia
 HOST-SUFFIX,tips.tips,Russia
+HOST-SUFFIX,tiwi.pro,Russia
 HOST-SUFFIX,tochka-tech.com,Russia
 HOST-SUFFIX,tochka.com,Russia
 HOST-SUFFIX,tok.media,Russia
 HOST-SUFFIX,tokenator.top,Russia
+HOST-SUFFIX,tomyo.app,Russia
 HOST-SUFFIX,trbcdn.net,Russia
 HOST-SUFFIX,turbopages.org,Russia
 HOST-SUFFIX,tvoyodbo.online,Russia

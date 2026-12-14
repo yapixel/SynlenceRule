@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-06-14
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7503
-# TOTAL: 7556
+# DOMAIN-SUFFIX: 7504
+# TOTAL: 7557
 # SOURCES: dlc
 
 DOMAIN,adobeereg.com
@@ -3172,6 +3172,7 @@ DOMAIN-SUFFIX,g-ib.sg
 DOMAIN-SUFFIX,g-ib.us
 DOMAIN-SUFFIX,g-technology.com
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev

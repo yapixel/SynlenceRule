@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 312
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108531
+# DOMAIN-SUFFIX: 108493
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 108894
+# TOTAL: 108856
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 no_resolve: true
@@ -1077,7 +1077,6 @@ domain_suffix_set:
   - 07cn.com
   - 07cn.net
   - 07jfrv01301.xin
-  - 07k6np0378.xin
   - 07kacm20339.xin
   - 07sh.com
   - 07swz.com
@@ -1210,7 +1209,6 @@ domain_suffix_set:
   - 0f0lj908444.xin
   - 0f602h26461.xin
   - 0fj5qx12422.xin
-  - 0fl1j80347.xin
   - 0flnis04328.xin
   - 0g1s.com
   - 0ggw7u16311.xin
@@ -1226,7 +1224,6 @@ domain_suffix_set:
   - 0j1oul247.xin
   - 0j3h9616299.xin
   - 0j783008494.xin
-  - 0jb520030.xin
   - 0jl3h724403.xin
   - 0k6dm96.xin
   - 0ka.com
@@ -1235,7 +1232,6 @@ domain_suffix_set:
   - 0kkkkkt.com
   - 0km5ip01196.xin
   - 0krmre24376.xin
-  - 0kt0nm0380.xin
   - 0l2nf218236.xin
   - 0l7mqk1284.xin
   - 0leb5s268.xin
@@ -1257,7 +1253,6 @@ domain_suffix_set:
   - 0okm1a12139.xin
   - 0olgbi04133.xin
   - 0oo70c26213.xin
-  - 0or1h40327.xin
   - 0p.ink
   - 0p21iz0729.xin
   - 0p4ips24224.xin
@@ -6268,7 +6263,6 @@ domain_suffix_set:
   - 5ifit.com
   - 5ifund.com
   - 5igcc.com
-  - 5igcw.com
   - 5igupiao.com
   - 5igzw.com
   - 5ihuish.com
@@ -13966,7 +13960,6 @@ domain_suffix_set:
   - be1775.com
   - be90.com
   - beadwallet.com
-  - beamweldingmachine.com
   - beancomm.com
   - beantechyun.com
   - bear20.com
@@ -14384,7 +14377,6 @@ domain_suffix_set:
   - betaflare.com
   - betahub.tech
   - betaidc.com
-  - betaints.com
   - betamao.me
   - betaquantity.com
   - betasmart.tech
@@ -16520,7 +16512,6 @@ domain_suffix_set:
   - bsbkjt.com
   - bsbsb.cc
   - bsbsb.top
-  - bsbsb.xyz
   - bsbydd.com
   - bscabank.com
   - bsccdn.com
@@ -20437,7 +20428,6 @@ domain_suffix_set:
   - chinagwy.net
   - chinagwy.org
   - chinagwyw.org
-  - chinagzn.com
   - chinahacker.com
   - chinahaixun.com
   - chinaham.com
@@ -21418,7 +21408,6 @@ domain_suffix_set:
   - chuyaer.com
   - chuyu.me
   - chuzhaobiao.com
-  - chvacuum.com
   - chvoice.com
   - chwang.com
   - chwedu.com
@@ -29898,7 +29887,6 @@ domain_suffix_set:
   - e3ol.com
   - e4008.com
   - e5413.com
-  - e5e333e55e5e3d.xyz
   - e5hc.com
   - e5n.com
   - e600.com
@@ -32120,7 +32108,6 @@ domain_suffix_set:
   - fang24k.com
   - fang33.com
   - fang91.com
-  - fang99.cc
   - fang99.com
   - fangbei.org
   - fangcang.com
@@ -40091,7 +40078,6 @@ domain_suffix_set:
   - gxzljx.net
   - gxzlnm.com
   - gxzls.com
-  - gxzlsb.net
   - gxzm.vip
   - gxzmlm.com
   - gxzmrl.com
@@ -40797,7 +40783,6 @@ domain_suffix_set:
   - gzyqwl.net
   - gzytgf.com
   - gzyucai.com
-  - gzyucai.net
   - gzyxedu.net
   - gzyxtech.com
   - gzyycg.com
@@ -41110,7 +41095,6 @@ domain_suffix_set:
   - hainan.net
   - hainan0898.net
   - hainanairlines.com
-  - hainancom.com
   - hainancp.com
   - hainandc.com
   - hainanfp.com
@@ -43093,7 +43077,6 @@ domain_suffix_set:
   - heuvan.com
   - hewaner.com
   - hewascreen.com
-  - heweather.com
   - heweather.net
   - hewebgl.com
   - heweifurniture.com
@@ -47443,7 +47426,6 @@ domain_suffix_set:
   - hzsco.com
   - hzscxsj.com
   - hzsdjzgs.com
-  - hzsdlrmyy.com
   - hzsdyfzfxxx.com
   - hzseedcorp.com
   - hzsgjj.com
@@ -55315,7 +55297,6 @@ domain_suffix_set:
   - kanghe.com
   - kanghu.net
   - kanghuash.com
-  - kanghuayun.com
   - kanghui.com
   - kanghuicy.com
   - kanghuwang.com
@@ -57411,7 +57392,6 @@ domain_suffix_set:
   - laituia.com
   - laituijian.net
   - laiwang.com
-  - laiwo.com
   - laixi.com
   - laixiangzuji.com
   - laixiukeji.com
@@ -59635,7 +59615,6 @@ domain_suffix_set:
   - liuxue86.com
   - liuxuegang.site
   - liuxuehr.com
-  - liuxuekw.com
   - liuxuesmd.com
   - liuxuetown.com
   - liuxuewind.com
@@ -67510,7 +67489,6 @@ domain_suffix_set:
   - nnswdx.com
   - nnsxd.com
   - nnsygs.com
-  - nnsylq.com
   - nnsymy.com
   - nnsynldc.com
   - nnsynqzyyy.com
@@ -68499,7 +68477,6 @@ domain_suffix_set:
   - okooo.com
   - okoooimg.com
   - okplife.com
-  - okpush.com
   - okr.com
   - okrecovery.com
   - oks.ltd
@@ -71108,7 +71085,6 @@ domain_suffix_set:
   - prizesapp.com
   - prjdrj.com
   - prkfyy.com
-  - prnewspress.com
   - pro001.com
   - pro400.com
   - proangela.com
@@ -72714,7 +72690,6 @@ domain_suffix_set:
   - qitianchina.com
   - qitianpower.com
   - qitongxq.com
-  - qituowang.com
   - qiu-ai.com
   - qiu630.com
   - qiubiaoqing.com
@@ -73183,7 +73158,6 @@ domain_suffix_set:
   - qqtouxiangzq.com
   - qqtu8.cc
   - qqtu8.com
-  - qqtz.com
   - qquanquan.com
   - qqumall.com
   - qqurl.com
@@ -74948,7 +74922,6 @@ domain_suffix_set:
   - rinlink.com
   - rinvay.cc
   - rioalc.com
-  - riogene.com
   - riowine.com
   - ripic.xyz
   - rippletek.com
@@ -75276,7 +75249,6 @@ domain_suffix_set:
   - rosedata.com
   - rosefinchfund.com
   - rosesandgold.fun
-  - roseshop.asia
   - rosewin.com
   - rosin-china.com
   - rosirs-edu.com
@@ -79599,7 +79571,6 @@ domain_suffix_set:
   - shuiguobang.com
   - shuihulu.com
   - shuijing100.com
-  - shuijingka.com
   - shuijingwuyu.com
   - shuijingyibai.com
   - shuijinshunzhuang.com
@@ -79911,7 +79882,6 @@ domain_suffix_set:
   - shyueai.com
   - shyueyanghospital.com
   - shyuhuankj.com
-  - shyumin.net
   - shyuwl.com
   - shyuzhai.com
   - shywly.com
@@ -81562,7 +81532,6 @@ domain_suffix_set:
   - souha.net
   - souho.cc
   - souho.net
-  - souiaico.com
   - souid.com
   - souidc.com
   - souidc.org
@@ -81856,7 +81825,6 @@ domain_suffix_set:
   - sqklrq.com
   - sql110.com
   - sqlpub.com
-  - sqlsec.com
   - sqluck.com
   - sqmarathon.com
   - sqmn666.com
@@ -83494,7 +83462,6 @@ domain_suffix_set:
   - sysy.fun
   - sysydz.net
   - sysysjnk.com
-  - syt1000.com
   - sytcke.com
   - sytfgroup.com
   - sytjcc.com
@@ -85931,6 +85898,7 @@ domain_suffix_set:
   - theantiagingshow.com
   - thearenacapital.com
   - theateliercouture.com
+  - theatomdata.com
   - thebeastshop.com
   - thebeijingnews.com
   - thebird-air.com
@@ -89053,7 +89021,6 @@ domain_suffix_set:
   - ugurl.cc
   - ugxsd.com
   - uhabo.com
-  - uhaom.com
   - uhaozu.com
   - uhasadmin.com
   - uhcmu.com
@@ -91009,7 +90976,6 @@ domain_suffix_set:
   - w3xue.com
   - w4vwizxrvepq.com
   - w5.com
-  - w61usi4a.org
   - w7.cc
   - w7000.com
   - w918.com
@@ -98768,7 +98734,6 @@ domain_suffix_set:
   - xuxueli.com
   - xuxusheng.com
   - xuyalipin.com
-  - xuyanmaoyi.com
   - xuyechem.com
   - xuyi.net
   - xuyongrongmei.com
@@ -99930,7 +99895,6 @@ domain_suffix_set:
   - ycpack.net
   - ycpec.com
   - ycphkj.com
-  - ycpinke.com
   - ycpsy.com
   - ycqfw.net
   - ycqin.com
@@ -102948,7 +102912,6 @@ domain_suffix_set:
   - yuekesoft.net
   - yuekeyun.com
   - yuelanxinghe.com
-  - yueleijia.xyz
   - yueliangshi.com
   - yuelongchina.com
   - yuelongdzc168.com
@@ -108019,7 +107982,6 @@ domain_suffix_set:
   - zsufivehos.com
   - zsvsz.com
   - zswater.com
-  - zswebao.shop
   - zswj.com
   - zswmailbox.com
   - zswtjt.com

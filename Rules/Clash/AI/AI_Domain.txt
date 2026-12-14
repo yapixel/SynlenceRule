@@ -95,6 +95,7 @@
 +.events.statsigapi.net
 +.flow.google
 +.flow.google.com
++.g.ai
 +.gateway.ai.cloudflare.com
 +.geller-pa.googleapis.com
 +.gemini.google

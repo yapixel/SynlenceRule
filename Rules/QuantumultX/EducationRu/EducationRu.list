@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯教育类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-19
-# HOST-SUFFIX: 20
-# TOTAL: 20
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# HOST-SUFFIX: 21
+# TOTAL: 21
 # SOURCES: dlc
 
 HOST-SUFFIX,altaiobr04.ru,EducationRu
@@ -27,4 +27,5 @@ HOST-SUFFIX,sgo171.ru,EducationRu
 HOST-SUFFIX,sgo41.ru,EducationRu
 HOST-SUFFIX,sgoedu74.ru,EducationRu
 HOST-SUFFIX,tak-pravilno.com,EducationRu
+HOST-SUFFIX,tomyo.app,EducationRu
 HOST-SUFFIX,ulyanovsk-sgo-cit73.ru,EducationRu

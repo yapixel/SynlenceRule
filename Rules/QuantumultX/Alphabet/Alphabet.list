@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-06-03
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # HOST: 19
-# HOST-SUFFIX: 839
+# HOST-SUFFIX: 840
 # URL-REGEX: 2
-# TOTAL: 860
+# TOTAL: 861
 # SOURCES: dlc
 
 HOST,apps5.oingo.com,Alphabet
@@ -227,6 +227,7 @@ HOST-SUFFIX,foofle.com,Alphabet
 HOST-SUFFIX,froogle.com,Alphabet
 HOST-SUFFIX,fuchsia.dev,Alphabet
 HOST-SUFFIX,g-tun.com,Alphabet
+HOST-SUFFIX,g.ai,Alphabet
 HOST-SUFFIX,g.cn,Alphabet
 HOST-SUFFIX,g.co,Alphabet
 HOST-SUFFIX,g.dev,Alphabet

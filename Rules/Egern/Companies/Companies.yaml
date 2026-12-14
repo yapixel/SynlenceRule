@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-06-14
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7503
+# DOMAIN-SUFFIX: 7504
 # URL-REGEX: 6
-# TOTAL: 7562
+# TOTAL: 7563
 # SOURCES: dlc
 
 domain_set:
@@ -3175,6 +3175,7 @@ domain_suffix_set:
   - g-ib.us
   - g-technology.com
   - g-tun.com
+  - g.ai
   - g.cn
   - g.co
   - g.dev

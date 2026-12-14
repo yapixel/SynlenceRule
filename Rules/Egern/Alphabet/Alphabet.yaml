@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-06-03
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 839
+# DOMAIN-SUFFIX: 840
 # URL-REGEX: 2
-# TOTAL: 860
+# TOTAL: 861
 # SOURCES: dlc
 
 domain_set:
@@ -229,6 +229,7 @@ domain_suffix_set:
   - froogle.com
   - fuchsia.dev
   - g-tun.com
+  - g.ai
   - g.cn
   - g.co
   - g.dev

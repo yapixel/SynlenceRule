@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # HOST: 139
-# HOST-SUFFIX: 24098
+# HOST-SUFFIX: 24102
 # URL-REGEX: 158
-# TOTAL: 24395
+# TOTAL: 24399
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -1383,6 +1383,7 @@ HOST-SUFFIX,alexafund.com.cn,Geolocation
 HOST-SUFFIX,alexanderstreet.com,Geolocation
 HOST-SUFFIX,alfa.me,Geolocation
 HOST-SUFFIX,alfabank.ru,Geolocation
+HOST-SUFFIX,alfabank.sale,Geolocation
 HOST-SUFFIX,alfabank.st,Geolocation
 HOST-SUFFIX,alfadirect.ru,Geolocation
 HOST-SUFFIX,alfera.com.hk,Geolocation
@@ -9065,6 +9066,7 @@ HOST-SUFFIX,g-technology.com,Geolocation
 HOST-SUFFIX,g-tun.com,Geolocation
 HOST-SUFFIX,g-tvapp.com,Geolocation
 HOST-SUFFIX,g-xxxhub.com,Geolocation
+HOST-SUFFIX,g.ai,Geolocation
 HOST-SUFFIX,g.cn,Geolocation
 HOST-SUFFIX,g.co,Geolocation
 HOST-SUFFIX,g.dev,Geolocation
@@ -20220,6 +20222,7 @@ HOST-SUFFIX,t-msedge.net,Geolocation
 HOST-SUFFIX,t-ofp.ru,Geolocation
 HOST-SUFFIX,t-pulse.ru,Geolocation
 HOST-SUFFIX,t-splines.com,Geolocation
+HOST-SUFFIX,t-static-wv.ru,Geolocation
 HOST-SUFFIX,t-static.ru,Geolocation
 HOST-SUFFIX,t-stekovka.ru,Geolocation
 HOST-SUFFIX,t-tech.dev,Geolocation
@@ -20303,6 +20306,7 @@ HOST-SUFFIX,taylorandfrancis.com,Geolocation
 HOST-SUFFIX,taylorfrancis.com,Geolocation
 HOST-SUFFIX,tb-esim.ru,Geolocation
 HOST-SUFFIX,tb.pro,Geolocation
+HOST-SUFFIX,tb.ru,Geolocation
 HOST-SUFFIX,tbank-online.com,Geolocation
 HOST-SUFFIX,tbank.ru,Geolocation
 HOST-SUFFIX,tbib.org,Geolocation

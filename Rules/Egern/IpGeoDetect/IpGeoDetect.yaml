@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: IpGeoDetect 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-28
-# DOMAIN: 120
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
+# DOMAIN: 121
 # DOMAIN-SUFFIX: 1583
-# TOTAL: 1703
+# TOTAL: 1704
 # SOURCES: dlc
 
 domain_set:
@@ -123,6 +123,7 @@ domain_set:
   - myip.serverplus.tw
   - myip.telespex.com
   - myip.valkos.by
+  - stat.ripe.net
   - twojeip.wp.pl
   - v6ip.mail.ru
   - v6test.ipgg.cn

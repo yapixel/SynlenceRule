@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-06-14
+# UPDATED: 2026-12-14
+# UPSTREAM: 2026-12-14
 # HOST: 53
-# HOST-SUFFIX: 7503
+# HOST-SUFFIX: 7504
 # URL-REGEX: 6
-# TOTAL: 7562
+# TOTAL: 7563
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -3173,6 +3173,7 @@ HOST-SUFFIX,g-ib.sg,Companies
 HOST-SUFFIX,g-ib.us,Companies
 HOST-SUFFIX,g-technology.com,Companies
 HOST-SUFFIX,g-tun.com,Companies
+HOST-SUFFIX,g.ai,Companies
 HOST-SUFFIX,g.cn,Companies
 HOST-SUFFIX,g.co,Companies
 HOST-SUFFIX,g.dev,Companies

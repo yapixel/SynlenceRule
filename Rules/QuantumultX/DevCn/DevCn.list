@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国开发类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-31
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 9
-# HOST-SUFFIX: 133
-# TOTAL: 142
+# HOST-SUFFIX: 134
+# TOTAL: 143
 # SOURCES: dlc
 
 HOST,p1-juejin.byteimg.com,DevCn
@@ -98,6 +98,7 @@ HOST-SUFFIX,kaihong.com,DevCn
 HOST-SUFFIX,linglong.space,DevCn
 HOST-SUFFIX,linyaps.org.cn,DevCn
 HOST-SUFFIX,mindspore.cn,DevCn
+HOST-SUFFIX,moark.com,DevCn
 HOST-SUFFIX,mysxl.cn,DevCn
 HOST-SUFFIX,nnthink.com,DevCn
 HOST-SUFFIX,oend.net,DevCn

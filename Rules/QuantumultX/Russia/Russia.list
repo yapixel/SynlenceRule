@@ -5,12 +5,13 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # HOST: 2
-# HOST-SUFFIX: 901
-# TOTAL: 903
+# HOST-SUFFIX: 903
+# TOTAL: 905
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Russia
+HOST-SUFFIX,1440.space,Russia
 HOST-SUFFIX,1917live.red,Russia
 HOST-SUFFIX,24h.tv,Russia
 HOST-SUFFIX,2gis.ae,Russia
@@ -297,6 +298,7 @@ HOST-SUFFIX,icqtoday.com,Russia
 HOST-SUFFIX,icqtutor.com,Russia
 HOST-SUFFIX,icqvideo.com,Russia
 HOST-SUFFIX,ideco.dev,Russia
+HOST-SUFFIX,imob.is,Russia
 HOST-SUFFIX,it-territory.com,Russia
 HOST-SUFFIX,ivi.tv,Russia
 HOST-SUFFIX,ivicdn.tv,Russia

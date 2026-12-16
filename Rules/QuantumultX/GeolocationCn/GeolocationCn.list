@@ -5,9 +5,9 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # HOST: 14
-# HOST-SUFFIX: 8123
+# HOST-SUFFIX: 8126
 # URL-REGEX: 3
-# TOTAL: 8140
+# TOTAL: 8143
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -819,6 +819,7 @@ HOST-SUFFIX,appjiagu.com,GeolocationCn
 HOST-SUFFIX,applogcdn.com,GeolocationCn
 HOST-SUFFIX,applysquare.com,GeolocationCn
 HOST-SUFFIX,applysquare.net,GeolocationCn
+HOST-SUFFIX,appmiaoda.com,GeolocationCn
 HOST-SUFFIX,appracle.com,GeolocationCn
 HOST-SUFFIX,appsimg.com,GeolocationCn
 HOST-SUFFIX,appvipshop.com,GeolocationCn
@@ -4980,6 +4981,7 @@ HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,GeolocationCn
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,GeolocationCn
 HOST-SUFFIX,mndqlib.net,GeolocationCn
 HOST-SUFFIX,mnw.cn,GeolocationCn
+HOST-SUFFIX,moark.com,GeolocationCn
 HOST-SUFFIX,mob.com,GeolocationCn
 HOST-SUFFIX,mobmore.com,GeolocationCn
 HOST-SUFFIX,mobsdks.com,GeolocationCn
@@ -6287,6 +6289,7 @@ HOST-SUFFIX,t1y5.com,GeolocationCn
 HOST-SUFFIX,t3go.cn,GeolocationCn
 HOST-SUFFIX,t8tms.com,GeolocationCn
 HOST-SUFFIX,t9tms.com,GeolocationCn
+HOST-SUFFIX,tabbit.com,GeolocationCn
 HOST-SUFFIX,tacool.com,GeolocationCn
 HOST-SUFFIX,tadu.com,GeolocationCn
 HOST-SUFFIX,tai3.cn,GeolocationCn

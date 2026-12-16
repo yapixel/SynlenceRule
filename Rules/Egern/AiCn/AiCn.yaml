@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 129
-# TOTAL: 131
+# DOMAIN-SUFFIX: 131
+# TOTAL: 133
 # SOURCES: dlc
 
 domain_set:
@@ -19,6 +19,7 @@ domain_suffix_set:
   - antaq.com
   - aorizon.cn
   - api-building.fun
+  - appmiaoda.com
   - askdiandian.com
   - baichuan-ai.com
   - bigmodel.cn
@@ -117,6 +118,7 @@ domain_suffix_set:
   - shunjing.xin
   - skillhub.cn
   - sleeplesshorizon.cn
+  - tabbit.com
   - tapnow.top
   - tcwqqdy.guru
   - tiangong.cn

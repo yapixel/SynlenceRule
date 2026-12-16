@@ -6,11 +6,11 @@
 # UPSTREAM: 2026-12-16
 # DOMAIN: 58
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 211
+# DOMAIN-SUFFIX: 213
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
-# TOTAL: 276
+# TOTAL: 278
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -242,6 +242,7 @@ payload:
   - DOMAIN-SUFFIX,openai.org
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
@@ -267,6 +268,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,themeforest.net

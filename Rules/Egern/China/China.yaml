@@ -6,13 +6,13 @@
 # UPSTREAM: 2026-12-16
 # DOMAIN: 312
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108571
+# DOMAIN-SUFFIX: 108572
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108938
+# TOTAL: 108939
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -84491,6 +84491,7 @@ domain_suffix_set:
   - taaas.org
   - taagoo.com
   - tabalt.net
+  - tabbit.com
   - tabbitbrowser.com
   - tableauxmly.com
   - tabuzhe.com

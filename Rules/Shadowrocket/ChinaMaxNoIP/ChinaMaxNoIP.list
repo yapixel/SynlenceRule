@@ -6,11 +6,11 @@
 # UPSTREAM: 2026-12-16
 # DOMAIN: 312
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108571
+# DOMAIN-SUFFIX: 108572
 # DOMAIN-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108923
+# TOTAL: 108924
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,2mdn-cn.net
@@ -84486,6 +84486,7 @@ DOMAIN-SUFFIX,ta39.com
 DOMAIN-SUFFIX,taaas.org
 DOMAIN-SUFFIX,taagoo.com
 DOMAIN-SUFFIX,tabalt.net
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tabbitbrowser.com
 DOMAIN-SUFFIX,tableauxmly.com
 DOMAIN-SUFFIX,tabuzhe.com

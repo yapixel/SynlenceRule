@@ -2,17 +2,18 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: IpGeoDetect 相关域名规则
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
-# DOMAIN: 121
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN: 122
 # DOMAIN-SUFFIX: 1583
-# TOTAL: 1704
+# TOTAL: 1705
 # SOURCES: dlc
 
 domain_set:
   - 2ip.kamensky-lab.ru
   - 2ip.telecom24.link
   - am.i.mullvad.net
+  - api.beacondb.net
   - check.torproject.org
   - checkip.amazonaws.com
   - checkip.dns.he.net

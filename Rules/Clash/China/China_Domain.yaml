@@ -5,8 +5,8 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 312
-# DOMAIN-SUFFIX: 108571
-# TOTAL: 108883
+# DOMAIN-SUFFIX: 108572
+# TOTAL: 108884
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -84483,6 +84483,7 @@ payload:
   - '+.taaas.org'
   - '+.taagoo.com'
   - '+.tabalt.net'
+  - '+.tabbit.com'
   - '+.tabbitbrowser.com'
   - '+.tableauxmly.com'
   - '+.tabuzhe.com'

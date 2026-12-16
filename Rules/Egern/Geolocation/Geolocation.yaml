@@ -5,9 +5,9 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24110
+# DOMAIN-SUFFIX: 24112
 # URL-REGEX: 157
-# TOTAL: 24406
+# TOTAL: 24408
 # SOURCES: dlc
 
 domain_set:
@@ -16286,6 +16286,7 @@ domain_suffix_set:
   - opac-project.eu
   - openai.com
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - openamt.com
   - openapiplatform.com
@@ -20238,6 +20239,7 @@ domain_suffix_set:
   - t.me
   - t2.ru
   - t66y.com
+  - tabbit.ai
   - taboola.com
   - tabooporn.tv
   - tabooporns.com

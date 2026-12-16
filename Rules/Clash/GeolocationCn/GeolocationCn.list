@@ -5,8 +5,8 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8123
-# TOTAL: 8137
+# DOMAIN-SUFFIX: 8126
+# TOTAL: 8140
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -818,6 +818,7 @@ DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,appvipshop.com
@@ -4979,6 +4980,7 @@ DOMAIN-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mndqlib.net
 DOMAIN-SUFFIX,mnw.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobmore.com
 DOMAIN-SUFFIX,mobsdks.com
@@ -6286,6 +6288,7 @@ DOMAIN-SUFFIX,t1y5.com
 DOMAIN-SUFFIX,t3go.cn
 DOMAIN-SUFFIX,t8tms.com
 DOMAIN-SUFFIX,t9tms.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tacool.com
 DOMAIN-SUFFIX,tadu.com
 DOMAIN-SUFFIX,tai3.cn

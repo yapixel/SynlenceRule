@@ -6,13 +6,13 @@
 # UPSTREAM: 2026-12-16
 # DOMAIN: 312
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108571
+# DOMAIN-SUFFIX: 108572
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8018
 # IP-CIDR6: 7206
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 124147
+# TOTAL: 124148
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,2mdn-cn.net
@@ -84488,6 +84488,7 @@ DOMAIN-SUFFIX,ta39.com
 DOMAIN-SUFFIX,taaas.org
 DOMAIN-SUFFIX,taagoo.com
 DOMAIN-SUFFIX,tabalt.net
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tabbitbrowser.com
 DOMAIN-SUFFIX,tableauxmly.com
 DOMAIN-SUFFIX,tabuzhe.com

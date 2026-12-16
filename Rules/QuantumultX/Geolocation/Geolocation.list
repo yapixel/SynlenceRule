@@ -5,9 +5,9 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # HOST: 139
-# HOST-SUFFIX: 24110
+# HOST-SUFFIX: 24112
 # URL-REGEX: 157
-# TOTAL: 24406
+# TOTAL: 24408
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -16284,6 +16284,7 @@ HOST-SUFFIX,op7979.com,Geolocation
 HOST-SUFFIX,opac-project.eu,Geolocation
 HOST-SUFFIX,openai.com,Geolocation
 HOST-SUFFIX,openai.org,Geolocation
+HOST-SUFFIX,openaifoundation.org,Geolocation
 HOST-SUFFIX,openaimerge.com,Geolocation
 HOST-SUFFIX,openamt.com,Geolocation
 HOST-SUFFIX,openapiplatform.com,Geolocation
@@ -20236,6 +20237,7 @@ HOST-SUFFIX,t.finance,Geolocation
 HOST-SUFFIX,t.me,Geolocation
 HOST-SUFFIX,t2.ru,Geolocation
 HOST-SUFFIX,t66y.com,Geolocation
+HOST-SUFFIX,tabbit.ai,Geolocation
 HOST-SUFFIX,taboola.com,Geolocation
 HOST-SUFFIX,tabooporn.tv,Geolocation
 HOST-SUFFIX,tabooporns.com,Geolocation

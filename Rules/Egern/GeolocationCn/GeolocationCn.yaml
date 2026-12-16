@@ -5,9 +5,9 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8123
+# DOMAIN-SUFFIX: 8126
 # URL-REGEX: 3
-# TOTAL: 8140
+# TOTAL: 8143
 # SOURCES: dlc
 
 domain_set:
@@ -821,6 +821,7 @@ domain_suffix_set:
   - applogcdn.com
   - applysquare.com
   - applysquare.net
+  - appmiaoda.com
   - appracle.com
   - appsimg.com
   - appvipshop.com
@@ -4982,6 +4983,7 @@ domain_suffix_set:
   - mnc015.mcc460.pub.3gppnetwork.org
   - mndqlib.net
   - mnw.cn
+  - moark.com
   - mob.com
   - mobmore.com
   - mobsdks.com
@@ -6289,6 +6291,7 @@ domain_suffix_set:
   - t3go.cn
   - t8tms.com
   - t9tms.com
+  - tabbit.com
   - tacool.com
   - tadu.com
   - tai3.cn

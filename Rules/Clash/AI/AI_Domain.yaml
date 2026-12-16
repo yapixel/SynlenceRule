@@ -5,8 +5,8 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 58
-# DOMAIN-SUFFIX: 211
-# TOTAL: 269
+# DOMAIN-SUFFIX: 213
+# TOTAL: 271
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -238,6 +238,7 @@ payload:
   - '+.openai.org'
   - '+.openaiapi-site.azureedge.net'
   - '+.openaicom.imgix.net'
+  - '+.openaifoundation.org'
   - '+.openaimerge.com'
   - '+.openart.ai'
   - '+.openclaw.ai'
@@ -263,6 +264,7 @@ payload:
   - '+.spicywriter.com'
   - '+.stitch.withgoogle.com'
   - '+.syntx.ai'
+  - '+.tabbit.ai'
   - '+.talkai.info'
   - '+.tapnow.ai'
   - '+.themeforest.net'

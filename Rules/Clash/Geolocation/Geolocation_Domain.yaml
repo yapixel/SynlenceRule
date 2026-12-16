@@ -5,8 +5,8 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24110
-# TOTAL: 24249
+# DOMAIN-SUFFIX: 24112
+# TOTAL: 24251
 # SOURCES: dlc
 
 payload:
@@ -16284,6 +16284,7 @@ payload:
   - '+.opac-project.eu'
   - '+.openai.com'
   - '+.openai.org'
+  - '+.openaifoundation.org'
   - '+.openaimerge.com'
   - '+.openamt.com'
   - '+.openapiplatform.com'
@@ -20236,6 +20237,7 @@ payload:
   - '+.t.me'
   - '+.t2.ru'
   - '+.t66y.com'
+  - '+.tabbit.ai'
   - '+.taboola.com'
   - '+.tabooporn.tv'
   - '+.tabooporns.com'

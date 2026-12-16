@@ -5,13 +5,14 @@
 # UPDATED: 2026-12-16
 # UPSTREAM: 2026-12-16
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 901
-# TOTAL: 903
+# DOMAIN-SUFFIX: 903
+# TOTAL: 905
 # SOURCES: dlc
 
 payload:
   - 'kp-config-smart-tv.akamaized.net'
   - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'
+  - '+.1440.space'
   - '+.1917live.red'
   - '+.24h.tv'
   - '+.2gis.ae'
@@ -298,6 +299,7 @@ payload:
   - '+.icqtutor.com'
   - '+.icqvideo.com'
   - '+.ideco.dev'
+  - '+.imob.is'
   - '+.it-territory.com'
   - '+.ivi.tv'
   - '+.ivicdn.tv'

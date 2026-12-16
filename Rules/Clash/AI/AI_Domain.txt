@@ -168,6 +168,7 @@
 +.openai.org
 +.openaiapi-site.azureedge.net
 +.openaicom.imgix.net
++.openaifoundation.org
 +.openaimerge.com
 +.openart.ai
 +.openclaw.ai
@@ -193,6 +194,7 @@
 +.spicywriter.com
 +.stitch.withgoogle.com
 +.syntx.ai
++.tabbit.ai
 +.talkai.info
 +.tapnow.ai
 +.themeforest.net

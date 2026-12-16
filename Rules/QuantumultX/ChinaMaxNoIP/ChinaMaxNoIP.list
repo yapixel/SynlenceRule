@@ -6,11 +6,11 @@
 # UPSTREAM: 2026-12-16
 # HOST: 312
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108571
+# HOST-SUFFIX: 108572
 # HOST-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108923
+# TOTAL: 108924
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 HOST,2mdn-cn.net,ChinaMaxNoIP
@@ -84486,6 +84486,7 @@ HOST-SUFFIX,ta39.com,ChinaMaxNoIP
 HOST-SUFFIX,taaas.org,ChinaMaxNoIP
 HOST-SUFFIX,taagoo.com,ChinaMaxNoIP
 HOST-SUFFIX,tabalt.net,ChinaMaxNoIP
+HOST-SUFFIX,tabbit.com,ChinaMaxNoIP
 HOST-SUFFIX,tabbitbrowser.com,ChinaMaxNoIP
 HOST-SUFFIX,tableauxmly.com,ChinaMaxNoIP
 HOST-SUFFIX,tabuzhe.com,ChinaMaxNoIP

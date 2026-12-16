@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 2
-# HOST-SUFFIX: 129
-# TOTAL: 131
+# HOST-SUFFIX: 131
+# TOTAL: 133
 # SOURCES: dlc
 
 HOST,ai.zhaomi.cn,AiCn
@@ -17,6 +17,7 @@ HOST-SUFFIX,antafu.com,AiCn
 HOST-SUFFIX,antaq.com,AiCn
 HOST-SUFFIX,aorizon.cn,AiCn
 HOST-SUFFIX,api-building.fun,AiCn
+HOST-SUFFIX,appmiaoda.com,AiCn
 HOST-SUFFIX,askdiandian.com,AiCn
 HOST-SUFFIX,baichuan-ai.com,AiCn
 HOST-SUFFIX,bigmodel.cn,AiCn
@@ -115,6 +116,7 @@ HOST-SUFFIX,sensetime.com,AiCn
 HOST-SUFFIX,shunjing.xin,AiCn
 HOST-SUFFIX,skillhub.cn,AiCn
 HOST-SUFFIX,sleeplesshorizon.cn,AiCn
+HOST-SUFFIX,tabbit.com,AiCn
 HOST-SUFFIX,tapnow.top,AiCn
 HOST-SUFFIX,tcwqqdy.guru,AiCn
 HOST-SUFFIX,tiangong.cn,AiCn

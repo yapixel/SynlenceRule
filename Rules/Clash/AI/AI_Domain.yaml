@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 58
-# DOMAIN-SUFFIX: 210
-# TOTAL: 268
+# DOMAIN-SUFFIX: 211
+# TOTAL: 269
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -270,6 +270,7 @@ payload:
   - '+.tripo3d.ai'
   - '+.turn.livekit.cloud'
   - '+.typesafe.ai'
+  - '+.undetectable.ai'
   - '+.vibes.ai'
   - '+.windsurf.build'
   - '+.windsurf.com'

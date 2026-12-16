@@ -2,15 +2,20 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Timeweb托管
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-17
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 # SOURCES: dlc
 
 payload:
   - '+.timeweb.cloud'
   - '+.timeweb.com'
+  - '+.timeweb.org'
   - '+.timeweb.tech'
   - '+.timewebcloud.kz'
+  - '+.tw1.ru'
+  - '+.tw1.su'
+  - '+.twc1.net'
   - '+.twcstorage.ru'
+  - '+.webtm.ru'

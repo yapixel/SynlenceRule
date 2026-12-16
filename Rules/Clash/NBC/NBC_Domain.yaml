@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: NBC 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/7b/ac/b87bac70-bef5-d977-b990-7b8ec08e3c85/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
-# TOTAL: 22
+# DOMAIN-SUFFIX: 44
+# TOTAL: 45
 # SOURCES: fork, lmfirefly
 
 payload:
@@ -15,21 +15,44 @@ payload:
   - '+.bravotv.com'
   - '+.cnbc.com'
   - '+.cnbcfm.com'
+  - '+.dreamworks.com'
   - '+.eluniverso.com'
   - '+.eonline.com'
+  - '+.focusfeatures.com'
+  - '+.hayu.com'
+  - '+.illumination.com'
   - '+.msnbc.com'
   - '+.nbc-sports.go-vip.net'
   - '+.nbc.co'
   - '+.nbc.com'
   - '+.nbcnews.com'
+  - '+.nbcolympics.com'
   - '+.nbcsports.com'
   - '+.nbcsports.h-cdn.com'
   - '+.nbcudigitaladops.com'
+  - '+.nbcumv.com'
   - '+.nbcuni.com'
+  - '+.nbcunicareers.com'
+  - '+.nbcuniversal.com'
+  - '+.nbcuniversalprivacy.com'
   - '+.oxygen.com'
   - '+.peacocktv.com'
   - '+.s-nbcnews.com'
   - '+.syfy.com'
   - '+.telemundo.com'
+  - '+.udxfpp.com'
+  - '+.universalbeijingresort.com'
+  - '+.universalhorrorunleashed.com'
   - '+.universalkids.com'
+  - '+.universalkidsresort.com'
+  - '+.universalorlando.com'
+  - '+.universalpictures.co.uk'
+  - '+.universalpictures.com'
+  - '+.universalpicturesathome.com'
+  - '+.universalpicturesinternational.com'
+  - '+.universalproductsexperiences.com'
+  - '+.universalstudioshollywood.com'
+  - '+.universalukproject.co.uk'
+  - '+.uphe.com'
   - '+.usanetwork.com'
+  - '+.usj.co.jp'

@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 100
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29116
+# DOMAIN-SUFFIX: 29126
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29346
+# TOTAL: 29356
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -1536,6 +1536,7 @@ payload:
   - DOMAIN-SUFFIX,alexlur.org
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,alfera.com.hk
@@ -24039,6 +24040,7 @@ payload:
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
   - DOMAIN-SUFFIX,t-splines.com
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -24182,6 +24184,7 @@ payload:
   - DOMAIN-SUFFIX,taylorfrancis.com
   - DOMAIN-SUFFIX,tb-esim.ru
   - DOMAIN-SUFFIX,tb.pro
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tbcollege.org
@@ -24806,6 +24809,7 @@ payload:
   - DOMAIN-SUFFIX,timestalks.com
   - DOMAIN-SUFFIX,timeweb.cloud
   - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
   - DOMAIN-SUFFIX,timi1.me
@@ -25348,6 +25352,8 @@ payload:
   - DOMAIN-SUFFIX,tw-blog.com
   - DOMAIN-SUFFIX,tw-npo.org
   - DOMAIN-SUFFIX,tw01.org
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
   - DOMAIN-SUFFIX,tw985.com
   - DOMAIN-SUFFIX,twaitter.com
   - DOMAIN-SUFFIX,twapperkeeper.com
@@ -25358,6 +25364,7 @@ payload:
   - DOMAIN-SUFFIX,twbbs.org
   - DOMAIN-SUFFIX,twbbs.tw
   - DOMAIN-SUFFIX,twblogger.com
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twca.com.tw
   - DOMAIN-SUFFIX,twcomix.com
   - DOMAIN-SUFFIX,twcstorage.ru
@@ -25668,6 +25675,7 @@ payload:
   - DOMAIN-SUFFIX,underhentai.net
   - DOMAIN-SUFFIX,underlords.com
   - DOMAIN-SUFFIX,underwoodammo.com
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,unext-info.jp
   - DOMAIN-SUFFIX,unext.co.jp
   - DOMAIN-SUFFIX,unext.jp
@@ -27129,6 +27137,7 @@ payload:
   - DOMAIN-SUFFIX,website.new
   - DOMAIN-SUFFIX,websitepulse.com
   - DOMAIN-SUFFIX,websnapr.com
+  - DOMAIN-SUFFIX,webtm.ru
   - DOMAIN-SUFFIX,webtoons.com
   - DOMAIN-SUFFIX,webtoonscorp.com
   - DOMAIN-SUFFIX,webtype.com
@@ -28753,6 +28762,7 @@ payload:
   - DOMAIN-SUFFIX,youtrannytube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube.ae
   - DOMAIN-SUFFIX,youtube.al

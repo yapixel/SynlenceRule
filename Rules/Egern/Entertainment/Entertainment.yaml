@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-22
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 222
-# DOMAIN-SUFFIX: 1872
+# DOMAIN-SUFFIX: 1873
 # URL-REGEX: 10
-# TOTAL: 2104
+# TOTAL: 2105
 # SOURCES: dlc
 
 domain_set:
@@ -1922,6 +1922,7 @@ domain_suffix_set:
   - yourfantasybeginsnow.com
   - youtu.be
   - youtube
+  - youtube-3rd-party.com
   - youtube-nocookie.com
   - youtube-ui.l.google.com
   - youtube.ae

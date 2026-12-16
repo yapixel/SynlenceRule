@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 网宿科技
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 189
-# TOTAL: 189
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 193
+# TOTAL: 193
 # SOURCES: fork, lmfirefly
 
 payload:
@@ -33,6 +33,7 @@ payload:
   - '+.cdnexus.com'
   - '+.cdngtm.cn'
   - '+.cdngtm.com'
+  - '+.cdnmg.com'
   - '+.chinanetcenter.com'
   - '+.cloudcdnvip.com'
   - '+.cnccdn.com'
@@ -56,6 +57,7 @@ payload:
   - '+.lxdas.com'
   - '+.lxdfs.com'
   - '+.lxdms.com'
+  - '+.lxdns.cn'
   - '+.lxdns.com'
   - '+.lxdns.info'
   - '+.lxdns.net'
@@ -73,6 +75,7 @@ payload:
   - '+.mwcloudcdn.com'
   - '+.mwcname.com'
   - '+.mywirebox.com'
+  - '+.npsv6.com'
   - '+.ogccdn.com'
   - '+.ourcdns.com'
   - '+.ourcloudsec.com'
@@ -173,6 +176,7 @@ payload:
   - '+.wsdvs.com'
   - '+.wsdvs.net'
   - '+.wsfdn.com'
+  - '+.wsglb.com'
   - '+.wsglb.net'
   - '+.wsglb0.com'
   - '+.wsgtm1.com'

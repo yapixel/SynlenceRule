@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 七牛云
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 53
-# TOTAL: 53
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# HOST-SUFFIX: 54
+# TOTAL: 54
 # SOURCES: fork, lmfirefly
 
 HOST-SUFFIX,atlab.ai,QiNiuYun
@@ -60,4 +60,5 @@ HOST-SUFFIX,qnsdk.com,QiNiuYun
 HOST-SUFFIX,qnssl.com,QiNiuYun
 HOST-SUFFIX,qnydns.com,QiNiuYun
 HOST-SUFFIX,qnydns.net,QiNiuYun
+HOST-SUFFIX,staticfile.net,QiNiuYun
 HOST-SUFFIX,staticfile.org,QiNiuYun

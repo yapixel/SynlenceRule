@@ -3,16 +3,17 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 酷狗/酷我
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/f6/33/a0f63371-212b-58b4-e903-57d0a28d9852/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 19
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 28
 # IP-CIDR: 90
-# TOTAL: 109
+# TOTAL: 118
 # SOURCES: fork, lmfirefly
 
 no_resolve: true
 domain_suffix_set:
   - 2496.cn
+  - fanxingliveshow.com
   - gouwo.com
   - kgimg.com
   - kglink.cn
@@ -24,7 +25,15 @@ domain_suffix_set:
   - kugoo.com
   - kugou.com
   - kugou.net
+  - kugouaudio.com
   - kugouipv6.com
+  - kugoukid.com
+  - kugouliveshow.com
+  - kugouringtone.com
+  - kugousenior.com
+  - kugoustore.com
+  - kugouvoice.com
+  - kugouyouth.com
   - kumi.com
   - kuwo.cn
   - shuoba.com

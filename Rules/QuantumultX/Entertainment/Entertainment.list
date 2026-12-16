@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-22
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 222
-# HOST-SUFFIX: 1872
+# HOST-SUFFIX: 1873
 # URL-REGEX: 10
-# TOTAL: 2104
+# TOTAL: 2105
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
@@ -1920,6 +1920,7 @@ HOST-SUFFIX,yostarplat.com,Entertainment
 HOST-SUFFIX,yourfantasybeginsnow.com,Entertainment
 HOST-SUFFIX,youtu.be,Entertainment
 HOST-SUFFIX,youtube,Entertainment
+HOST-SUFFIX,youtube-3rd-party.com,Entertainment
 HOST-SUFFIX,youtube-nocookie.com,Entertainment
 HOST-SUFFIX,youtube-ui.l.google.com,Entertainment
 HOST-SUFFIX,youtube.ae,Entertainment

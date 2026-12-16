@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 14
-# HOST-SUFFIX: 8124
+# HOST-SUFFIX: 8123
 # URL-REGEX: 3
-# TOTAL: 8141
+# TOTAL: 8140
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -458,7 +458,6 @@ HOST-SUFFIX,8gcdp.cn,GeolocationCn
 HOST-SUFFIX,8m2.net,GeolocationCn
 HOST-SUFFIX,8n82b.cn,GeolocationCn
 HOST-SUFFIX,8uri.cn,GeolocationCn
-HOST-SUFFIX,900.la,GeolocationCn
 HOST-SUFFIX,900cha.com,GeolocationCn
 HOST-SUFFIX,91.com,GeolocationCn
 HOST-SUFFIX,917.com,GeolocationCn

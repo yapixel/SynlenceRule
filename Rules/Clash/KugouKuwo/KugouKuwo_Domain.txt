@@ -1,4 +1,5 @@
 +.2496.cn
++.fanxingliveshow.com
 +.gouwo.com
 +.kgimg.com
 +.kglink.cn
@@ -10,7 +11,15 @@
 +.kugoo.com
 +.kugou.com
 +.kugou.net
++.kugouaudio.com
 +.kugouipv6.com
++.kugoukid.com
++.kugouliveshow.com
++.kugouringtone.com
++.kugousenior.com
++.kugoustore.com
++.kugouvoice.com
++.kugouyouth.com
 +.kumi.com
 +.kuwo.cn
 +.shuoba.com

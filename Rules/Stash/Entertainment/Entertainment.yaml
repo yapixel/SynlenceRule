@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-22
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 222
-# DOMAIN-SUFFIX: 1872
-# TOTAL: 2094
+# DOMAIN-SUFFIX: 1873
+# TOTAL: 2095
 # SOURCES: dlc
 
 payload:
@@ -1920,6 +1920,7 @@ payload:
   - DOMAIN-SUFFIX,yourfantasybeginsnow.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae

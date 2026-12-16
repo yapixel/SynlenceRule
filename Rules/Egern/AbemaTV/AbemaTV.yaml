@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: AbemaTV 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/71/2a/3a712a80-6fc4-a8d1-59a4-3881f6825c7d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-21
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 23
 # USER-AGENT: 1
-# TOTAL: 23
+# TOTAL: 24
 # SOURCES: acl4ssr, fork, lmfirefly
 
 domain_suffix_set:
@@ -15,6 +15,7 @@ domain_suffix_set:
   - abema.io
   - abema.tv
   - abematv.akamaized.net
+  - abematv.co.jp
   - adx.promo
   - ameba.jp
   - amebame.com

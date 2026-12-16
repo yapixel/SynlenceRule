@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 840
+# DOMAIN-SUFFIX: 842
 # URL-REGEX: 2
-# TOTAL: 861
+# TOTAL: 863
 # SOURCES: dlc
 
 domain_set:
@@ -210,6 +210,7 @@ domain_suffix_set:
   - doubleclick-cn.net
   - doubleclick.cn
   - doubleclick.com
+  - doubleclick.ne.jp
   - doubleclick.net
   - episodic.com
   - fastlane.ci
@@ -705,6 +706,7 @@ domain_suffix_set:
   - xplr.co
   - youtu.be
   - youtube
+  - youtube-3rd-party.com
   - youtube-nocookie.com
   - youtube.ae
   - youtube.al

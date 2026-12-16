@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 奇虎360
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/90/1a/74901ae7-dafe-7d73-e685-b96d2b2d7463/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 259
-# TOTAL: 259
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 279
+# TOTAL: 279
 # SOURCES: acl4ssr, fork, lmfirefly
 
 payload:
@@ -21,6 +21,7 @@ payload:
   - '+.360-jr.com'
   - '+.360.cn'
   - '+.360.com'
+  - '+.360.net'
   - '+.3600.com'
   - '+.360adlab.cn'
   - '+.360adlab.com'
@@ -68,6 +69,7 @@ payload:
   - '+.360qurl.cn'
   - '+.360qyaq.com'
   - '+.360safe.com'
+  - '+.360scdn.com'
   - '+.360shouji.com'
   - '+.360shuke.com'
   - '+.360sjyh.cn'
@@ -84,6 +86,7 @@ payload:
   - '+.360totalsecurity.com'
   - '+.360tpcdn.cn'
   - '+.360tpcdn.com'
+  - '+.360tres.com'
   - '+.360vcloud.com'
   - '+.360vcloud.net'
   - '+.360webcache.com'
@@ -106,13 +109,16 @@ payload:
   - '+.aixinhaitun.cn'
   - '+.aixinhaitun.com'
   - '+.aixinhaitun.com.cn'
+  - '+.anquan'
   - '+.anquanke.com'
   - '+.appjiagu.com'
   - '+.as84e.cn'
   - '+.b0xot.cn'
   - '+.b1pnz.cn'
   - '+.b8zey.cn'
+  - '+.baomitu.com'
   - '+.bbm0v.cn'
+  - '+.beifangsl.cn'
   - '+.bogg4.cn'
   - '+.brmnq.com'
   - '+.by0pq.cn'
@@ -132,6 +138,7 @@ payload:
   - '+.dgno3.cn'
   - '+.dhrest.com'
   - '+.dhrest2.com'
+  - '+.dhsvc.cn'
   - '+.dj3ba.cn'
   - '+.druqq.cn'
   - '+.du6fk.cn'
@@ -182,6 +189,8 @@ payload:
   - '+.luyou360.cn'
   - '+.mgamer.cn'
   - '+.monidata.com'
+  - '+.n.cn'
+  - '+.namiso.com'
   - '+.ncfimg.com'
   - '+.nelab-bdst.org.cn'
   - '+.nicaifu.com'
@@ -217,6 +226,8 @@ payload:
   - '+.qhtui.com'
   - '+.qhupdate.cn'
   - '+.qhupdate.com'
+  - '+.qifu.com'
+  - '+.qifu.tech'
   - '+.qihoo.cn'
   - '+.qihoo.com'
   - '+.qihoo.com.cn'
@@ -238,9 +249,11 @@ payload:
   - '+.securityinsight.com.cn'
   - '+.shanghaiqihu.cn'
   - '+.shanghaiqihu.com'
+  - '+.shouji'
   - '+.so.com'
   - '+.sou.cn'
   - '+.sou.com'
+  - '+.starworldgames.com'
   - '+.syscan360.com'
   - '+.syscan360.net'
   - '+.syscan360.org'
@@ -250,12 +263,16 @@ payload:
   - '+.vcloudgtm.cn'
   - '+.vcloudgtm.com'
   - '+.vcloudgtm.net'
+  - '+.warsaga.cn'
   - '+.wggames.cn'
   - '+.worldofship.cn'
   - '+.worldoftank.cn'
+  - '+.worldoftanks.cn'
+  - '+.worldoftanks.com.cn'
   - '+.wotgame.cn'
   - '+.wowsgame.cn'
   - '+.woxihuan.com'
+  - '+.wukongsafe.cn'
   - '+.wztsy.cn'
   - '+.wztsy.com'
   - '+.xianousiqi.com'
@@ -266,6 +283,9 @@ payload:
   - '+.yiwanzhushou.com'
   - '+.youhua.com'
   - '+.your360loans.com'
+  - '+.yun'
   - '+.yunpan.cn'
   - '+.yunpan.com'
   - '+.yunpan.com.cn'
+  - '+.zhaomi.cn'
+  - '+.zhaomishijie.com'

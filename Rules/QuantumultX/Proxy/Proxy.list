@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 100
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29116
+# HOST-SUFFIX: 29126
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29346
+# TOTAL: 29356
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 HOST,1password.drift.click,Proxy
@@ -1535,6 +1535,7 @@ HOST-SUFFIX,alexanderstreet.com,Proxy
 HOST-SUFFIX,alexlur.org,Proxy
 HOST-SUFFIX,alfa.me,Proxy
 HOST-SUFFIX,alfabank.ru,Proxy
+HOST-SUFFIX,alfabank.sale,Proxy
 HOST-SUFFIX,alfabank.st,Proxy
 HOST-SUFFIX,alfadirect.ru,Proxy
 HOST-SUFFIX,alfera.com.hk,Proxy
@@ -24038,6 +24039,7 @@ HOST-SUFFIX,t-msedge.net,Proxy
 HOST-SUFFIX,t-ofp.ru,Proxy
 HOST-SUFFIX,t-pulse.ru,Proxy
 HOST-SUFFIX,t-splines.com,Proxy
+HOST-SUFFIX,t-static-wv.ru,Proxy
 HOST-SUFFIX,t-static.ru,Proxy
 HOST-SUFFIX,t-stekovka.ru,Proxy
 HOST-SUFFIX,t-tech.dev,Proxy
@@ -24181,6 +24183,7 @@ HOST-SUFFIX,taylorandfrancis.com,Proxy
 HOST-SUFFIX,taylorfrancis.com,Proxy
 HOST-SUFFIX,tb-esim.ru,Proxy
 HOST-SUFFIX,tb.pro,Proxy
+HOST-SUFFIX,tb.ru,Proxy
 HOST-SUFFIX,tbank-online.com,Proxy
 HOST-SUFFIX,tbank.ru,Proxy
 HOST-SUFFIX,tbcollege.org,Proxy
@@ -24805,6 +24808,7 @@ HOST-SUFFIX,timesnownews.com,Proxy
 HOST-SUFFIX,timestalks.com,Proxy
 HOST-SUFFIX,timeweb.cloud,Proxy
 HOST-SUFFIX,timeweb.com,Proxy
+HOST-SUFFIX,timeweb.org,Proxy
 HOST-SUFFIX,timeweb.tech,Proxy
 HOST-SUFFIX,timewebcloud.kz,Proxy
 HOST-SUFFIX,timi1.me,Proxy
@@ -25347,6 +25351,8 @@ HOST-SUFFIX,tvunetworks.com,Proxy
 HOST-SUFFIX,tw-blog.com,Proxy
 HOST-SUFFIX,tw-npo.org,Proxy
 HOST-SUFFIX,tw01.org,Proxy
+HOST-SUFFIX,tw1.ru,Proxy
+HOST-SUFFIX,tw1.su,Proxy
 HOST-SUFFIX,tw985.com,Proxy
 HOST-SUFFIX,twaitter.com,Proxy
 HOST-SUFFIX,twapperkeeper.com,Proxy
@@ -25357,6 +25363,7 @@ HOST-SUFFIX,twbbs.net.tw,Proxy
 HOST-SUFFIX,twbbs.org,Proxy
 HOST-SUFFIX,twbbs.tw,Proxy
 HOST-SUFFIX,twblogger.com,Proxy
+HOST-SUFFIX,twc1.net,Proxy
 HOST-SUFFIX,twca.com.tw,Proxy
 HOST-SUFFIX,twcomix.com,Proxy
 HOST-SUFFIX,twcstorage.ru,Proxy
@@ -25667,6 +25674,7 @@ HOST-SUFFIX,uncyclopedia.tw,Proxy
 HOST-SUFFIX,underhentai.net,Proxy
 HOST-SUFFIX,underlords.com,Proxy
 HOST-SUFFIX,underwoodammo.com,Proxy
+HOST-SUFFIX,undetectable.ai,Proxy
 HOST-SUFFIX,unext-info.jp,Proxy
 HOST-SUFFIX,unext.co.jp,Proxy
 HOST-SUFFIX,unext.jp,Proxy
@@ -27128,6 +27136,7 @@ HOST-SUFFIX,website-files.com,Proxy
 HOST-SUFFIX,website.new,Proxy
 HOST-SUFFIX,websitepulse.com,Proxy
 HOST-SUFFIX,websnapr.com,Proxy
+HOST-SUFFIX,webtm.ru,Proxy
 HOST-SUFFIX,webtoons.com,Proxy
 HOST-SUFFIX,webtoonscorp.com,Proxy
 HOST-SUFFIX,webtype.com,Proxy
@@ -28752,6 +28761,7 @@ HOST-SUFFIX,youtrack.cloud,Proxy
 HOST-SUFFIX,youtrannytube.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy
 HOST-SUFFIX,youtube.al,Proxy

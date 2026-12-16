@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国网盘类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-09
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 90
+# TOTAL: 90
 # SOURCES: dlc
 
 domain_suffix_set:
@@ -35,7 +35,6 @@ domain_suffix_set:
   - 123pan.cn
   - 123pan.com
   - 123panpay.com
-  - alicloudccp.com
   - alipan.com
   - aliyundrive.cloud
   - aliyundrive.com

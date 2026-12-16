@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7504
+# DOMAIN-SUFFIX: 7511
 # URL-REGEX: 6
-# TOTAL: 7563
+# TOTAL: 7570
 # SOURCES: dlc
 
 domain_set:
@@ -2529,6 +2529,7 @@ domain_suffix_set:
   - doubleclick-cn.net
   - doubleclick.cn
   - doubleclick.com
+  - doubleclick.ne.jp
   - doubleclick.net
   - douwriteright.com
   - downloadsforipod.com
@@ -6509,6 +6510,7 @@ domain_suffix_set:
   - timelinestoryteller.com
   - timeweb.cloud
   - timeweb.com
+  - timeweb.org
   - timeweb.tech
   - timewebcloud.kz
   - tinkerboxapp.com
@@ -6568,6 +6570,9 @@ domain_suffix_set:
   - tvappstore.net
   - tvoyodbo.online
   - tvpromise.com
+  - tw1.ru
+  - tw1.su
+  - twc1.net
   - twcstorage.ru
   - tweakadmin.com
   - tweakfilms.com
@@ -6909,6 +6914,7 @@ domain_suffix_set:
   - webpass.net
   - webpkgcache.com
   - webrtc.org
+  - webtm.ru
   - webtoons.com
   - webtoonscorp.com
   - webvisor.com
@@ -7376,6 +7382,7 @@ domain_suffix_set:
   - yourvserver.net
   - youtu.be
   - youtube
+  - youtube-3rd-party.com
   - youtube-nocookie.com
   - youtube.ae
   - youtube.al

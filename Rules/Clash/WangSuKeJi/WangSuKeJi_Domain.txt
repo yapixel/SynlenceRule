@@ -22,6 +22,7 @@
 +.cdnexus.com
 +.cdngtm.cn
 +.cdngtm.com
++.cdnmg.com
 +.chinanetcenter.com
 +.cloudcdnvip.com
 +.cnccdn.com
@@ -45,6 +46,7 @@
 +.lxdas.com
 +.lxdfs.com
 +.lxdms.com
++.lxdns.cn
 +.lxdns.com
 +.lxdns.info
 +.lxdns.net
@@ -62,6 +64,7 @@
 +.mwcloudcdn.com
 +.mwcname.com
 +.mywirebox.com
++.npsv6.com
 +.ogccdn.com
 +.ourcdns.com
 +.ourcloudsec.com
@@ -162,6 +165,7 @@
 +.wsdvs.com
 +.wsdvs.net
 +.wsfdn.com
++.wsglb.com
 +.wsglb.net
 +.wsglb0.com
 +.wsgtm1.com

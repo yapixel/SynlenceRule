@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 139
-# HOST-SUFFIX: 24102
-# URL-REGEX: 158
-# TOTAL: 24399
+# HOST-SUFFIX: 24110
+# URL-REGEX: 157
+# TOTAL: 24406
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -6785,6 +6785,7 @@ HOST-SUFFIX,dotmac.de,Geolocation
 HOST-SUFFIX,doubleclick-cn.net,Geolocation
 HOST-SUFFIX,doubleclick.cn,Geolocation
 HOST-SUFFIX,doubleclick.com,Geolocation
+HOST-SUFFIX,doubleclick.ne.jp,Geolocation
 HOST-SUFFIX,doubleclick.net,Geolocation
 HOST-SUFFIX,doufurufabu.xyz,Geolocation
 HOST-SUFFIX,doujin-eromanga.com,Geolocation
@@ -20720,6 +20721,7 @@ HOST-SUFFIX,timesmembership.com,Geolocation
 HOST-SUFFIX,timestalks.com,Geolocation
 HOST-SUFFIX,timeweb.cloud,Geolocation
 HOST-SUFFIX,timeweb.com,Geolocation
+HOST-SUFFIX,timeweb.org,Geolocation
 HOST-SUFFIX,timeweb.tech,Geolocation
 HOST-SUFFIX,timewebcloud.kz,Geolocation
 HOST-SUFFIX,timi1.me,Geolocation
@@ -21108,8 +21110,11 @@ HOST-SUFFIX,tvmost.com.hk,Geolocation
 HOST-SUFFIX,tvnaviweb.jp,Geolocation
 HOST-SUFFIX,tvoyodbo.online,Geolocation
 HOST-SUFFIX,tvpromise.com,Geolocation
+HOST-SUFFIX,tw1.ru,Geolocation
+HOST-SUFFIX,tw1.su,Geolocation
 HOST-SUFFIX,tw985.com,Geolocation
 HOST-SUFFIX,twavking.com,Geolocation
+HOST-SUFFIX,twc1.net,Geolocation
 HOST-SUFFIX,twca.com.tw,Geolocation
 HOST-SUFFIX,twcomix.com,Geolocation
 HOST-SUFFIX,twcstorage.ru,Geolocation
@@ -21288,6 +21293,7 @@ HOST-SUFFIX,uncensoredhentai.xxx,Geolocation
 HOST-SUFFIX,uncensoredsexparties.com,Geolocation
 HOST-SUFFIX,underhentai.net,Geolocation
 HOST-SUFFIX,underlords.com,Geolocation
+HOST-SUFFIX,undetectable.ai,Geolocation
 HOST-SUFFIX,unext-info.jp,Geolocation
 HOST-SUFFIX,unext.co.jp,Geolocation
 HOST-SUFFIX,unext.jp,Geolocation
@@ -22513,6 +22519,7 @@ HOST-SUFFIX,webpass.net,Geolocation
 HOST-SUFFIX,webpkgcache.com,Geolocation
 HOST-SUFFIX,webrtc.org,Geolocation
 HOST-SUFFIX,website-files.com,Geolocation
+HOST-SUFFIX,webtm.ru,Geolocation
 HOST-SUFFIX,webtoons.com,Geolocation
 HOST-SUFFIX,webtoonscorp.com,Geolocation
 HOST-SUFFIX,webtype.com,Geolocation
@@ -23872,6 +23879,7 @@ HOST-SUFFIX,youtrack.cloud,Geolocation
 HOST-SUFFIX,youtrannytube.com,Geolocation
 HOST-SUFFIX,youtu.be,Geolocation
 HOST-SUFFIX,youtube,Geolocation
+HOST-SUFFIX,youtube-3rd-party.com,Geolocation
 HOST-SUFFIX,youtube-nocookie.com,Geolocation
 HOST-SUFFIX,youtube.ae,Geolocation
 HOST-SUFFIX,youtube.al,Geolocation
@@ -24251,7 +24259,6 @@ HOST-SUFFIX,zzdh808.com,Geolocation
 HOST-SUFFIX,zzdh99.com,Geolocation
 HOST-SUFFIX,zzgays.com,Geolocation
 HOST-SUFFIX,zzycdz.com,Geolocation
-URL-REGEX,^https?://(.+\.)*zh\.okaapps\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[0-9]+vod-adaptive\.akamaized\.net(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)13mei[5-7]\.buzz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)18j[efg]\.life(?::\d+)?(?:/|$),Geolocation

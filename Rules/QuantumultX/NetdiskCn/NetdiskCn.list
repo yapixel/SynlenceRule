@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国网盘类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-09
-# HOST-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# HOST-SUFFIX: 90
+# TOTAL: 90
 # SOURCES: dlc
 
 HOST-SUFFIX,115.com,NetdiskCn
@@ -34,7 +34,6 @@ HOST-SUFFIX,123957.com,NetdiskCn
 HOST-SUFFIX,123pan.cn,NetdiskCn
 HOST-SUFFIX,123pan.com,NetdiskCn
 HOST-SUFFIX,123panpay.com,NetdiskCn
-HOST-SUFFIX,alicloudccp.com,NetdiskCn
 HOST-SUFFIX,alipan.com,NetdiskCn
 HOST-SUFFIX,aliyundrive.cloud,NetdiskCn
 HOST-SUFFIX,aliyundrive.com,NetdiskCn

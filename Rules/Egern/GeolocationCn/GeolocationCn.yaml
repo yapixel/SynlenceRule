@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8124
+# DOMAIN-SUFFIX: 8123
 # URL-REGEX: 3
-# TOTAL: 8141
+# TOTAL: 8140
 # SOURCES: dlc
 
 domain_set:
@@ -460,7 +460,6 @@ domain_suffix_set:
   - 8m2.net
   - 8n82b.cn
   - 8uri.cn
-  - 900.la
   - 900cha.com
   - 91.com
   - 917.com

@@ -2,14 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: OKA Apps
-# UPDATED: 2026-12-01
-# UPSTREAM: 2021-12-16
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN-SUFFIX: 1
-# URL-REGEX: 1
-# TOTAL: 2
+# TOTAL: 1
 # SOURCES: dlc
 
 domain_suffix_set:
   - okaapps.com
-url_regex_set:
-  - "^https?://(.+\\.)*zh\\.okaapps\\.com(?::\\d+)?(?:/|$)"

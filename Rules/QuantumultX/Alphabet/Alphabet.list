@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 19
-# HOST-SUFFIX: 840
+# HOST-SUFFIX: 842
 # URL-REGEX: 2
-# TOTAL: 861
+# TOTAL: 863
 # SOURCES: dlc
 
 HOST,apps5.oingo.com,Alphabet
@@ -208,6 +208,7 @@ HOST-SUFFIX,docs.new,Alphabet
 HOST-SUFFIX,doubleclick-cn.net,Alphabet
 HOST-SUFFIX,doubleclick.cn,Alphabet
 HOST-SUFFIX,doubleclick.com,Alphabet
+HOST-SUFFIX,doubleclick.ne.jp,Alphabet
 HOST-SUFFIX,doubleclick.net,Alphabet
 HOST-SUFFIX,episodic.com,Alphabet
 HOST-SUFFIX,fastlane.ci,Alphabet
@@ -703,6 +704,7 @@ HOST-SUFFIX,xn--qcka1pmc,Alphabet
 HOST-SUFFIX,xplr.co,Alphabet
 HOST-SUFFIX,youtu.be,Alphabet
 HOST-SUFFIX,youtube,Alphabet
+HOST-SUFFIX,youtube-3rd-party.com,Alphabet
 HOST-SUFFIX,youtube-nocookie.com,Alphabet
 HOST-SUFFIX,youtube.ae,Alphabet
 HOST-SUFFIX,youtube.al,Alphabet

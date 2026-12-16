@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-14
-# UPSTREAM: 2026-12-14
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 899
-# TOTAL: 901
+# DOMAIN-SUFFIX: 901
+# TOTAL: 903
 # SOURCES: dlc
 
 domain_set:
@@ -679,6 +679,7 @@ domain_suffix_set:
   - tildacdn.net
   - timeweb.cloud
   - timeweb.com
+  - timeweb.org
   - timeweb.tech
   - timewebcloud.kz
   - tinkoff-group.com
@@ -694,6 +695,7 @@ domain_suffix_set:
   - trbcdn.net
   - turbopages.org
   - tvoyodbo.online
+  - twc1.net
   - ubs.com
   - ucoz.ae
   - ucoz.club

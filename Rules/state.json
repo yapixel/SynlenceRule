@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "files": [
     {
       "path": "Clash/115/115.list",
@@ -6109,28 +6109,28 @@
     },
     {
       "path": "Clash/China/China.list",
-      "size": 2894944,
-      "sha256": "47f0d4dac83204cfb1144b228570190739c0d6e0bda3ec310d031b892ab83f69"
+      "size": 2897275,
+      "sha256": "06c9f5304265c5f262d7cde441eb7ffb6b0df0c19f56f13fcac4c6fa35bbbf25"
     },
     {
       "path": "Clash/China/China.yaml",
-      "size": 3330408,
-      "sha256": "94fcefab5ee785539c0ad31fc2a63f9b3f7b4b8dfe8029f630def5911059c2de"
+      "size": 3333095,
+      "sha256": "7e2a433336ff3a8e642cae932250c4d8aaa72d2ec7394a06355f360213c1ba60"
     },
     {
       "path": "Clash/China/China_Domain.txt",
-      "size": 1588879,
-      "sha256": "481f7a02813179ed2613d2afda0174732a431f6db8e186151bbc4e4661f89118"
+      "size": 1590142,
+      "sha256": "75ad56bd3dfab2805e04288d6d84fab7598f5b4107b90db55b31c2e6d8898838"
     },
     {
       "path": "Clash/China/China_Domain.yaml",
-      "size": 2242464,
-      "sha256": "b4effed07cfeb7fcd01d593a539738fba1c1afefb34aae95ed2c1037bfba2f2a"
+      "size": 2244261,
+      "sha256": "d0358519a5b7f4553c35917e103b11df2c42e5a26bb312787f2213d849a8d9c7"
     },
     {
       "path": "Clash/China/China_No_Resolve.yaml",
-      "size": 3330573,
-      "sha256": "e0afc372a59fa4611ee187fcf50e18dd36209375ddbfd8a8a35390a7e64e5dca"
+      "size": 3333260,
+      "sha256": "b131f3d4fd5656c22b30462c86ba9b1489bde8eebc9759d48b15681fb846b54a"
     },
     {
       "path": "Clash/ChinaASN/ChinaASN.list",
@@ -6204,73 +6204,73 @@
     },
     {
       "path": "Clash/ChinaMax/ChinaMax.list",
-      "size": 3447391,
-      "sha256": "6e5cbe21b027a08119a5c764a572545cb89cd9d9688f2eb14c93bc6b476abf28"
+      "size": 3449722,
+      "sha256": "e028fca1dc27e4853df84026f88d06fa5c688ff0f0e044437711d3a3829f289b"
     },
     {
       "path": "Clash/ChinaMax/ChinaMax.yaml",
-      "size": 3776392,
-      "sha256": "397e1156148b631ebbb10adffc03f86c7af81c985ee1087de59eb19af64b6a05"
+      "size": 3779079,
+      "sha256": "ef1569c15db7f5aef6be8804be33b8568db087f5fd0f74aad0a4d9119fd66e01"
     },
     {
       "path": "Clash/ChinaMax/ChinaMax_Domain.txt",
-      "size": 1588879,
-      "sha256": "481f7a02813179ed2613d2afda0174732a431f6db8e186151bbc4e4661f89118"
+      "size": 1590142,
+      "sha256": "75ad56bd3dfab2805e04288d6d84fab7598f5b4107b90db55b31c2e6d8898838"
     },
     {
       "path": "Clash/ChinaMax/ChinaMax_Domain.yaml",
-      "size": 2242520,
-      "sha256": "0fce0c800667edcc309088ab6402903a89af078b0585013575eb733ab946b63b"
+      "size": 2244317,
+      "sha256": "b1852f9f3b01b39078e97f863c436ed2caea2d12c8ffc09bcffe7b7eb00e4225"
     },
     {
       "path": "Clash/ChinaMax/ChinaMax_No_Resolve.yaml",
-      "size": 3943856,
-      "sha256": "2deec17b835d96b1db998c5ff80b2ee082ec77101714a0fdbee9cb009ed1fc2c"
+      "size": 3946543,
+      "sha256": "0b8b69d20290b0d73ba852bd2aa66e223480c31552deca4a7337cd6ba78d7d9d"
     },
     {
       "path": "Clash/ChinaMaxNoIP/ChinaMaxNoIP.list",
-      "size": 2894431,
-      "sha256": "0ff5f33ec53075ddb5876e27c14610bfb1d29dbdb156fb239e1e1db071841e05"
+      "size": 2896762,
+      "sha256": "f5e492a140657793b1118430019fba9164bfd0b0b5eea78662b2d601cce0d454"
     },
     {
       "path": "Clash/ChinaMaxNoIP/ChinaMaxNoIP.yaml",
-      "size": 3330000,
-      "sha256": "4d547ca0f4641c8226261275c7d945cba2c4cfbd9374b4a7cf21f09e2d85f409"
+      "size": 3332687,
+      "sha256": "cc72db56ca36468b6bfed4d0580134ab8162df696afd6d4474f6caac82dff502"
     },
     {
       "path": "Clash/ChinaMaxNoIP/ChinaMaxNoIP_Domain.txt",
-      "size": 1588879,
-      "sha256": "481f7a02813179ed2613d2afda0174732a431f6db8e186151bbc4e4661f89118"
+      "size": 1590142,
+      "sha256": "75ad56bd3dfab2805e04288d6d84fab7598f5b4107b90db55b31c2e6d8898838"
     },
     {
       "path": "Clash/ChinaMaxNoIP/ChinaMaxNoIP_Domain.yaml",
-      "size": 2242505,
-      "sha256": "def9846318d50ca5dcba1a9b53dbc4c2ada9d9879bd54052778715199ccc5dae"
+      "size": 2244302,
+      "sha256": "45aa754742a4ebb50af71debde913605aeed4eaa36046ea09b9a67de7c17135d"
     },
     {
       "path": "Clash/ChinaMaxNoMedia/ChinaMaxNoMedia.list",
-      "size": 3444201,
-      "sha256": "f8999660414e92ec4c0fabcdcd5b4b07285208ebb01294e6eec38ca9ee1b03f3"
+      "size": 3446532,
+      "sha256": "722ae516300ae9bb18b08c841f3ea683ef442745b98824b5399c6c37a088ce3e"
     },
     {
       "path": "Clash/ChinaMaxNoMedia/ChinaMaxNoMedia.yaml",
-      "size": 3772746,
-      "sha256": "b58cb2a082098e4f3671dbe10ea101c9b9520e1a070f7dd5ae72d9d7cb70878e"
+      "size": 3775433,
+      "sha256": "6064196748311bad430babc0c3de0e2a865f5bc78656c35c61ab078806de1d2c"
     },
     {
       "path": "Clash/ChinaMaxNoMedia/ChinaMaxNoMedia_Domain.txt",
-      "size": 1587251,
-      "sha256": "83c1b3bb0e2a217cb0241978d2585890a44756c3fd07ea606b8ead8fb3491298"
+      "size": 1588514,
+      "sha256": "822d824a2a993e17931f49ab2b7bc4be6984bdfe0659186abeb828df923681c5"
     },
     {
       "path": "Clash/ChinaMaxNoMedia/ChinaMaxNoMedia_Domain.yaml",
-      "size": 2240191,
-      "sha256": "4e8ea72bbf7d086d49db3a9acf7f999bf7022a1730f8ea6c25555cb426226ff1"
+      "size": 2241988,
+      "sha256": "c87180713773d7c73b2130b627125956e2ad08d75680086bbcd61660c19753a4"
     },
     {
       "path": "Clash/ChinaMaxNoMedia/ChinaMaxNoMedia_No_Resolve.yaml",
-      "size": 3940166,
-      "sha256": "bf90a4ba7fa533b7798182e13e14cadc9cf10a70f92e0eea153102db143a0e6b"
+      "size": 3942853,
+      "sha256": "53affb8c8813d331bdffa13b3feb2881bc011f3a8f9c0c373b25ef31e9b22b6b"
     },
     {
       "path": "Clash/ChinaMedia/ChinaMedia.list",
@@ -6344,28 +6344,28 @@
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 2891922,
-      "sha256": "68a728a936808217a88cff81ed0ede322f253044d30741ce483b198ca7e0ce9d"
+      "size": 2894253,
+      "sha256": "f2a845dafd57a9ad0c8318e9c65d90abfdb854a4b8d9709dc54a0c3dfc3ce917"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 3326902,
-      "sha256": "275648569dae6a65162a4c5eaf8c233f37e4d9e5df1201efa2c31436c66a263e"
+      "size": 3329589,
+      "sha256": "97213e9366de041a06804386eaf4d6c48c77ca97f516cd799fbb310c03e7a4d8"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt",
-      "size": 1587251,
-      "sha256": "83c1b3bb0e2a217cb0241978d2585890a44756c3fd07ea606b8ead8fb3491298"
+      "size": 1588514,
+      "sha256": "822d824a2a993e17931f49ab2b7bc4be6984bdfe0659186abeb828df923681c5"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_Domain.yaml",
-      "size": 2240168,
-      "sha256": "94969668ca32805aed15471e1624d46cc50329b6ac9d11848c1494a72ae38a73"
+      "size": 2241965,
+      "sha256": "7b96c297926f297c7c0755e754f4be43494b524b62cd2b562207b62809ab1934"
     },
     {
       "path": "Clash/ChinaNoMedia/ChinaNoMedia_No_Resolve.yaml",
-      "size": 3327067,
-      "sha256": "565fb1d9cfb1c5134a9d5cf461781ce597bba2790a645804995a77e43c5deb9f"
+      "size": 3329754,
+      "sha256": "4864b993edacf726688ee4193bdfff89e8c236258600f1f665d66df51a213373"
     },
     {
       "path": "Clash/ChinaTelecom/ChinaTelecom.list",
@@ -38289,8 +38289,8 @@
     },
     {
       "path": "Egern/China/China.yaml",
-      "size": 1809086,
-      "sha256": "9ddf7e63e6e60b91579d874a6d31bb12389fc43898208882850d2e60641c9a8b"
+      "size": 1810527,
+      "sha256": "9e0dc24764d5cc70733ccfea67c11147730afa08855a733fb7d7b675aff40951"
     },
     {
       "path": "Egern/ChinaASN/ChinaASN.yaml",
@@ -38314,18 +38314,18 @@
     },
     {
       "path": "Egern/ChinaMax/ChinaMax.yaml",
-      "size": 2140600,
-      "sha256": "bac067d5c20c8ffda4c221749ff09897d9a1320e3e2f20c70784036a9cb10153"
+      "size": 2142041,
+      "sha256": "12465e678837acb3f85f3edb599a38c72a0b9525470d49097d2946174ad6fa70"
     },
     {
       "path": "Egern/ChinaMaxNoIP/ChinaMaxNoIP.yaml",
-      "size": 1808750,
-      "sha256": "9a0cc9cac2a1a57dcffc5005d7ff3604e73417fa999287efcd3aced0e81882c3"
+      "size": 1810191,
+      "sha256": "94ee196c7b6d389462cd9d455f4b6777db2feb03cf391455ec7322ac5ffd5e03"
     },
     {
       "path": "Egern/ChinaMaxNoMedia/ChinaMaxNoMedia.yaml",
-      "size": 2138568,
-      "sha256": "d4c92268e6f1a846b6f7a4f2603f27eda58fcd6be8d0ff95efaa728d8504eb69"
+      "size": 2140009,
+      "sha256": "daffe1018f7aeb2aa0b52db45373565b933301d1b5d129fc8653d066c6e93035"
     },
     {
       "path": "Egern/ChinaMedia/ChinaMedia.yaml",
@@ -38344,8 +38344,8 @@
     },
     {
       "path": "Egern/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 1807162,
-      "sha256": "9f55daa460a8de23fd2a4433a4df57190e223013cbcb3dfa40b6fc35638787bb"
+      "size": 1808603,
+      "sha256": "6e59d2e98ec9bbbbca176fe2c2a86216f70e948521b3f2a7ed987a959f932f51"
     },
     {
       "path": "Egern/ChinaTelecom/ChinaTelecom.yaml",
@@ -47494,13 +47494,13 @@
     },
     {
       "path": "Loon/China/China.list",
-      "size": 2896039,
-      "sha256": "1ebba29e1b1b801e9e34464d3acbf699b90e5d39b95f8123ea4697f3fa1a474d"
+      "size": 2898370,
+      "sha256": "e0dfd39b29ea511c556d40fbbe06174389b2adde443581159097c0182799d511"
     },
     {
       "path": "Loon/China/China_Resolve.list",
-      "size": 2895874,
-      "sha256": "16167ef15ca7876218e7d01144b15ab7a46e9ff179c7d2a3136f23772037e89e"
+      "size": 2898205,
+      "sha256": "2b7dbc4d2e6f90217c990da1748b2a67dc0754a642802d4752d2a67124de8755"
     },
     {
       "path": "Loon/ChinaASN/ChinaASN.list",
@@ -47544,28 +47544,28 @@
     },
     {
       "path": "Loon/ChinaMax/ChinaMax.list",
-      "size": 3448486,
-      "sha256": "c367b9a341e4e0dc8550453bdc5f9ca0b80371a2f0d92a70bfd4fd65e06adbcb"
+      "size": 3450817,
+      "sha256": "5658a4f56881c270c7a931c540156ed00f5614d5f2d02af6c0e66ae0851e3a97"
     },
     {
       "path": "Loon/ChinaMax/ChinaMax_Resolve.list",
-      "size": 3281022,
-      "sha256": "2973467b767a64e8f82bdcdc36586d1d313021984feb36c6a02ffda880ccaa34"
+      "size": 3283353,
+      "sha256": "6282708fe5e2634eb8ba71ec33ba3f77fd014460965a3db1bf104c33db79939c"
     },
     {
       "path": "Loon/ChinaMaxNoIP/ChinaMaxNoIP.list",
-      "size": 2895526,
-      "sha256": "88a31cf11d72e8090e9a99523e6d123b1f3fe0e4acc79ce0ddeedee166218b01"
+      "size": 2897857,
+      "sha256": "3e21f48dcebdea0634a6c4d1c995d549ed70c453e7b65367899309d9a0fd0c17"
     },
     {
       "path": "Loon/ChinaMaxNoMedia/ChinaMaxNoMedia.list",
-      "size": 3445164,
-      "sha256": "5c0e9041480bada5b7f2501d766262e66ec595c381ff80663ded976b9fc658aa"
+      "size": 3447495,
+      "sha256": "3c880e75a89c2675d3cc19746dc18102b1deaad7683758ab08aed045916cb3cf"
     },
     {
       "path": "Loon/ChinaMaxNoMedia/ChinaMaxNoMedia_Resolve.list",
-      "size": 3277744,
-      "sha256": "7114fd8f3c032f717690212134262b3b64f005b82e3fd284c083cf0c3d828c0f"
+      "size": 3280075,
+      "sha256": "c8e475af8825bfb56e4a6a607889e1145f234684b40a0299b5450ca1fef409b9"
     },
     {
       "path": "Loon/ChinaMedia/ChinaMedia.list",
@@ -47594,13 +47594,13 @@
     },
     {
       "path": "Loon/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 2892885,
-      "sha256": "50259ee4cd1a43e17358a455e2d7a71cce310352803d922b1df35885ca6f26e5"
+      "size": 2895216,
+      "sha256": "5a4d663d24c8ecc27f2a1c70bdcc458177cf412e34d464e359b73aa6d7289651"
     },
     {
       "path": "Loon/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 2892720,
-      "sha256": "eca3d33819a557f2e67071143d9a1ba718f48b747c8dd2660f21e9c02970a303"
+      "size": 2895051,
+      "sha256": "777bd43a6b1b158ba9c7e581f90c503fa92383c39d776ccf41746dd3a410dcac"
     },
     {
       "path": "Loon/ChinaTelecom/ChinaTelecom.list",
@@ -57059,8 +57059,8 @@
     },
     {
       "path": "QuantumultX/China/China.list",
-      "size": 3331720,
-      "sha256": "0ec3ae6c3b94e647a183fc855ffa633f9650aaf254c8c23683fb807920249f8c"
+      "size": 3334407,
+      "sha256": "8ff219d2705ee017cdf1e748af2224a760ce106bd6b73b330dbc9d6bc30911ea"
     },
     {
       "path": "QuantumultX/ChinaASN/ChinaASN.list",
@@ -57084,18 +57084,18 @@
     },
     {
       "path": "QuantumultX/ChinaMax/ChinaMax.list",
-      "size": 4180566,
-      "sha256": "245d8ac3f44625171337d00c3d87ef78e23dc9344bc7f0b58702058c8d4baee9"
+      "size": 4183520,
+      "sha256": "247148ee3f88d3ffe52d70dc4918f5f4aa02b2fa673096c7f907dc3a5ed760eb"
     },
     {
       "path": "QuantumultX/ChinaMaxNoIP/ChinaMaxNoIP.list",
-      "size": 4093750,
-      "sha256": "972ae00725065c30d390cdb7cdc5e68e7df98b370907fb4edd20b0739e0e6bd6"
+      "size": 4097060,
+      "sha256": "df7998ccc3a88b740f98edfc966736909d56cfaedbebb94613a535cb641e1eda"
     },
     {
       "path": "QuantumultX/ChinaMaxNoMedia/ChinaMaxNoMedia.list",
-      "size": 5044502,
-      "sha256": "c49b8d6240f89ef0d7e1d7e1f03c4f3fdad813d2d6cc1e90e382b51959145886"
+      "size": 5048079,
+      "sha256": "0ba1c6d86f60d6698b151b39f1d437e876b2234dc75b04299b340373404f4005"
     },
     {
       "path": "QuantumultX/ChinaMedia/ChinaMedia.list",
@@ -57114,8 +57114,8 @@
     },
     {
       "path": "QuantumultX/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 4089756,
-      "sha256": "75d8a2a2ad612edd249945f3f6053d0d9b469fcbc21b59124b960623fdd58d96"
+      "size": 4093066,
+      "sha256": "172da5cf8fb7b7f2c2327dbe0972d6907d44bc0ddead2c15f2ba181257c1c105"
     },
     {
       "path": "QuantumultX/ChinaTelecom/ChinaTelecom.list",
@@ -64685,7 +64685,7 @@
     {
       "path": "README.md",
       "size": 1233,
-      "sha256": "36086d79af85abd964c99b9018b28e27b396a109c3cc2aa55b96fa37f512dfdc"
+      "sha256": "7c7f5446d23d089ddec7453fcb904edf7e6eb821fb0bd7831df4f102d30269f6"
     },
     {
       "path": "Shadowrocket/115/115.list",
@@ -66269,13 +66269,13 @@
     },
     {
       "path": "Shadowrocket/China/China.list",
-      "size": 2896021,
-      "sha256": "3ba3d5347e8f3c41a4de69ff3ef834c75b989b7cf01c4265afe8e0c08f01b4a4"
+      "size": 2898352,
+      "sha256": "bf5b3e23308dd1474ff222566c50560162b545f42daa815c0325489e341d9592"
     },
     {
       "path": "Shadowrocket/China/China_Resolve.list",
-      "size": 2895856,
-      "sha256": "4ef71e630a3e15d758a5af992ead958b2bb98b32d36f48d43bf23eabc351a948"
+      "size": 2898187,
+      "sha256": "ab37dc5b59c92698fb9bf00a85374a5dcf5cbe51dc74c54f134acba48e2dcdb5"
     },
     {
       "path": "Shadowrocket/ChinaASN/ChinaASN.list",
@@ -66319,28 +66319,28 @@
     },
     {
       "path": "Shadowrocket/ChinaMax/ChinaMax.list",
-      "size": 3441264,
-      "sha256": "c677d8eb89d18cd87160d35e1479134753b34f5a4a304aca8660873d6e9b5002"
+      "size": 3443595,
+      "sha256": "4cff6fe1c09ddf888f5ebcf65a56e0e6a4a96efbd1598e88b4981f8c7f2d25ec"
     },
     {
       "path": "Shadowrocket/ChinaMax/ChinaMax_Resolve.list",
-      "size": 3273800,
-      "sha256": "2a81de95e27d870bbc36059b302d7ff1a2fdde86ebbb2d6ce9b3d9a48fbd26b7"
+      "size": 3276131,
+      "sha256": "d7e25f618ec862908773cf697044646d39355c45c9da1a07f297a9a4c8af8427"
     },
     {
       "path": "Shadowrocket/ChinaMaxNoIP/ChinaMaxNoIP.list",
-      "size": 2895526,
-      "sha256": "88a31cf11d72e8090e9a99523e6d123b1f3fe0e4acc79ce0ddeedee166218b01"
+      "size": 2897857,
+      "sha256": "3e21f48dcebdea0634a6c4d1c995d549ed70c453e7b65367899309d9a0fd0c17"
     },
     {
       "path": "Shadowrocket/ChinaMaxNoMedia/ChinaMaxNoMedia.list",
-      "size": 3437942,
-      "sha256": "9f105b031f258a7856b353c964c41f8d84ed752b1be6cab4445cb1e37e8963b2"
+      "size": 3440273,
+      "sha256": "8d243223fe52a97772abdf6acddcb924d59117813461d0012238987d747bfffc"
     },
     {
       "path": "Shadowrocket/ChinaMaxNoMedia/ChinaMaxNoMedia_Resolve.list",
-      "size": 3270522,
-      "sha256": "ee29cb26d5e6bbbe647f556410de4406f78beee7db0fe2b30f43abaa33ebb0df"
+      "size": 3272853,
+      "sha256": "0b58e5b555281e86279ba29f163f075977f31340f57954ca4af04528da6469c2"
     },
     {
       "path": "Shadowrocket/ChinaMedia/ChinaMedia.list",
@@ -66369,13 +66369,13 @@
     },
     {
       "path": "Shadowrocket/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 2892867,
-      "sha256": "2d238a371a3d3fcff89c09312d3bd099add93e21baa0e11dde2ccbec1f9c3d55"
+      "size": 2895198,
+      "sha256": "a5ea3a1fa4af08535df14b7877d5fdbbb75969703134a5b815ad50a1f2e2c43a"
     },
     {
       "path": "Shadowrocket/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 2892702,
-      "sha256": "fe69231f25026d33ecff9e5eb86910f7f5e123c1aa0cd0cafc0db8e79e62c4eb"
+      "size": 2895033,
+      "sha256": "6383b01e9f0338ab6b49566725221dce305dfdeb0d4faee0ac0af32d95479c23"
     },
     {
       "path": "Shadowrocket/ChinaTelecom/ChinaTelecom.list",
@@ -77349,13 +77349,13 @@
     },
     {
       "path": "SingBox/China/China.json",
-      "size": 2570193,
-      "sha256": "5c699496ee7a64ef2da7e6520b5cb757690e383a14abf99b795efd0e6a9ea605"
+      "size": 2572257,
+      "sha256": "e1ad0119ed7438ad06f4b13665097df30a7b3c92ace422548d4b0f34060827c9"
     },
     {
       "path": "SingBox/China/China.srs",
-      "size": 508605,
-      "sha256": "0bab3008e1984d856c7ef501d66b7704602c485c6928682d1debcdb773be42ce"
+      "size": 509001,
+      "sha256": "2f1ae89e62bd9198fb94e4eb3e50c1ecc9f62b7a438484feb3c95e18bfc5341c"
     },
     {
       "path": "SingBox/ChinaDNS/ChinaDNS.json",
@@ -77389,33 +77389,33 @@
     },
     {
       "path": "SingBox/ChinaMax/ChinaMax.json",
-      "size": 2993705,
-      "sha256": "2809aa0f6cb8c111b1a857f0ab38f25734c7e951e4aae03f1cf9ee3287bfc1f2"
+      "size": 2995769,
+      "sha256": "51749779b72d35dc33741a1eef63b49e51a98c115db6c12e1a629a2d37ba0605"
     },
     {
       "path": "SingBox/ChinaMax/ChinaMax.srs",
-      "size": 565909,
-      "sha256": "b687d7c712255d3cb3918f409e6bbafe8327c70533af3a6f393e00700ebf6022"
+      "size": 566052,
+      "sha256": "d2352a67f6f495aedebaca38fe621b695ad18d934a71cb842089a40292645cd8"
     },
     {
       "path": "SingBox/ChinaMaxNoIP/ChinaMaxNoIP.json",
-      "size": 2569764,
-      "sha256": "fc3f6396a5ad95933704899e468816526ac1d5e1c46be3a94bfb39cb637b1182"
+      "size": 2571828,
+      "sha256": "51d84cf8aa2f721577af00bdea6559f8ec1b47556e147249a63ce2eeece7c1c0"
     },
     {
       "path": "SingBox/ChinaMaxNoIP/ChinaMaxNoIP.srs",
-      "size": 508396,
-      "sha256": "22ed8381f117e23860d66957c39f31e8eaa0dcc6069c826e3f4ecaddd658ea18"
+      "size": 508795,
+      "sha256": "6195b55843e059598749dba75051c496ce97a8128760014b45f08e80d6027a2e"
     },
     {
       "path": "SingBox/ChinaMaxNoMedia/ChinaMaxNoMedia.json",
-      "size": 2990885,
-      "sha256": "421b65878801ac6aa9da12a6f151264065d3c2c84a09e3093f41e450108e6ba7"
+      "size": 2992949,
+      "sha256": "654b1eab3c0588a26a03f6042f99f75175ad7a0de12b3f4313535451e36846b9"
     },
     {
       "path": "SingBox/ChinaMaxNoMedia/ChinaMaxNoMedia.srs",
-      "size": 565740,
-      "sha256": "11367d658c2e158087c9880fe4663a8f7fcf066756c1be1cd2415963ff5cf903"
+      "size": 565878,
+      "sha256": "cab4dbb4880c6fa9eeb78161b024b463a5b014b43b8d6b0cc260363c2aba61dd"
     },
     {
       "path": "SingBox/ChinaMedia/ChinaMedia.json",
@@ -77449,13 +77449,13 @@
     },
     {
       "path": "SingBox/ChinaNoMedia/ChinaNoMedia.json",
-      "size": 2567476,
-      "sha256": "d511f5e29d71eb5089dc084365119af1cf59fb77275bb2ffbde30e26290665b5"
+      "size": 2569540,
+      "sha256": "3b6b18da91bccc49838135f3aebe359e38575305f36597cfaef9185ec8ad8d34"
     },
     {
       "path": "SingBox/ChinaNoMedia/ChinaNoMedia.srs",
-      "size": 508283,
-      "sha256": "933056a265646afdc3781e46478b9181346a5c57e352740041655356eb0a828d"
+      "size": 508593,
+      "sha256": "127361722f9141c48273c68e2ed366aae0f82b5d620007075c775a84460353dc"
     },
     {
       "path": "SingBox/ChinaTelecom/ChinaTelecom.json",
@@ -94104,8 +94104,8 @@
     },
     {
       "path": "Stash/China/China.yaml",
-      "size": 3331390,
-      "sha256": "0c3dcbeb263acdf47067df2f1402a47f7cafff7f4051fe7eac8c37f426411407"
+      "size": 3334077,
+      "sha256": "36eb40b8a328d5e4e2182b67de01072f80ea18d9c9bfa27554a4f89ee7a7ad18"
     },
     {
       "path": "Stash/ChinaASN/ChinaASN.yaml",
@@ -94129,18 +94129,18 @@
     },
     {
       "path": "Stash/ChinaMax/ChinaMax.yaml",
-      "size": 3777374,
-      "sha256": "947ff0a2b7fe1e0755231ccbf9c3bf7ff7afaa3af10e6a01f7a9f6dbc67b7517"
+      "size": 3780061,
+      "sha256": "98eb87d14d8cca6ccdf844755206f4382bdd15c3244d00826cd7fb15b4610c53"
     },
     {
       "path": "Stash/ChinaMaxNoIP/ChinaMaxNoIP.yaml",
-      "size": 3330982,
-      "sha256": "d9d9ff7bca179228be618c08232c34e0aae76e44d5b8c726e3dc2b888876c2cb"
+      "size": 3333669,
+      "sha256": "b955b9f1c090f2bce22432c00ca3622d81c63558f65d93ed8c03f011739d1536"
     },
     {
       "path": "Stash/ChinaMaxNoMedia/ChinaMaxNoMedia.yaml",
-      "size": 3773580,
-      "sha256": "6d05b46dbcf663df96170b8e94afa44c6349c6dcc4d34e03b7243ecaf3ec54dc"
+      "size": 3776267,
+      "sha256": "30fe56cedecd74792d83f83b5e976cc10047ca8cfc175c8b8c4561f01c409ed4"
     },
     {
       "path": "Stash/ChinaMedia/ChinaMedia.yaml",
@@ -94159,8 +94159,8 @@
     },
     {
       "path": "Stash/ChinaNoMedia/ChinaNoMedia.yaml",
-      "size": 3327736,
-      "sha256": "65c994ccf11d7fccdcd556d2432e73c911d27d10813d5bfe7bae5318cc67165f"
+      "size": 3330423,
+      "sha256": "e1e838923f64976f14f68da5bc28db4ffbef6b684901ad1951510b33eb1fb026"
     },
     {
       "path": "Stash/ChinaTelecom/ChinaTelecom.yaml",
@@ -103314,13 +103314,13 @@
     },
     {
       "path": "Surge/China/China.list",
-      "size": 2896039,
-      "sha256": "1ebba29e1b1b801e9e34464d3acbf699b90e5d39b95f8123ea4697f3fa1a474d"
+      "size": 2898370,
+      "sha256": "e0dfd39b29ea511c556d40fbbe06174389b2adde443581159097c0182799d511"
     },
     {
       "path": "Surge/China/China_Resolve.list",
-      "size": 2895874,
-      "sha256": "16167ef15ca7876218e7d01144b15ab7a46e9ff179c7d2a3136f23772037e89e"
+      "size": 2898205,
+      "sha256": "2b7dbc4d2e6f90217c990da1748b2a67dc0754a642802d4752d2a67124de8755"
     },
     {
       "path": "Surge/ChinaASN/ChinaASN.list",
@@ -103364,28 +103364,28 @@
     },
     {
       "path": "Surge/ChinaMax/ChinaMax.list",
-      "size": 3448486,
-      "sha256": "c367b9a341e4e0dc8550453bdc5f9ca0b80371a2f0d92a70bfd4fd65e06adbcb"
+      "size": 3450817,
+      "sha256": "5658a4f56881c270c7a931c540156ed00f5614d5f2d02af6c0e66ae0851e3a97"
     },
     {
       "path": "Surge/ChinaMax/ChinaMax_Resolve.list",
-      "size": 3281022,
-      "sha256": "2973467b767a64e8f82bdcdc36586d1d313021984feb36c6a02ffda880ccaa34"
+      "size": 3283353,
+      "sha256": "6282708fe5e2634eb8ba71ec33ba3f77fd014460965a3db1bf104c33db79939c"
     },
     {
       "path": "Surge/ChinaMaxNoIP/ChinaMaxNoIP.list",
-      "size": 2895526,
-      "sha256": "88a31cf11d72e8090e9a99523e6d123b1f3fe0e4acc79ce0ddeedee166218b01"
+      "size": 2897857,
+      "sha256": "3e21f48dcebdea0634a6c4d1c995d549ed70c453e7b65367899309d9a0fd0c17"
     },
     {
       "path": "Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list",
-      "size": 3445164,
-      "sha256": "5c0e9041480bada5b7f2501d766262e66ec595c381ff80663ded976b9fc658aa"
+      "size": 3447495,
+      "sha256": "3c880e75a89c2675d3cc19746dc18102b1deaad7683758ab08aed045916cb3cf"
     },
     {
       "path": "Surge/ChinaMaxNoMedia/ChinaMaxNoMedia_Resolve.list",
-      "size": 3277744,
-      "sha256": "7114fd8f3c032f717690212134262b3b64f005b82e3fd284c083cf0c3d828c0f"
+      "size": 3280075,
+      "sha256": "c8e475af8825bfb56e4a6a607889e1145f234684b40a0299b5450ca1fef409b9"
     },
     {
       "path": "Surge/ChinaMedia/ChinaMedia.list",
@@ -103414,13 +103414,13 @@
     },
     {
       "path": "Surge/ChinaNoMedia/ChinaNoMedia.list",
-      "size": 2892885,
-      "sha256": "50259ee4cd1a43e17358a455e2d7a71cce310352803d922b1df35885ca6f26e5"
+      "size": 2895216,
+      "sha256": "5a4d663d24c8ecc27f2a1c70bdcc458177cf412e34d464e359b73aa6d7289651"
     },
     {
       "path": "Surge/ChinaNoMedia/ChinaNoMedia_Resolve.list",
-      "size": 2892720,
-      "sha256": "eca3d33819a557f2e67071143d9a1ba718f48b747c8dd2660f21e9c02970a303"
+      "size": 2895051,
+      "sha256": "777bd43a6b1b158ba9c7e581f90c503fa92383c39d776ccf41746dd3a410dcac"
     },
     {
       "path": "Surge/ChinaTelecom/ChinaTelecom.list",
@@ -111370,137 +111370,137 @@
     {
       "path": "index-0.md",
       "size": 32136,
-      "sha256": "dac3ea8e7cbd9f1cc524a229606d47335fff414f00fb13360b5f82e458930475"
+      "sha256": "a449380ad1d33fc1f67f22f024d15008c63a6558a540bc2d75728daa4133fcf4"
     },
     {
       "path": "index-A.md",
       "size": 126007,
-      "sha256": "b2c06932581d111ac0276282ab8f0b71ae8577399ac3a93ba981104307626e0a"
+      "sha256": "5ad6653ab592aa7613e8a639835d5b41f0b96e886be53d791a3782fb3334ded0"
     },
     {
       "path": "index-B.md",
       "size": 90295,
-      "sha256": "29abaec9ebcc01474fc628cbf01e619cbdf66f48e56882ec18d0739172d4657b"
+      "sha256": "3d84764026db69735c9868cab9c23344145a3a812f4ed58f256aec43315d1490"
     },
     {
       "path": "index-C.md",
       "size": 142631,
-      "sha256": "da9681f63087cc4d75ba4f241caa56e29ef9965cce8c94150d4af7977c04404b"
+      "sha256": "27844caccf59fdc9896373372ab6c1d6b5a69abae2b8386512d64ef90cb07bc8"
     },
     {
       "path": "index-D.md",
       "size": 87216,
-      "sha256": "6fc1dab86e463c12cf2756163befc6b2496237484d9b2967cfa2434306fb5ebf"
+      "sha256": "8d7d6d1f095b58318f5c0909d04f3837c6e13191c738bf5aa95c12d7dd78095b"
     },
     {
       "path": "index-E.md",
       "size": 48734,
-      "sha256": "617faa20920cdf68c2d178393f62fdcf1ff780cdf159765592bfc6d2561d563c"
+      "sha256": "d2cc2d3246010d5fd522f2a8cadfe12dd90869eb55cb810e9f04e083fe07d3bf"
     },
     {
       "path": "index-F.md",
       "size": 74871,
-      "sha256": "5cf20009c4907d0e0a6876632c3da772411682c9bd7863e514f0ab0fd25aa9cc"
+      "sha256": "4a03656193f21ea5f9748c655e49aefad8029256fc98a607d37cc6ab71d827aa"
     },
     {
       "path": "index-G.md",
       "size": 79027,
-      "sha256": "b43d9f41a5dadabc7a99a7da6685b9b67f4a3f1aa7a0649e422286fcef6419a8"
+      "sha256": "572d23b988eb0c3837afe888bce958bbe788c7f2dff8cb49d2f3d58020d5d3b6"
     },
     {
       "path": "index-H.md",
       "size": 76050,
-      "sha256": "64d9fea6239597c6106563e2fe467bfc8332366e467e3caf7f3835402b38667c"
+      "sha256": "cfe73d749dd8faa01fead1f002b32e537bead840165e90fdea2791354c9aa8e8"
     },
     {
       "path": "index-I.md",
       "size": 59024,
-      "sha256": "33e9562be8e384a420cb6e8f0d3a20f49429be866f0087b52398a231009b18e3"
+      "sha256": "8544ca0de6901b303a226e61f0c36b27024b10700b490d60bdbd689b636a0169"
     },
     {
       "path": "index-J.md",
       "size": 32495,
-      "sha256": "61fea80efbdc29bc33306b092b09113d014c711a7fa40cf6d7c1667de4214290"
+      "sha256": "c8165fb13e8b3e6793414b1d855b4014a05a8c36ef983275ea6a93b824af3c79"
     },
     {
       "path": "index-K.md",
       "size": 44035,
-      "sha256": "855bd8aef8a70774f16f420b8c2c7b16eb47c3afe07b3572a19090bb2d592702"
+      "sha256": "13cbd46a8f2f6cc8e9f2029039c8b3a34cdcf2dd24ede57848dd475f19e63635"
     },
     {
       "path": "index-L.md",
       "size": 58378,
-      "sha256": "111978d896bc704a7f759cbe55f0749418f1d82f78ce2802a4c22b23362bfc72"
+      "sha256": "80d8efdf055164c04bdd065e2ad10fd8641b8464cbfaa4d0253c81c2214ceb4e"
     },
     {
       "path": "index-M.md",
       "size": 105764,
-      "sha256": "740d8afb54e6dbc976c201785f835ec2f4da79101b6885d341f3c62bd1c19e0a"
+      "sha256": "085bdb8077fce0a29e093d8cd7acb4b8e8ccb2d814ca51fd28be8a48182656b3"
     },
     {
       "path": "index-N.md",
       "size": 64878,
-      "sha256": "8f300622d64deddfb948561eceb14bf0fb88f3cf45a699c6fbe6eaf1a92c7acc"
+      "sha256": "94da802bfe9fcaeb4b79d23b74802e88d83b802d1c120f3dab69960fca944605"
     },
     {
       "path": "index-O.md",
       "size": 42271,
-      "sha256": "55f5d5163e4dfa9512b4d4eeb415fdbfd2e9806827b09cf244fece558f53450b"
+      "sha256": "e96598410fa89bde8888ab1c27745fdfc3b70f882f8f80b5dd8cf78e6ea8ca42"
     },
     {
       "path": "index-P.md",
       "size": 76326,
-      "sha256": "001dd767b1e8ecc3a5e2f0334a48f3b809ffdb3480472f2886cc8d7d9ab652b7"
+      "sha256": "b621291da02e39862b1b5fc860e994bd2ee080c9992973f1f2d7e93f42c33c86"
     },
     {
       "path": "index-Q.md",
       "size": 20623,
-      "sha256": "30409e8973b22397087a235488e401d64612b23c263892606e37d3f896e04efd"
+      "sha256": "b434db6ac76039e17662fbec091ca22f761b44668b281dcbe570c7df1d510262"
     },
     {
       "path": "index-R.md",
       "size": 43790,
-      "sha256": "e80593f24582cb2ce6bfec53f30ed9d420b4ad3de7e2451887c174361ca27180"
+      "sha256": "8caef981c4af0269cc11220bcd95b6c789ce7d4f3f390ba38e24e4e5e8cad352"
     },
     {
       "path": "index-S.md",
       "size": 145873,
-      "sha256": "a109a7e6bd5705fa0192799b1cd6b32c9173375fdf5d08482d7c645d90023111"
+      "sha256": "34a3ee41bea70ea0980014fb913a50f9b5b825b37b233ca2000161bfc107db95"
     },
     {
       "path": "index-T.md",
       "size": 109069,
-      "sha256": "505ca9d17a9565c8805981bba90be16f1cd9f1d038e3287c85cc2e7350712fea"
+      "sha256": "f793836093423566e957d54f387b68c3292bfdf186c449b633fa61b5c0471579"
     },
     {
       "path": "index-U.md",
       "size": 25647,
-      "sha256": "90b3955a0318460ee2744eacdd22f0c698709c0e0362e59d0e2b96eb3514630c"
+      "sha256": "589c6e4635b744cbe811cf46b2378d141c15a6f8548564b237c1f36cfd052304"
     },
     {
       "path": "index-V.md",
       "size": 38261,
-      "sha256": "67ed58a72a29d95d3ab1ad8605b0e9acc49b9ab46066bbe564b3a2635c9576cf"
+      "sha256": "b7b902df82c0eb2e43b2f2b6c7f08ef691f158e2fc5c6112b7f7a560ce616ad0"
     },
     {
       "path": "index-W.md",
       "size": 56867,
-      "sha256": "ae57b8e6602f54510b6fecb0b91fa253570280d03dab027ac4817a45d7269312"
+      "sha256": "e3ea04c5f9f0295ba80cd1aebdd09a6f09c838fa909f37093ad0ebe91447c1f1"
     },
     {
       "path": "index-X.md",
       "size": 26704,
-      "sha256": "41f1ec0447cef4d7036f5b82c0f4b7eeb1f67f885cd8aced8bc0c4d0126b2400"
+      "sha256": "a92968d63d8bd4c42f7df9e88f965fec52318148b084ff4720cdfca1a0244e76"
     },
     {
       "path": "index-Y.md",
       "size": 30935,
-      "sha256": "e984cee0df1024fba119197dba8c4471eb543a69c46a936a4bffa164909cd92f"
+      "sha256": "32989246acaaba2f171bf7fcf31d7503bd982aba5845b011da6008e8739a2ab3"
     },
     {
       "path": "index-Z.md",
       "size": 33924,
-      "sha256": "0b12cfa3ffe7c058cb51974815b2c383d81c697fb5da563dd097cd1d36c84278"
+      "sha256": "c5ffc1bf763aadc8d8a637e3391979dd3d94751fca97f63a5e48e033b568479c"
     }
   ]
 }

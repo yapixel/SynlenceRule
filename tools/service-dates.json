@@ -625,9 +625,9 @@
   "upstream": "2026-10-27"
  },
  "AppleMusic": {
-  "rules_hash": "d540a49a282b5907",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "8e23f60ba6e1af1c",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "AppleNews": {
   "rules_hash": "1cc6cf8a3834986e",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "0dca2da0419b15ee",
-  "updated": "2026-12-17",
-  "upstream": "2026-12-17"
+  "rules_hash": "48d1921d1f090a45",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "2762e73d2e9fb454",
-  "updated": "2026-12-17",
-  "upstream": "2026-12-17"
+  "rules_hash": "e579cdd14b5b2c7c",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "bd3cb5de85678af8",
-  "updated": "2026-12-17",
-  "upstream": "2026-12-17"
+  "rules_hash": "daef91cd701b5cd5",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "b0dba52d6b1900c3",
-  "updated": "2026-12-17",
-  "upstream": "2026-12-17"
+  "rules_hash": "57893421cdc4122c",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "1a7e119a29c0b220",
-  "updated": "2026-12-17",
-  "upstream": "2026-12-17"
+  "rules_hash": "b6bd220252299c9e",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -2590,9 +2590,9 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "cf01cc3be8d392e8",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "c73cc66f56729753",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "EntertainmentCn": {
   "rules_hash": "7a7a3cb7c8cc044a",
@@ -3070,9 +3070,9 @@
   "upstream": "2021-07-27"
  },
  "GFW": {
-  "rules_hash": "a7ebd1de965cd5f0",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "4793a00acc2e3bc7",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "Gaijin": {
   "rules_hash": "8ecebd2dd623582a",
@@ -6290,14 +6290,14 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "e7365ea73565c97f",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "3025d9fae1193d0f",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ProxyGFWlist": {
-  "rules_hash": "338d783429d34eb7",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "5376b8e80cc5cd3a",
+  "updated": "2026-12-18",
+  "upstream": "2026-12-18"
  },
  "ProxyTunnels": {
   "rules_hash": "b4a6d933576b3c85",

@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
-# HOST-SUFFIX: 4395
-# TOTAL: 4395
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# HOST-SUFFIX: 4396
+# TOTAL: 4396
 # SOURCES: acl4ssr
 
 HOST-SUFFIX,000webhost.com,ProxyGFWlist
@@ -2499,6 +2499,7 @@ HOST-SUFFIX,mo.nightlife141.com,ProxyGFWlist
 HOST-SUFFIX,mobatek.net,ProxyGFWlist
 HOST-SUFFIX,mobile01.com,ProxyGFWlist
 HOST-SUFFIX,mobileways.de,ProxyGFWlist
+HOST-SUFFIX,mobilism.org,ProxyGFWlist
 HOST-SUFFIX,moby.to,ProxyGFWlist
 HOST-SUFFIX,mod.io,ProxyGFWlist
 HOST-SUFFIX,modernchinastudies.org,ProxyGFWlist

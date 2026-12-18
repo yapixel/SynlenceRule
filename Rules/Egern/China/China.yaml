@@ -2,332 +2,26 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国
-# UPDATED: 2026-12-17
-# UPSTREAM: 2026-12-17
-# DOMAIN: 312
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108661
+# DOMAIN-SUFFIX: 108635
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 109028
+# TOTAL: 108696
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
 domain_set:
-  - 2mdn-cn.net
-  - 2mdn.net
-  - activate.activation-v2.kaspersky.com
-  - activation-v2.kaspersky.com
-  - adcdownload.apple.com
-  - admob-cn.com
-  - adservice.google.com
-  - alibaba.cdn.steampipe.steamcontent.com
-  - amp-api-edge.apps.apple.com
-  - amp-api-edge.music.apple.com
-  - amp-api-search-edge.apps.apple.com
-  - amp-api-updates.apps.apple.com
-  - amp-api.apps.apple.com
-  - amp-api.media.apple.com
-  - amp-api.music.apple.com
-  - amp-api.podcasts.apple.com
-  - aod-ssl.itunes.apple.com
-  - aod.itunes.apple.com
-  - api-edge.apps.apple.com
   - api.blipsandchitz.me
-  - app-analytics-services.com
-  - app-measurement-cn.com
-  - app-measurement.com
-  - app-site-association.cdn-apple.com
-  - appldnld.apple.com
-  - appleid.cdn-apple.com
-  - apps5.oingo.com
-  - apptrailers.itunes.apple.com
-  - avail.googleflights.net
-  - bag.itunes.apple.com
-  - beacons.gcp.gvt2.com
-  - beacons.gvt2.com
-  - beacons2.gvt2.com
-  - beacons3.gvt2.com
-  - bookkeeper.itunes.apple.com
-  - c.admob.com
-  - c.android.clients.google.com
-  - c.pki.goog
-  - cache-management-prod.google.com
-  - cache.pack.google.com
-  - cdn-cn.apple-mapkit.com
-  - cdn-cn1.apple-mapkit.com
-  - cdn-cn2.apple-mapkit.com
-  - cdn-cn3.apple-mapkit.com
-  - cdn-cn4.apple-mapkit.com
-  - cdn.ampproject.org
-  - cdn.apple-mapkit.com
-  - cdn.globalsigncdn.com.cdn.cloudflare.net
-  - cdn1.apple-mapkit.com
-  - cdn2.apple-mapkit.com
-  - cdn3.apple-mapkit.com
-  - cdn4.apple-mapkit.com
-  - cds.apple.com
-  - cdsassets.apple.com
-  - certs.apple.com
-  - checkin.gstatic.com
-  - cl1.apple.com
-  - cl2-cn.apple.com
-  - cl2.apple.com
-  - cl3.apple.com
-  - cl4-cn.apple.com
-  - cl4.apple.com
-  - cl5.apple.com
-  - clickserve.cc-dt.com
-  - clickserve.dartsearch.net
-  - clickserver.googleads.com
-  - client-api.itunes.apple.com
-  - clientflow.apple.com
-  - clientservices.googleapis.com
-  - cma.itunes.apple.com
-  - cn-smp-paymentservices.apple.com
-  - cn.download.nvidia.com
-  - cn.widevine.com
-  - cn.windowssearch.com
-  - collaborateppe.download.prss.microsoft.com
-  - communities.apple.com
-  - configuration.apple.com
-  - configuration.ls.apple.com
-  - connectivitycheck.gstatic.com
-  - crashlyticsreports-pa.googleapis.com
-  - crl.apple.com
-  - crl.pki.goog
-  - crls.pki.goog
-  - csi.gstatic.com
-  - cstat.apple.com
-  - cstat.cdn-apple.com
-  - dartsearch-cn.net
-  - dejavu.apple.com
-  - developer.microsoft.com
-  - devimages-cdn.apple.com
-  - devstreaming-cdn.apple.com
-  - dg-meta.video.google.com
-  - discussionschinese.apple.com
-  - dl.google.com
-  - dl.l.google.com
-  - doubleclick-cn.net
-  - doubleclick.net
-  - download.developer.apple.com
-  - download.mlcc.google.com
-  - download.tensorflow.google.com
-  - downloaddispatch.itunes.apple.com
   - end-api.shallow.ink
   - end.shallow.ink
-  - entitlements-edge.itunes.apple.com
-  - experiments.apple.com
-  - fides-pol.apple.com
-  - firebase-settings.crashlytics.com
-  - fontfiles.googleapis.com
-  - fonts.googleapis.com
-  - fonts.gstatic.com
-  - fpinit.itunes.apple.com
-  - g0.gstatic.com
-  - g1.gstatic.com
-  - g2.gstatic.com
-  - g3.gstatic.com
-  - gonglchuangl.net
-  - gongyichuangyi.net
-  - google-analytics-cn.com
-  - google-analytics.com
-  - googleadservices-cn.com
-  - googleadservices.com
-  - googleanalytics.com
-  - googleapis-cn.com
-  - googleapps-cn.com
-  - googleflights-cn.net
-  - googleoptimize-cn.com
-  - googleoptimize.com
-  - googlesyndication-cn.com
-  - googlesyndication.com
-  - googletagmanager-cn.com
-  - googletagmanager.com
-  - googletagservices-cn.com
-  - googletagservices.com
-  - googletraveladservices-cn.com
-  - googletraveladservices.com
-  - googlevads-cn.com
-  - gs-loc-cn.apple.com
-  - gs-loc.apple.com
-  - gsp10-ssl-cn.ls.apple.com
-  - gsp11-cn.ls.apple.com
-  - gsp12-cn.ls.apple.com
-  - gsp13-cn.ls.apple.com
-  - gsp4-cn.ls.apple.com
-  - gsp5-cn.ls.apple.com
-  - gsp85-cn-ssl.ls.apple.com
-  - gspe11-2-cn-ssl.ls.apple.com
-  - gspe12-cn-ssl.ls.apple.com
-  - gspe19-2-cn-ssl.ls.apple.com
-  - gspe19-cn-ssl.ls.apple.com
-  - gspe19-cn.ls.apple.com
-  - gspe21-ssl.ls.apple.com
-  - gspe35-ssl.ls.apple.com
-  - gspe79-cn-ssl.ls.apple.com
-  - gspe85-cn-ssl.ls.apple.com
-  - gstatic-cn.com
-  - gstaticadssl.l.google.com
-  - gtm.oasisfeng.com
-  - guzzoni.apple.com
-  - guzzoni.smoot.apple.com
-  - i.pki.goog
-  - images-cn-8.ssl-images-amazon.com
-  - imasdk.googleapis.com
-  - inappcheck.itunes.apple.com
-  - init-kt.apple.com
-  - init-p01md.apple.com
-  - init-p01st.push.apple.com
-  - init-s01st.push.apple.com
-  - init.ess.apple.com
-  - init.gc.apple.com
-  - init.itunes.apple.com
-  - iosapps.itunes.apple.com
-  - ipcdn.apple.com
-  - iphone-ld.apple.com
-  - itunes.apple.com
-  - itunesconnect.apple.com
   - izattime.qcomgeo2.com
-  - js-cdn.music.apple.com
-  - km.support.apple.com
-  - ksn-cinfo.geoksn.kaspersky.com
-  - ksn-crypto-wifiplus.geoksn.kaspersky.com
-  - ksn-dc1-cert.geoksn.kaspersky.com
-  - ksn-dc1-file.geoksn.kaspersky.com
-  - ksn-dc1.geoksn.kaspersky.com
-  - ksn-file.geoksn.kaspersky.com
-  - ksn-info.geoksn.kaspersky.com
-  - ksn-kas.geoksn.kaspersky.com
-  - ksn-mdr.geoksn.kaspersky.com
-  - ksn-tcert.geoksn.kaspersky.com
-  - ksn-url.geoksn.kaspersky.com
-  - ksn-verdict.geoksn.kaspersky.com
-  - maps.apple.com
-  - mensura.cdn-apple.com
-  - mesu.apple.com
-  - misc-assets.itunes.apple.com
-  - ml.cdn-apple.com
-  - msdn.download.prss.microsoft.com
-  - music.apple.com
-  - musicstatus.itunes.apple.com
-  - musicstatus.music.apple.com
-  - mvod.itunes.apple.com
-  - myapp.itunes.apple.com
-  - mzstorekit.itunes.apple.com
-  - np-edge.itunes.apple.com
-  - o.pki.goog
-  - ocsp.apple.com
-  - ocsp.pki.goog
-  - ocsp2.apple.com
-  - oscdn.apple.com
-  - osxapps.itunes.apple.com
-  - pagead-googlehosted.l.google.com
-  - pancake.apple.com
-  - pba0.apple.com
-  - pd-nk.itunes.apple.com
-  - pd.itunes.apple.com
-  - performanceparameters.googleapis.com
-  - pki-goog.l.google.com
-  - play-edge.itunes.apple.com
-  - play.itunes.apple.com
-  - play.music.apple.com
-  - podcasts.apple.com
-  - podcasts.itunes.apple.com
-  - probe.siri.apple.com
-  - prod-controlbe.floonet.goog
-  - prod-databe.floonet.goog
-  - prod.databe.floonet.goog
-  - publicassets.cdn-apple.com
-  - qpx.googleflights.net
-  - radio.itunes.apple.com
-  - recaptcha-cn.net
-  - recaptcha.net
-  - redirector.bdn.dev
-  - redirector.c.chat.google.com
-  - redirector.c.mail.google.com
-  - redirector.c.pack.google.com
-  - redirector.c.play.google.com
-  - redirector.c.youtubeeducation.com
-  - redirector.gcpcdn.gvt1.com
-  - redirector.gvt1.com
-  - redirector.offline-maps.gvt1.com
-  - redirector.snap.gvt1.com
-  - redirector.xn--ngstr-lra8j.com
-  - refresh-bkg.activation-v2.kaspersky.com
-  - safebrowsing-cache.google.com
-  - safebrowsing.googleapis.com
-  - se-edge.itunes.apple.com
-  - se2.itunes.apple.com
-  - search.itunes.apple.com
-  - seed-sequoia.siri.apple.com
-  - seed-swallow.siri.apple.com
-  - seed.siri.apple.com
-  - sequoia.apple.com
-  - service.urchin.com
-  - sf-api-token-service.itunes.apple.com
-  - sh-pod1-smp-device.apple.com
-  - sh-pod2-smp-device.apple.com
-  - sh-pod3-smp-device.apple.com
-  - shazam-insights.cdn-apple.com
-  - smp-device-content.apple.com
-  - sp.itunes.apple.com
-  - speedysub.music.apple.com
-  - ssl-google-analytics.l.google.com
-  - ssl.gstatic.com
-  - staging-controlbe.floonet.goog
-  - staging-databe.floonet.goog
-  - staging.databe.floonet.goog
-  - static.gc.apple.com
-  - stocks-sparkline.apple.com
-  - store.apple.com
-  - store.apple.com.edgekey.net
-  - store.storeimages.cdn-apple.com
-  - storeedgefd.dsx.mp.microsoft.com
-  - streamingaudio.itunes.apple.com
-  - su.itunes.apple.com
-  - support.apple.com
-  - surface.download.prss.microsoft.com
-  - swallow.apple.com
-  - swcatalog.apple.com
-  - swcdn.apple.com
-  - swdist.apple.com
-  - swscan.apple.com
-  - sylvan.apple.com
-  - sync.itunes.apple.com
-  - tac.googleapis.com
-  - tf-feedback.itunes.apple.com
   - time.xtracloud.net
-  - tj-pod1-smp-device.apple.com
-  - tj-pod2-smp-device.apple.com
-  - tj-pod3-smp-device.apple.com
-  - tools.google.com
-  - universal-activity-service.itunes.apple.com
-  - update.crashlytics.com
-  - update.googleapis.com
-  - updates-http.cdn-apple.com
-  - updates.cdn-apple.com
-  - upp.itunes.apple.com
-  - valid.apple.com
-  - wear.googleapis.com
-  - weather-data.apple.com
-  - weather-map.apple.com
-  - weather-map2.apple.com
-  - weatherkit.apple.com
-  - www-google-analytics.l.google.com
-  - www-googletagmanager.l.google.com
-  - www.apple.com
-  - www.destinationurl.com
-  - www.gstatic.com
-  - www.pxcc.com
-  - www.recaptcha-cn.net
-  - www.recaptcha.net
-  - www.support.apple.com
-  - xp.apple.com
   - xtratime.qcomgeo2.com
 domain_suffix_set:
   - 0.zone
@@ -347,7 +41,6 @@ domain_suffix_set:
   - 0006111xtz2.shop
   - 0006266.com
   - 00063.xin
-  - 000678.xin
   - 000700.com
   - 000714.xyz
   - 000793.com
@@ -488,7 +181,6 @@ domain_suffix_set:
   - 01jinhua.com
   - 01jzw.com
   - 01p6xc08451.xin
-  - 01pxzw0737.xin
   - 01rv.com
   - 01skjj.com
   - 01studio.cc
@@ -1041,7 +733,6 @@ domain_suffix_set:
   - 0771.tv
   - 07712008.com
   - 07715555555.com
-  - 0771cts.com
   - 0771cyts.com
   - 0771rc.com
   - 0772fang.com
@@ -1195,7 +886,6 @@ domain_suffix_set:
   - 0de41y26132.xin
   - 0dian8.org
   - 0dmhu412466.xin
-  - 0dou490764.xin
   - 0dt83e18342.xin
   - 0du.net
   - 0du4br04412.xin
@@ -3192,7 +2882,6 @@ domain_suffix_set:
   - 264321.com
   - 264400.com
   - 264788.xyz
-  - 265.com
   - 26531313.com
   - 26582.vip
   - 26595.com
@@ -3320,7 +3009,6 @@ domain_suffix_set:
   - 2handsmt.com
   - 2haohr.com
   - 2heng.xin
-  - 2hu.net
   - 2hua.com
   - 2i1i.com
   - 2ibook.com
@@ -3372,7 +3060,6 @@ domain_suffix_set:
   - 2tubaobao.xyz
   - 2tx.com
   - 2umj.com
-  - 2uroz.info
   - 2v8d.com
   - 2v9t3xf9z2.com
   - 2w.com
@@ -4167,7 +3854,6 @@ domain_suffix_set:
   - 39hd.com
   - 39health.com
   - 39jks.com
-  - 39jz.com
   - 39kan.com
   - 39meitu.com
   - 39mob.com
@@ -10448,13 +10134,11 @@ domain_suffix_set:
   - aka700.net
   - aka815.net
   - akadns.net
-  - akadns88.net
-  - akadns99.net
   - akaifa.com
   - akailibrary.com
-  - akamai.com
   - akashadata.com
   - akashic.cc
+  - akashop1.akamai.com
   - akaxin.com
   - akbchina.com
   - akbing.com
@@ -11820,7 +11504,6 @@ domain_suffix_set:
   - apsoto.com
   - apspharm.com
   - aptchip.com
-  - aptdn.net
   - aptenon.com
   - apubond.com
   - apusic.com
@@ -11878,6 +11561,7 @@ domain_suffix_set:
   - aqzyzx.com
   - ar-max.com
   - ar0101.com
+  - arabic.people.com.cn.akadns99.net
   - aragexpo.com
   - araldite2014.com
   - aranya.cc
@@ -12178,6 +11862,8 @@ domain_suffix_set:
   - asrmicro.com
   - assassinscreedcodenamejade.com
   - assemblydragon.com
+  - assets.razerzone.com
+  - assets2.razerzone.com
   - assrt.net
   - assyrb.com
   - astbbs.com
@@ -12452,6 +12138,7 @@ domain_suffix_set:
   - avanzacorp.com
   - avaryholding.com
   - avatamveda.com
+  - avatar.razerzone.com
   - avatarmind.com
   - avatr.com
   - avaya.hk
@@ -12671,6 +12358,8 @@ domain_suffix_set:
   - axjx.com
   - axmro.com
   - axnsc.com
+  - axon-assets-cdn.razerzone.com
+  - axon-download-cdn.razerzone.com
   - axq66.com
   - axqqq.com
   - axqswm.net
@@ -12747,14 +12436,9 @@ domain_suffix_set:
   - azchcdna.com
   - azchcdnb.com
   - azchcdnc.com
-  - azchcdnd.com
-  - azchcdne.com
-  - azchcdnf.com
   - azchcdng.com
   - azchcdnh.com
-  - azchcdni.com
   - azchcdnj.com
-  - azchcdnk.com
   - azchcdnl.com
   - azchcdnm.com
   - azchcdnn.com
@@ -13087,7 +12771,6 @@ domain_suffix_set:
   - baijincdn.com
   - baijingapp.com
   - baijob.com
-  - baijunjz.com
   - baijunyao.com
   - baijus.net
   - baijuyi.com
@@ -17746,7 +17429,6 @@ domain_suffix_set:
   - capsuleshanghai.com
   - captain-cro.com
   - captainbi.com
-  - captive.apple.com
   - capturetheflag.fun
   - capvision.com
   - capwhale.com
@@ -18514,7 +18196,6 @@ domain_suffix_set:
   - cdn-v.com
   - cdn.angruo.com
   - cdn.fun
-  - cdn.jetbrains.com
   - cdn.me
   - cdn.shanghai.nyu.edu
   - cdn.show
@@ -18963,6 +18644,7 @@ domain_suffix_set:
   - cersign.com
   - cersp.com
   - certicn.com
+  - certified-timestamp.globalsign.com
   - ces-transaction.com
   - cese2.com
   - cesfn.com
@@ -22409,7 +22091,6 @@ domain_suffix_set:
   - cn-caa.com
   - cn-cav.com
   - cn-cddc.com
-  - cn-cdn1.skymansion.net
   - cn-ceramic.com
   - cn-cg.com
   - cn-chenguang.com
@@ -22462,8 +22143,6 @@ domain_suffix_set:
   - cn-zhentai.com
   - cn.bing.com
   - cn.bing.net
-  - cn.eset.com
-  - cn.mm.bing.net
   - cn.net
   - cn.pool.ntp.org
   - cn.sc.com
@@ -23532,6 +23211,7 @@ domain_suffix_set:
   - collaborate.download.prss.microsoft.com
   - collect-med.com
   - college-ing.com
+  - college.globalsign.com
   - collt.org
   - colobu.com
   - colocess.com
@@ -24719,6 +24399,7 @@ domain_suffix_set:
   - crinductance.com
   - crisydney.com
   - crjfw.com
+  - crl.globalsign.com
   - crl.globalsign.net
   - crl.kaspersky.com
   - crlf0710.com
@@ -25296,7 +24977,6 @@ domain_suffix_set:
   - cuggw.com
   - cugroup.com
   - cuhnj.com
-  - cui1000.com
   - cuihuan.net
   - cuijiahua.com
   - cuilai.com
@@ -25940,7 +25620,6 @@ domain_suffix_set:
   - dadongwu.com
   - dadou.com
   - daduoduo.com
-  - daduofa.com
   - dadushixiecheng.com
   - daerzhu.com
   - daeshin-china.com
@@ -26702,7 +26381,6 @@ domain_suffix_set:
   - dcdnx.com
   - dcement.com
   - dcexport.work
-  - dcg.microsoft.com
   - dcgqt.com
   - dcgsi.com
   - dcgstd.com
@@ -26893,6 +26571,8 @@ domain_suffix_set:
   - deadnine.com
   - deafchina.com
   - deahu.com
+  - deals-assets-cdn.razerzone.com
+  - deals-images-cdn.razerzone.com
   - dealsbank.com
   - dealsmake.com
   - deansys.com
@@ -27036,7 +26716,6 @@ domain_suffix_set:
   - delixidrive.com
   - deliyun.com
   - dell-alw.com
-  - dell-brand.com
   - dell027.com
   - dellecs.com
   - dellemc-solution.com
@@ -28117,6 +27796,7 @@ domain_suffix_set:
   - dl-rc.com
   - dl-vip.pcfaster.baidu.co.th
   - dl.delivery.mp.microsoft.com
+  - dl.razerzone.com
   - dl0728.com
   - dl23zx.com
   - dl2link.com
@@ -30425,7 +30105,6 @@ domain_suffix_set:
   - edgeceler.com
   - edgefn.net
   - edgegslb.com
-  - edgekey88.net
   - edgemec.com
   - edgemonix.top
   - edgeone-ai-dev.com
@@ -31034,6 +30713,7 @@ domain_suffix_set:
   - emushroom.net
   - emwan.com
   - en-micro.com
+  - en.people.cn.akadns99.net
   - en.tm
   - en51.com
   - en5static.com
@@ -31078,7 +30758,6 @@ domain_suffix_set:
   - engeniustec.com
   - engeyuan.com
   - engineeringvillage.com
-  - engkoo.com
   - engley.com
   - englibrary.com
   - english163.com
@@ -31157,7 +30836,6 @@ domain_suffix_set:
   - enthalpy.space
   - entive.com
   - entstudy.com
-  - enuomachinery.net
   - envi-ch.com
   - envisionagents.com
   - envisioncn.com
@@ -31261,6 +30939,7 @@ domain_suffix_set:
   - epjike.com
   - epjob88.com
   - epkey.com
+  - epkipro.globalsign.com
   - eplove.com
   - epnnel.com
   - epoos.com
@@ -31917,7 +31596,6 @@ domain_suffix_set:
   - eyingchuang.com
   - eyingyubao.com
   - eyiwu.com
-  - eyiyoxz.xyz
   - eyoodns.com
   - eyoogo.com
   - eyosc.com
@@ -33634,7 +33312,6 @@ domain_suffix_set:
   - fm960.net
   - fmbimg.com
   - fmcoprc.gov.mo
-  - fmd360.com
   - fmetro.net
   - fmi33.com
   - fmjmm.com
@@ -33993,7 +33670,6 @@ domain_suffix_set:
   - freemancn.com
   - freemindworld.com
   - freemoban.com
-  - freemudgame.com
   - freemypay.com
   - freeoa.net
   - freeovp.com
@@ -36398,7 +36074,6 @@ domain_suffix_set:
   - ghoffice.com
   - ghost-him.com
   - ghost11.com
-  - ghost32.net
   - ghost64.com
   - ghostchu.com
   - ghostoact.com
@@ -36769,6 +36444,7 @@ domain_suffix_set:
   - global-otc.com
   - global-scsl.com
   - global-tio2.com
+  - global.prd.cdn.globalsign.com
   - global56.com
   - globalaccentchinese.com
   - globalauthorid.com
@@ -36784,7 +36460,6 @@ domain_suffix_set:
   - globalnevs.com
   - globalpingbao.com
   - globalscanner.com
-  - globalsign.com
   - globalsigncdn.com
   - globalslb.net
   - globalso.com
@@ -37493,7 +37168,6 @@ domain_suffix_set:
   - gpsbao.com
   - gpsgx.net
   - gpslook.net
-  - gpsonextra.net
   - gpsoo.net
   - gpsov.com
   - gpspw.net
@@ -37661,7 +37335,6 @@ domain_suffix_set:
   - groupjh.com
   - groupjx.com
   - grouplus.com
-  - groupshenxi.com
   - growatt.com
   - growful.com
   - growingio.com
@@ -38496,8 +38169,6 @@ domain_suffix_set:
   - gvi-tech.com
   - gvlocalization.com
   - gvoiceplat.com
-  - gvt1-cn.com
-  - gvt2-cn.com
   - gw-dv.vip
   - gw.craft.moe
   - gw4.cc
@@ -41312,7 +40983,6 @@ domain_suffix_set:
   - halobear.com
   - halomobi.com
   - halopepper.com
-  - halsplastics.com
   - haluan2u.com
   - haluoha.com
   - haluolinks.com
@@ -41554,7 +41224,6 @@ domain_suffix_set:
   - hao251.com
   - hao268.com
   - hao315.com
-  - hao353.com
   - hao360.com
   - hao3gp.com
   - hao5.net
@@ -41742,7 +41411,6 @@ domain_suffix_set:
   - haosf.net
   - haoshangqi.com
   - haoshanxi.com
-  - haosheng168.com
   - haoshengmall.com
   - haoshengyin.org
   - haoshenqi.com
@@ -43195,7 +42863,6 @@ domain_suffix_set:
   - heythings-iot.com
   - heytime.com
   - heyuanxw.com
-  - heyuedi.com
   - heyun100.com
   - heyunnet.com
   - heywhale.com
@@ -44947,6 +44614,7 @@ domain_suffix_set:
   - hostbbs.net
   - hostbuf.com
   - hostdie.com
+  - hostedocsp.atlas.globalsign.com
   - hostidc.net
   - hostloc.me
   - hostmonit.com
@@ -44976,6 +44644,7 @@ domain_suffix_set:
   - hotgamehl.com
   - hotgopark.com
   - hotiis.com
+  - hotjk007.asia
   - hotkidclub.com
   - hotking.com
   - hotlcd.com
@@ -49013,6 +48682,7 @@ domain_suffix_set:
   - img.net
   - img.run
   - img.samsungapps.com
+  - img.samsungapps.com.akadns99.net
   - img.vin
   - img001.com
   - img005.com
@@ -49261,6 +48931,7 @@ domain_suffix_set:
   - info-monitor.com
   - info-onesky.com
   - info.cc
+  - info.support.web02.huawei.akadns99.net
   - info10.com
   - info110.com
   - info35.com
@@ -50501,7 +50172,6 @@ domain_suffix_set:
   - iyz168.com
   - izacholsm.com
   - izaodao.com
-  - izatcloud.net
   - izazamall.com
   - izb.pub
   - izdatatech.com
@@ -50555,6 +50225,7 @@ domain_suffix_set:
   - j-techcnc.com
   - j-test.com
   - j-ui.com
+  - j.people.com.cn.akadns99.net
   - j03og.app
   - j1998.com
   - j1j5q683cj.world
@@ -50624,7 +50295,6 @@ domain_suffix_set:
   - jangho.com
   - janpn.com
   - janrain.biz
-  - janrainservices.com
   - jansonco.com
   - jansportchina.com
   - japanhr.com
@@ -52528,7 +52198,6 @@ domain_suffix_set:
   - jitaba.net
   - jitabang.com
   - jitadaren.com
-  - jitadog.com
   - jitailian.com
   - jitaivalve.com
   - jitangcn.com
@@ -53443,6 +53112,7 @@ domain_suffix_set:
   - jp-tencentclb.com
   - jp-tencentclb.net
   - jp-tencentclb.work
+  - jp.globalsign.com
   - jp.run
   - jp0663.com
   - jpbeta.net
@@ -55473,7 +55143,6 @@ domain_suffix_set:
   - kanyouxi.com
   - kanyouxi.tv
   - kanyun.com
-  - kanzhekou.com
   - kanzhun.com
   - kanzuixian.com
   - kao100.com
@@ -58041,7 +57710,6 @@ domain_suffix_set:
   - lcdfans.com
   - lcdhome.net
   - lcdtz.com
-  - lcdushi.com
   - lcdwiki.com
   - lcdzsww.com
   - lcenn.com
@@ -58055,7 +57723,6 @@ domain_suffix_set:
   - lcgjcj.com
   - lcgod.com
   - lchdf.work
-  - lchfunv.xyz
   - lchot.com
   - lchzzs.com
   - lciuyou.com
@@ -60582,7 +60249,6 @@ domain_suffix_set:
   - lslgzn.com
   - lsmaps.com
   - lsmtjy.com
-  - lsmzt.cc
   - lsnm.com
   - lsoos.com
   - lsplayer.com
@@ -60679,7 +60345,6 @@ domain_suffix_set:
   - lttconn.com
   - lttmgc.com
   - lttvip.com
-  - ltwkw.com
   - ltwy.com
   - ltxbbs.com
   - ltxhglass.com
@@ -60995,7 +60660,6 @@ domain_suffix_set:
   - lvbenma.com
   - lvbitte.com
   - lvbogas.com
-  - lvcampaign.com
   - lvcchong.com
   - lvchanghuanbao.com
   - lvchayun.com
@@ -61025,7 +60689,6 @@ domain_suffix_set:
   - lvkcn.com
   - lvke.wiki
   - lvkhouse.com
-  - lvkun.site
   - lvluowang.com
   - lvlvlvyou.com
   - lvmae.com
@@ -61164,6 +60827,7 @@ domain_suffix_set:
   - lxny.vip
   - lxq7t234u.shop
   - lxqrmyy.com
+  - lxqskj.com
   - lxrcsc.com
   - lxsales.com
   - lxsec.com
@@ -61608,7 +61272,9 @@ domain_suffix_set:
   - lzzyy.com
   - m-edu.com
   - m-hero.com
+  - m-mall-origin.icbc.perf.akadns99.net
   - m-team.cc
+  - m.mall.icbc.com.cn.icbcweb.akadns99.net
   - m1.run
   - m123.com
   - m12315.com
@@ -64192,6 +63858,8 @@ domain_suffix_set:
   - mobibrw.com
   - mobike.com
   - mobileanjian.com
+  - mobileapp-assets-staging.razerzone.com
+  - mobileapp-assets.razerzone.com
   - mobilebone.org
   - mobiledissector.com
   - mobilegamebase.com
@@ -65190,7 +64858,6 @@ domain_suffix_set:
   - mycaidan.com
   - mycaigou.com
   - mycaijing.com
-  - mycall.click
   - mycar58.com
   - mycaraok.com
   - mycarbar.com
@@ -65203,7 +64870,6 @@ domain_suffix_set:
   - mychunyan.net
   - myckjr.com
   - mycleanmymac.com
-  - mycloudnas.com
   - mycloudstudy.com
   - myclub2.com
   - mycnc.org
@@ -65582,7 +65248,6 @@ domain_suffix_set:
   - naaln.com
   - nabel.cc
   - nabluemedia.com
-  - naboyi.com
   - nabucuo.com
   - nac88.com
   - nachuan.com
@@ -65942,7 +65607,6 @@ domain_suffix_set:
   - nbmzyy.com
   - nbnnn.xyz
   - nbocc.com
-  - nbocqdm.xyz
   - nbosco.com
   - nbpathcent.org
   - nbpmia.com
@@ -66272,7 +65936,6 @@ domain_suffix_set:
   - neusoft.com
   - neusoftmedical.com
   - neutrontek.com
-  - neux.studio
   - nevem.com
   - new-elegance.com
   - new-mobi.com
@@ -68275,8 +67938,8 @@ domain_suffix_set:
   - o2onet.com
   - o2packs.com
   - o2pcn.com
-  - o365cn.com
   - o37o.net
+  - o3community.web03.huawei.akadns99.net
   - o3ndix.com
   - o571.com
   - o668.com
@@ -68364,8 +68027,11 @@ domain_suffix_set:
   - ocimg.com
   - oclean.com
   - oclkj.com
+  - ocngs.globalsign.com
   - ocpuritech.com
   - ocsjs.com
+  - ocsp.globalsign.com
+  - ocsp2.globalsign.com
   - ocssaas.com
   - oct-asia.com
   - oct-cts.com
@@ -68417,7 +68083,6 @@ domain_suffix_set:
   - oemresource.com
   - oemsoc.download.prss.microsoft.com
   - oemsocuat.download.prss.microsoft.com
-  - oemssl.cn.cdn.cloudflare.net
   - oemxitong.com
   - oend.net
   - oeob.net
@@ -68607,7 +68272,6 @@ domain_suffix_set:
   - oldmantvg.net
   - oldpan.me
   - ole-vod.com
-  - olecn.com
   - oleoad.com
   - oli-wolong.com
   - oliannews.com
@@ -70425,6 +70089,7 @@ domain_suffix_set:
   - pinfun.com
   - ping-an.net
   - ping-jia.net
+  - ping.ubnt.com
   - ping99.com
   - pingan.com
   - pingan.com.hk
@@ -70672,7 +70337,6 @@ domain_suffix_set:
   - plateno.com
   - platenogroup.com
   - platform-cn.com
-  - platform.dell.com
   - platinum-traveller.com
   - platinumchina.com
   - play-analytics.com
@@ -70953,7 +70617,6 @@ domain_suffix_set:
   - posyn.com
   - poszjia.com
   - potalapalace.com
-  - potassiumnitrate-zx.com
   - potensic.com
   - potevio.com
   - potianji.net
@@ -71204,6 +70867,7 @@ domain_suffix_set:
   - prodcam.cc
   - prodcutmodel.com
   - productivity.wiki
+  - profile.globalsign.com
   - proginn.com
   - programfan.com
   - programmercarl.com
@@ -72973,7 +72637,6 @@ domain_suffix_set:
   - qkhg.com
   - qking.ink
   - qkisp.com
-  - qkixeld.xyz
   - qkkj88.com
   - qkkjd.com
   - qkl234.com
@@ -73435,7 +73098,6 @@ domain_suffix_set:
   - qu67.com
   - qua.com
   - quaita.com
-  - qualcomm.cn.cdn.cloudflare.net
   - qualitycloud.top
   - qualtekgz.com
   - quan.mx
@@ -73540,7 +73202,6 @@ domain_suffix_set:
   - qudian.com
   - qudingshui.com
   - qudong.com
-  - qudong51.net
   - qudong9.com
   - qudou100.com
   - qudushu.com
@@ -74461,9 +74122,9 @@ domain_suffix_set:
   - rayvision-tech.com
   - rayvision.com
   - raywit.com
-  - razerapi.com
+  - razerid-assets-staging.razerzone.com
+  - razerid-assets.razerzone.com
   - razersynapse.com
-  - razerzone.com
   - razrlele.com
   - raztb.com
   - rb-parking.com
@@ -74705,6 +74366,7 @@ domain_suffix_set:
   - regenchem.com
   - regexlab.com
   - regexr-cn.com
+  - regist.globalsign.com
   - reglogo.net
   - regltd.com
   - regtm.com
@@ -75786,6 +75448,7 @@ domain_suffix_set:
   - rushmail.com
   - rushui.net
   - russellluo.com
+  - russian.people.com.cn.akadns99.net
   - rustfisher.com
   - rustvnt.com
   - rutbr.com
@@ -75889,6 +75552,7 @@ domain_suffix_set:
   - rzbxgc.com
   - rzcdc.com
   - rzcdz2.com
+  - rzcsassets.razerzone.com
   - rzfanyi.com
   - rzfdc.com
   - rzfyu.com
@@ -77381,6 +77045,7 @@ domain_suffix_set:
   - seagullwatches.com
   - seahisun.com
   - seaide.com
+  - seal.globalsign.com
   - sealaly.net
   - sealand100.com
   - sealandtableware.com
@@ -77450,12 +77115,13 @@ domain_suffix_set:
   - secrui.com
   - secsilo.com
   - sectigochina.com
-  - sectigochina.com.cdn.cloudflare.net
   - secu100.net
   - secure-chasle026.ink
   - secure-chasle029.wiki
   - secure-chasle039.wiki
   - secure-chasle049.ink
+  - secure.globalsign.com
+  - secure.staging.globalsign.com
   - secureqin.net
   - securitycn.net
   - securityeb.com
@@ -78447,6 +78113,7 @@ domain_suffix_set:
   - shclkj.com
   - shcmer.com
   - shcmhr.com
+  - shcmnet.com
   - shcngz.com
   - shcsinfo.com
   - shcstheatre.com
@@ -79292,11 +78959,11 @@ domain_suffix_set:
   - shonfer.com
   - shootmedia.net
   - shop-isv.com
+  - shop.globalsign.com
   - shop2cn.com
   - shopbackdrop.com
   - shopchaoren.com
   - shopeesell.com
-  - shopeesz.com
   - shopex123.com
   - shopimgs.com
   - shopin.net
@@ -79840,7 +79507,6 @@ domain_suffix_set:
   - shuqistat.com
   - shuquge.com
   - shuquge.la
-  - shuquta.com
   - shuquxs.com
   - shuquzw.la
   - shuqw.com
@@ -81771,6 +81437,7 @@ domain_suffix_set:
   - sp588.net
   - sp888.net
   - sp910.com
+  - space-pek4.welink.web03.huawei.akadns99.net
   - space1688.com
   - spacechina.com
   - spaceestar.com
@@ -82075,6 +81742,7 @@ domain_suffix_set:
   - ssia.cc
   - ssidc.net
   - ssidc.org
+  - ssif1.globalsign.com
   - ssine.cc
   - ssine.ink
   - ssipex.com
@@ -82168,7 +81836,6 @@ domain_suffix_set:
   - st-fg.com
   - st-jzx.com
   - st-recovery.com
-  - st.dl.pinyuncloud.com
   - st001.com
   - st12121.net
   - st123.com
@@ -82282,6 +81949,7 @@ domain_suffix_set:
   - staticmeow.com
   - statics.cc
   - staticsdd.com
+  - staticsim.com
   - staticsoe.com
   - staticsoem.com
   - staticswin.com
@@ -82352,6 +82020,7 @@ domain_suffix_set:
   - stereorise.com
   - steriguardmed.com
   - stfile.com
+  - stg-certified-timestamp.globalsign.com
   - stg8.com
   - stgiantfilms.com
   - sthforme.com
@@ -82970,6 +82639,7 @@ domain_suffix_set:
   - supplygw.com
   - supplywater.com
   - support-cn.samsung.com
+  - support.globalsign.com
   - supreme-oe.com
   - supsion.com
   - supwisdom.com
@@ -83524,6 +83194,10 @@ domain_suffix_set:
   - syn-tron.com
   - syn029.com
   - synacast.com
+  - synapse-x-assets-staging.razerzone.com
+  - synapse-x-assets.razerzone.com
+  - synapse3ui-common-staging.razerzone.com
+  - synapse3ui-common.razerzone.com
   - synball.com
   - syncedoffplanet.com
   - syncozymes.com
@@ -85891,6 +85565,7 @@ domain_suffix_set:
   - testerhome.com
   - testict.com
   - testinsight.net
+  - testjp.globalsign.com
   - testlrq.com
   - testmrrvendor.com
   - testroad.org
@@ -86602,6 +86277,7 @@ domain_suffix_set:
   - timbrd.com
   - time-weekly.com
   - time-year.com
+  - time.izatcloud.net
   - time163.com
   - timecha.com
   - timecloud.us
@@ -86793,7 +86469,6 @@ domain_suffix_set:
   - tjculture.com
   - tjcyts.com
   - tjczjxsb.com
-  - tjdeviser.com
   - tjdewy.com
   - tjdyf.com
   - tjeco-city.com
@@ -86933,7 +86608,6 @@ domain_suffix_set:
   - tl2y.com
   - tl391.com
   - tl50.com
-  - tl88.net
   - tlang.com
   - tlbapm.com
   - tlbsbigdata.com
@@ -88967,7 +88641,6 @@ domain_suffix_set:
   - ublese.com
   - ubmconlinereg.com
   - ubmsinoexpo.com
-  - ubnt.com
   - uboat100.com
   - uborn.net
   - uboxol.com
@@ -89252,6 +88925,7 @@ domain_suffix_set:
   - ukvisacenterd.com
   - ulab360.com
   - ulamps.com
+  - ulanzistudio.com
   - ulanzou.com
   - ulapia.com
   - ule.com
@@ -89836,7 +89510,6 @@ domain_suffix_set:
   - uwayparking.com
   - uwaysoft.com
   - uwenku.com
-  - uwn.com
   - uwntek.com
   - uworter.com
   - ux18.com
@@ -92758,7 +92431,6 @@ domain_suffix_set:
   - wfswjt.com
   - wfsydzxyy.com
   - wfsyzx.net
-  - wftihvn.xyz
   - wfuyu.com
   - wfwzg.xyz
   - wfy.pub
@@ -93770,7 +93442,6 @@ domain_suffix_set:
   - wmqzyyy.com
   - wmrjkf.com
   - wms100.com
-  - wmsjsteam.com
   - wmsjyun.com
   - wmslz.com
   - wmsub.com
@@ -94155,6 +93826,7 @@ domain_suffix_set:
   - wp-china-yes.net
   - wp-hz.com
   - wpan123.com
+  - wpassets-gamma.com
   - wpbattery.com
   - wpcsh.com
   - wpcy.com
@@ -94768,8 +94440,10 @@ domain_suffix_set:
   - www.cdnetworks.com
   - www.cg
   - www.com.my
+  - www.dell-brand.com
   - www.djivideos.com
   - www.epsonconnect.com
+  - www.globalsign.com
   - www.gov.mo
   - www.htc.com
   - www.redhat.com
@@ -96899,7 +96573,6 @@ domain_suffix_set:
   - xinfenlei.com
   - xinfinite.net
   - xinfox.net
-  - xinfree.com
   - xinfuhk.com
   - xinfushe.com
   - xinfuyouxi.com
@@ -102703,7 +102376,6 @@ domain_suffix_set:
   - ysepay.com
   - ysext.com
   - ysfog.com
-  - ysgang.com
   - ysgfood.com
   - ysghh.com
   - ysgtg.com
@@ -103759,7 +103431,6 @@ domain_suffix_set:
   - yuzhenhai.com
   - yuzhiguo.com
   - yuzhike.com
-  - yuzhong.biz
   - yuzhong.net
   - yuzhongxxw.com
   - yuzhoua.com
@@ -106336,7 +106007,6 @@ domain_suffix_set:
   - zhouxuanyu.com
   - zhouyi.biz
   - zhouyi.cc
-  - zhouyi114.com
   - zhouyiapi.com
   - zhouyiy.com
   - zhouyou360.com
@@ -106438,7 +106108,6 @@ domain_suffix_set:
   - zhuchuang.club
   - zhudai.com
   - zhudianquan.com
-  - zhufaner.com
   - zhufangdianping.com
   - zhuge.com
   - zhuge888.com
@@ -108044,7 +107713,6 @@ domain_suffix_set:
   - zs-nj.com
   - zs-rh.com
   - zs-united.com
-  - zs6y.com
   - zs8q.com
   - zs9.com
   - zs91.com

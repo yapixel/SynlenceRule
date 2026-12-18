@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
-# DOMAIN-SUFFIX: 4471
-# TOTAL: 4471
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# DOMAIN-SUFFIX: 4472
+# TOTAL: 4472
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 payload:
@@ -2563,6 +2563,7 @@ payload:
   - '+.mobatek.net'
   - '+.mobile01.com'
   - '+.mobileways.de'
+  - '+.mobilism.org'
   - '+.moby.to'
   - '+.mod.io'
   - '+.modernchinastudies.org'

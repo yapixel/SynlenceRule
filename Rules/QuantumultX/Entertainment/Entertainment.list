@@ -2,18 +2,19 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
-# HOST: 222
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# HOST: 223
 # HOST-SUFFIX: 1873
 # URL-REGEX: 10
-# TOTAL: 2105
+# TOTAL: 2106
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Entertainment
 HOST,abematv.akamaized.net,Entertainment
 HOST,agb9r0ad.qllfkl.com,Entertainment
+HOST,amp-api-edge.media.apple.com,Entertainment
 HOST,apl-hamivideo.cdn.hinet.net,Entertainment
 HOST,apple-tv-plus-press.apple.com,Entertainment
 HOST,assets.ppy.sh,Entertainment

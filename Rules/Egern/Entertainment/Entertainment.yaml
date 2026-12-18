@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
-# DOMAIN: 222
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# DOMAIN: 223
 # DOMAIN-SUFFIX: 1873
 # URL-REGEX: 10
-# TOTAL: 2105
+# TOTAL: 2106
 # SOURCES: dlc
 
 domain_set:
@@ -15,6 +15,7 @@ domain_set:
   - a4e8s8k3.map2.ssl.hwcdn.net
   - abematv.akamaized.net
   - agb9r0ad.qllfkl.com
+  - amp-api-edge.media.apple.com
   - apl-hamivideo.cdn.hinet.net
   - apple-tv-plus-press.apple.com
   - assets.ppy.sh

@@ -3,14 +3,15 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Apple Music
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/6c/c3/316cc33a-5e7d-8902-58eb-f4e16c5d9440/music-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST: 6
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# HOST: 7
 # HOST-SUFFIX: 12
 # USER-AGENT: 1
-# TOTAL: 19
+# TOTAL: 20
 # SOURCES: dlc, fork
 
+HOST,amp-api-edge.media.apple.com,AppleMusic
 HOST,aod-ssl.itunes.apple.com,AppleMusic
 HOST,aod.itunes.apple.com,AppleMusic
 HOST,audio-ssl.itunes.apple.com,AppleMusic

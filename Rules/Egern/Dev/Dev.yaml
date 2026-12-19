@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 597
+# DOMAIN-SUFFIX: 630
 # URL-REGEX: 1
-# TOTAL: 673
+# TOTAL: 706
 # SOURCES: dlc
 
 domain_set:
@@ -92,6 +92,7 @@ domain_suffix_set:
   - acpica.com
   - adaptivecards.io
   - adventofcode.com
+  - ai-sdk.dev
   - almalinux.org
   - alpinelinux.org
   - amp.dev
@@ -202,6 +203,7 @@ domain_suffix_set:
   - embed.ly
   - embedly.com
   - erlang.org
+  - err.sh
   - f8.com
   - facebookappcenter.info
   - facebookappcenter.net
@@ -321,6 +323,7 @@ domain_suffix_set:
   - hexdocs.pm
   - hhvm.com
   - hivepress.io
+  - hyper.is
   - hyperscan.io
   - imageglass.org
   - insiderdevtour.com
@@ -427,6 +430,7 @@ domain_suffix_set:
   - neovim.io
   - netfilter.org
   - newpipe.net
+  - nextjs.org
   - nftables.org
   - nginx.com
   - nginx.org
@@ -443,6 +447,7 @@ domain_suffix_set:
   - nodesource.com
   - nomadproject.io
   - notepad-plus-plus.org
+  - now.sh
   - npm.community
   - npmjs.com
   - npmjs.org
@@ -551,8 +556,10 @@ domain_suffix_set:
   - serverfault.com
   - servicetalk.io
   - sf.net
+  - shadcn.com
   - shellcheck.net
   - shields.io
+  - skills.sh
   - snap-telemetry.io
   - snapcraft.io
   - snapstore.io
@@ -581,6 +588,7 @@ domain_suffix_set:
   - stackoverflowsolutions.com
   - stackoverflowteams.com
   - stacksnippets.net
+  - static.fun
   - stockagainstphotography.com
   - strikingly.com
   - strikinglycdn.com
@@ -609,9 +617,12 @@ domain_suffix_set:
   - tildacdn.net
   - timelinestoryteller.com
   - timestamp.apple.com
+  - title.sh
   - tmimgcdn.com
   - topcoder.com
   - tortoisegit.org
+  - turborepo.dev
+  - turborepo.org
   - ubuntu-touch.io
   - ubuntu.com
   - ubuntu.net
@@ -621,11 +632,26 @@ domain_suffix_set:
   - universalscalablefirmware.org
   - unpkg.com
   - uwpcommunitytoolkit.com
+  - v0.app
+  - v0.com
   - v8.dev
   - v8project.org
   - vagrantcloud.com
   - vagrantup.com
   - vaultproject.io
+  - vercel-dns.com
+  - vercel-insights.com
+  - vercel-status.com
+  - vercel-storage.com
+  - vercel.app
+  - vercel.blog
+  - vercel.com
+  - vercel.dev
+  - vercel.events
+  - vercel.live
+  - vercel.pub
+  - vercel.sh
+  - vercel.store
   - vfsforgit.com
   - vfsforgit.org
   - videojs.com
@@ -682,6 +708,13 @@ domain_suffix_set:
   - yarnpkg.com
   - yogalayout.com
   - youtrack.cloud
+  - zeit-world.co.uk
+  - zeit-world.com
+  - zeit-world.net
+  - zeit-world.org
+  - zeit.co
+  - zeit.sh
+  - zeitworld.com
   - ziglang.org
   - zsh.org
 url_regex_set:

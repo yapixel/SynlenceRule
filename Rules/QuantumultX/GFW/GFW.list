@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
-# HOST-SUFFIX: 4472
-# TOTAL: 4472
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
+# HOST-SUFFIX: 4475
+# TOTAL: 4475
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 HOST-SUFFIX,000webhost.com,GFW
@@ -1142,6 +1142,7 @@ HOST-SUFFIX,eesti.ee,GFW
 HOST-SUFFIX,eevpn.com,GFW
 HOST-SUFFIX,efksoft.com,GFW
 HOST-SUFFIX,efukt.com,GFW
+HOST-SUFFIX,ehgt.org,GFW
 HOST-SUFFIX,eic-av.com,GFW
 HOST-SUFFIX,eireinikotaerukai.com,GFW
 HOST-SUFFIX,eksisozluk.com,GFW
@@ -2150,6 +2151,7 @@ HOST-SUFFIX,itch.io,GFW
 HOST-SUFFIX,itemfix.com,GFW
 HOST-SUFFIX,itiger.com,GFW
 HOST-SUFFIX,itigerup.com,GFW
+HOST-SUFFIX,itsacg.com,GFW
 HOST-SUFFIX,itshidden.com,GFW
 HOST-SUFFIX,itweet.net,GFW
 HOST-SUFFIX,iuhrdf.org,GFW
@@ -2715,6 +2717,7 @@ HOST-SUFFIX,nfsc.press,GFW
 HOST-SUFFIX,nfscofficial.com,GFW
 HOST-SUFFIX,nftstorage.link,GFW
 HOST-SUFFIX,nga.mil,GFW
+HOST-SUFFIX,nhentai.com,GFW
 HOST-SUFFIX,nhentai.net,GFW
 HOST-SUFFIX,nic.cz.cc,GFW
 HOST-SUFFIX,nic.gov,GFW

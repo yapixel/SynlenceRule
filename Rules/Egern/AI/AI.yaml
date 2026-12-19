@@ -2,16 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 58
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 213
+# DOMAIN-SUFFIX: 221
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
 # URL-REGEX: 1
-# TOTAL: 279
+# TOTAL: 287
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 no_resolve: true
@@ -97,6 +97,7 @@ domain_suffix_set:
   - arena.ai
   - artificialanalysis.ai
   - bard.google.com
+  - bolt.new
   - cerebras.ai
   - challenges.cloudflare.com
   - chat.com
@@ -210,6 +211,9 @@ domain_suffix_set:
   - llama.com
   - llamameta.net
   - lmstudio.ai
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - lpsnmedia.net
   - magnific.com
@@ -270,6 +274,8 @@ domain_suffix_set:
   - sora.com
   - spicywriter.com
   - stitch.withgoogle.com
+  - suno.ai
+  - suno.com
   - syntx.ai
   - tabbit.ai
   - talkai.info
@@ -280,6 +286,8 @@ domain_suffix_set:
   - turn.livekit.cloud
   - typesafe.ai
   - undetectable.ai
+  - v0.app
+  - v0.dev
   - vibes.ai
   - windsurf.build
   - windsurf.com

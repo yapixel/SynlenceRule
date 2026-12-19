@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 597
-# TOTAL: 672
+# DOMAIN-SUFFIX: 630
+# TOTAL: 705
 # SOURCES: dlc
 
 payload:
@@ -90,6 +90,7 @@ payload:
   - '+.acpica.com'
   - '+.adaptivecards.io'
   - '+.adventofcode.com'
+  - '+.ai-sdk.dev'
   - '+.almalinux.org'
   - '+.alpinelinux.org'
   - '+.amp.dev'
@@ -200,6 +201,7 @@ payload:
   - '+.embed.ly'
   - '+.embedly.com'
   - '+.erlang.org'
+  - '+.err.sh'
   - '+.f8.com'
   - '+.facebookappcenter.info'
   - '+.facebookappcenter.net'
@@ -319,6 +321,7 @@ payload:
   - '+.hexdocs.pm'
   - '+.hhvm.com'
   - '+.hivepress.io'
+  - '+.hyper.is'
   - '+.hyperscan.io'
   - '+.imageglass.org'
   - '+.insiderdevtour.com'
@@ -425,6 +428,7 @@ payload:
   - '+.neovim.io'
   - '+.netfilter.org'
   - '+.newpipe.net'
+  - '+.nextjs.org'
   - '+.nftables.org'
   - '+.nginx.com'
   - '+.nginx.org'
@@ -441,6 +445,7 @@ payload:
   - '+.nodesource.com'
   - '+.nomadproject.io'
   - '+.notepad-plus-plus.org'
+  - '+.now.sh'
   - '+.npm.community'
   - '+.npmjs.com'
   - '+.npmjs.org'
@@ -549,8 +554,10 @@ payload:
   - '+.serverfault.com'
   - '+.servicetalk.io'
   - '+.sf.net'
+  - '+.shadcn.com'
   - '+.shellcheck.net'
   - '+.shields.io'
+  - '+.skills.sh'
   - '+.snap-telemetry.io'
   - '+.snapcraft.io'
   - '+.snapstore.io'
@@ -579,6 +586,7 @@ payload:
   - '+.stackoverflowsolutions.com'
   - '+.stackoverflowteams.com'
   - '+.stacksnippets.net'
+  - '+.static.fun'
   - '+.stockagainstphotography.com'
   - '+.strikingly.com'
   - '+.strikinglycdn.com'
@@ -607,9 +615,12 @@ payload:
   - '+.tildacdn.net'
   - '+.timelinestoryteller.com'
   - '+.timestamp.apple.com'
+  - '+.title.sh'
   - '+.tmimgcdn.com'
   - '+.topcoder.com'
   - '+.tortoisegit.org'
+  - '+.turborepo.dev'
+  - '+.turborepo.org'
   - '+.ubuntu-touch.io'
   - '+.ubuntu.com'
   - '+.ubuntu.net'
@@ -619,11 +630,26 @@ payload:
   - '+.universalscalablefirmware.org'
   - '+.unpkg.com'
   - '+.uwpcommunitytoolkit.com'
+  - '+.v0.app'
+  - '+.v0.com'
   - '+.v8.dev'
   - '+.v8project.org'
   - '+.vagrantcloud.com'
   - '+.vagrantup.com'
   - '+.vaultproject.io'
+  - '+.vercel-dns.com'
+  - '+.vercel-insights.com'
+  - '+.vercel-status.com'
+  - '+.vercel-storage.com'
+  - '+.vercel.app'
+  - '+.vercel.blog'
+  - '+.vercel.com'
+  - '+.vercel.dev'
+  - '+.vercel.events'
+  - '+.vercel.live'
+  - '+.vercel.pub'
+  - '+.vercel.sh'
+  - '+.vercel.store'
   - '+.vfsforgit.com'
   - '+.vfsforgit.org'
   - '+.videojs.com'
@@ -680,5 +706,12 @@ payload:
   - '+.yarnpkg.com'
   - '+.yogalayout.com'
   - '+.youtrack.cloud'
+  - '+.zeit-world.co.uk'
+  - '+.zeit-world.com'
+  - '+.zeit-world.net'
+  - '+.zeit-world.org'
+  - '+.zeit.co'
+  - '+.zeit.sh'
+  - '+.zeitworld.com'
   - '+.ziglang.org'
   - '+.zsh.org'

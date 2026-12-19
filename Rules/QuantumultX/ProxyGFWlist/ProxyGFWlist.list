@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
-# HOST-SUFFIX: 4396
-# TOTAL: 4396
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
+# HOST-SUFFIX: 4399
+# TOTAL: 4399
 # SOURCES: acl4ssr
 
 HOST-SUFFIX,000webhost.com,ProxyGFWlist
@@ -1079,6 +1079,7 @@ HOST-SUFFIX,eesti.ee,ProxyGFWlist
 HOST-SUFFIX,eevpn.com,ProxyGFWlist
 HOST-SUFFIX,efksoft.com,ProxyGFWlist
 HOST-SUFFIX,efukt.com,ProxyGFWlist
+HOST-SUFFIX,ehgt.org,ProxyGFWlist
 HOST-SUFFIX,eic-av.com,ProxyGFWlist
 HOST-SUFFIX,eireinikotaerukai.com,ProxyGFWlist
 HOST-SUFFIX,eksisozluk.com,ProxyGFWlist
@@ -2086,6 +2087,7 @@ HOST-SUFFIX,itch.io,ProxyGFWlist
 HOST-SUFFIX,itemfix.com,ProxyGFWlist
 HOST-SUFFIX,itiger.com,ProxyGFWlist
 HOST-SUFFIX,itigerup.com,ProxyGFWlist
+HOST-SUFFIX,itsacg.com,ProxyGFWlist
 HOST-SUFFIX,itshidden.com,ProxyGFWlist
 HOST-SUFFIX,itweet.net,ProxyGFWlist
 HOST-SUFFIX,iuhrdf.org,ProxyGFWlist
@@ -2653,6 +2655,7 @@ HOST-SUFFIX,nfsc.press,ProxyGFWlist
 HOST-SUFFIX,nfscofficial.com,ProxyGFWlist
 HOST-SUFFIX,nftstorage.link,ProxyGFWlist
 HOST-SUFFIX,nga.mil,ProxyGFWlist
+HOST-SUFFIX,nhentai.com,ProxyGFWlist
 HOST-SUFFIX,nhentai.net,ProxyGFWlist
 HOST-SUFFIX,nic.cz.cc,ProxyGFWlist
 HOST-SUFFIX,nic.gov,ProxyGFWlist

@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "febf9d95576d0b7b",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "c88541f1d1a8ef17",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "48d1921d1f090a45",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "5dc888fd95eadd27",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "e579cdd14b5b2c7c",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "4a97c285c3ffa0d9",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "daef91cd701b5cd5",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "14c855cc49623d5a",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "57893421cdc4122c",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "f7737437786d7921",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "b6bd220252299c9e",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "3687faa3ab3c7970",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -2115,9 +2115,9 @@
   "upstream": "2020-07-29"
  },
  "Dev": {
-  "rules_hash": "126c95d1c4b31d97",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "fb724d0323e0163c",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "DevCn": {
   "rules_hash": "1ea84e4bc87c5464",
@@ -2460,9 +2460,9 @@
   "upstream": "2025-10-23"
  },
  "Ecommerce": {
-  "rules_hash": "0a12b4daa131bc4f",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-22"
+  "rules_hash": "2fbfed55483f059e",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "EcommerceRu": {
   "rules_hash": "89075770248d0e08",
@@ -2850,9 +2850,9 @@
   "upstream": "2023-05-09"
  },
  "Finance": {
-  "rules_hash": "cd0942e41ebd6748",
-  "updated": "2026-12-14",
-  "upstream": "2026-12-14"
+  "rules_hash": "961cd9a473eb5e07",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "FindMy": {
   "rules_hash": "db6652ef5cfc34fb",
@@ -3070,9 +3070,9 @@
   "upstream": "2021-07-27"
  },
  "GFW": {
-  "rules_hash": "4793a00acc2e3bc7",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "592adfb8938036a0",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "Gaijin": {
   "rules_hash": "8ecebd2dd623582a",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "5ac3c0fb48148453",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "c9d7b78a11754e70",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "GeolocationCn": {
-  "rules_hash": "24384d8d03dd5541",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "a263c82bd5f64008",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -3393,6 +3393,11 @@
   "rules_hash": "28c322892528d932",
   "updated": "2026-12-01",
   "upstream": "2023-03-24"
+ },
+ "Goqsystem": {
+  "rules_hash": "4977a04da316a5c6",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "GovCN": {
   "rules_hash": "4a075d39f751b5aa",
@@ -6290,14 +6295,14 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "3025d9fae1193d0f",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "5c5e15f0c0ad962e",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ProxyGFWlist": {
-  "rules_hash": "5376b8e80cc5cd3a",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "0c7dce6cfe0cd114",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "ProxyTunnels": {
   "rules_hash": "b4a6d933576b3c85",
@@ -8190,9 +8195,9 @@
   "upstream": "2020-07-29"
  },
  "Vercel": {
-  "rules_hash": "4ba7174dc9285d73",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "f72f23eed170501e",
+  "updated": "2026-12-19",
+  "upstream": "2026-12-19"
  },
  "Verisign": {
   "rules_hash": "4e1d91cf03c10514",

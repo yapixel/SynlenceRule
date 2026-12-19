@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
-# DOMAIN-SUFFIX: 4396
-# TOTAL: 4396
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
+# DOMAIN-SUFFIX: 4399
+# TOTAL: 4399
 # SOURCES: acl4ssr
 
 payload:
@@ -1080,6 +1080,7 @@ payload:
   - '+.eevpn.com'
   - '+.efksoft.com'
   - '+.efukt.com'
+  - '+.ehgt.org'
   - '+.eic-av.com'
   - '+.eireinikotaerukai.com'
   - '+.eksisozluk.com'
@@ -2087,6 +2088,7 @@ payload:
   - '+.itemfix.com'
   - '+.itiger.com'
   - '+.itigerup.com'
+  - '+.itsacg.com'
   - '+.itshidden.com'
   - '+.itweet.net'
   - '+.iuhrdf.org'
@@ -2654,6 +2656,7 @@ payload:
   - '+.nfscofficial.com'
   - '+.nftstorage.link'
   - '+.nga.mil'
+  - '+.nhentai.com'
   - '+.nhentai.net'
   - '+.nic.cz.cc'
   - '+.nic.gov'

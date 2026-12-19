@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8126
+# DOMAIN-SUFFIX: 8128
 # URL-REGEX: 3
-# TOTAL: 8143
+# TOTAL: 8145
 # SOURCES: dlc
 
 domain_set:
@@ -2854,6 +2854,8 @@ domain_suffix_set:
   - fixdown.com
   - fjctyiptv.cn
   - fjsen.com
+  - flashcat.cloud
+  - flashduty.com
   - flgff.cn
   - fliggy.com
   - flowus.cn

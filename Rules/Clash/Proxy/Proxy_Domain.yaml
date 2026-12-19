@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 103
-# DOMAIN-SUFFIX: 29184
-# TOTAL: 29287
+# DOMAIN-SUFFIX: 29185
+# TOTAL: 29288
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -14267,6 +14267,7 @@ payload:
   - '+.itnel.com'
   - '+.itools.info'
   - '+.itripto.com'
+  - '+.itsacg.com'
   - '+.itsaol.com'
   - '+.itsbetterwhenyouwinit.com'
   - '+.itsfuck.com'

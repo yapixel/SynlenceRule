@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24112
-# TOTAL: 24251
+# DOMAIN-SUFFIX: 24127
+# TOTAL: 24266
 # SOURCES: dlc
 
 payload:
@@ -4345,6 +4345,7 @@ payload:
   - '+.bokepvidz.com'
   - '+.boldgrid.com'
   - '+.bollywoodlife.com'
+  - '+.bolt.new'
   - '+.boltdns.net'
   - '+.bondagecomixxx.net'
   - '+.bondagesex-xxx.com'
@@ -9893,6 +9894,8 @@ payload:
   - '+.gopivotal.com'
   - '+.gopivotal.net'
   - '+.goporngate.com'
+  - '+.goq.co.jp'
+  - '+.goqsystem.com'
   - '+.goragay.com'
   - '+.gordonmoore.com'
   - '+.gorin.jp'
@@ -13277,6 +13280,9 @@ payload:
   - '+.lotcrap.com'
   - '+.louisvuitton.cn'
   - '+.louisvuitton.com'
+  - '+.lovable.app'
+  - '+.lovable.dev'
+  - '+.lovableproject.com'
   - '+.lovart.ai'
   - '+.love-sextoys.co.uk'
   - '+.love4porn.com'
@@ -19058,6 +19064,7 @@ payload:
   - '+.sh-xuxingda.com'
   - '+.sh83.xyz'
   - '+.shadbase.com'
+  - '+.shadcn.com'
   - '+.shadowcomplex.com'
   - '+.shadowlaunch.com'
   - '+.shadowslaves.com'
@@ -20063,6 +20070,8 @@ payload:
   - '+.sunbingo.co.uk'
   - '+.sundanceignite2016.com'
   - '+.sundayready.com'
+  - '+.suno.ai'
+  - '+.suno.com'
   - '+.sunporno.com'
   - '+.supadou.blogism.jp'
   - '+.supanimegames.com'
@@ -21082,6 +21091,7 @@ payload:
   - '+.turbo.com'
   - '+.turbogvideos.com'
   - '+.turbopages.org'
+  - '+.turborepo.dev'
   - '+.turborepo.org'
   - '+.turbotax.com'
   - '+.turkeyblocks.org'
@@ -21417,6 +21427,9 @@ payload:
   - '+.v-av.com'
   - '+.v.gd'
   - '+.v.ps'
+  - '+.v0.app'
+  - '+.v0.com'
+  - '+.v0.dev'
   - '+.v2ex.co'
   - '+.v2ex.com'
   - '+.v2fly.org'
@@ -21578,7 +21591,9 @@ payload:
   - '+.vepornhd.club'
   - '+.veporno.net'
   - '+.vercel-dns.com'
+  - '+.vercel-insights.com'
   - '+.vercel-status.com'
+  - '+.vercel-storage.com'
   - '+.vercel.app'
   - '+.vercel.blog'
   - '+.vercel.com'

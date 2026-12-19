@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # HOST: 75
-# HOST-SUFFIX: 597
+# HOST-SUFFIX: 630
 # URL-REGEX: 1
-# TOTAL: 673
+# TOTAL: 706
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -90,6 +90,7 @@ HOST-SUFFIX,accountkit.com,Dev
 HOST-SUFFIX,acpica.com,Dev
 HOST-SUFFIX,adaptivecards.io,Dev
 HOST-SUFFIX,adventofcode.com,Dev
+HOST-SUFFIX,ai-sdk.dev,Dev
 HOST-SUFFIX,almalinux.org,Dev
 HOST-SUFFIX,alpinelinux.org,Dev
 HOST-SUFFIX,amp.dev,Dev
@@ -200,6 +201,7 @@ HOST-SUFFIX,elrepo.org,Dev
 HOST-SUFFIX,embed.ly,Dev
 HOST-SUFFIX,embedly.com,Dev
 HOST-SUFFIX,erlang.org,Dev
+HOST-SUFFIX,err.sh,Dev
 HOST-SUFFIX,f8.com,Dev
 HOST-SUFFIX,facebookappcenter.info,Dev
 HOST-SUFFIX,facebookappcenter.net,Dev
@@ -319,6 +321,7 @@ HOST-SUFFIX,hex.pm,Dev
 HOST-SUFFIX,hexdocs.pm,Dev
 HOST-SUFFIX,hhvm.com,Dev
 HOST-SUFFIX,hivepress.io,Dev
+HOST-SUFFIX,hyper.is,Dev
 HOST-SUFFIX,hyperscan.io,Dev
 HOST-SUFFIX,imageglass.org,Dev
 HOST-SUFFIX,insiderdevtour.com,Dev
@@ -425,6 +428,7 @@ HOST-SUFFIX,mystrikingly.com,Dev
 HOST-SUFFIX,neovim.io,Dev
 HOST-SUFFIX,netfilter.org,Dev
 HOST-SUFFIX,newpipe.net,Dev
+HOST-SUFFIX,nextjs.org,Dev
 HOST-SUFFIX,nftables.org,Dev
 HOST-SUFFIX,nginx.com,Dev
 HOST-SUFFIX,nginx.org,Dev
@@ -441,6 +445,7 @@ HOST-SUFFIX,nodejs.org,Dev
 HOST-SUFFIX,nodesource.com,Dev
 HOST-SUFFIX,nomadproject.io,Dev
 HOST-SUFFIX,notepad-plus-plus.org,Dev
+HOST-SUFFIX,now.sh,Dev
 HOST-SUFFIX,npm.community,Dev
 HOST-SUFFIX,npmjs.com,Dev
 HOST-SUFFIX,npmjs.org,Dev
@@ -549,8 +554,10 @@ HOST-SUFFIX,sentry.io,Dev
 HOST-SUFFIX,serverfault.com,Dev
 HOST-SUFFIX,servicetalk.io,Dev
 HOST-SUFFIX,sf.net,Dev
+HOST-SUFFIX,shadcn.com,Dev
 HOST-SUFFIX,shellcheck.net,Dev
 HOST-SUFFIX,shields.io,Dev
+HOST-SUFFIX,skills.sh,Dev
 HOST-SUFFIX,snap-telemetry.io,Dev
 HOST-SUFFIX,snapcraft.io,Dev
 HOST-SUFFIX,snapstore.io,Dev
@@ -579,6 +586,7 @@ HOST-SUFFIX,stackoverflowjobs.com,Dev
 HOST-SUFFIX,stackoverflowsolutions.com,Dev
 HOST-SUFFIX,stackoverflowteams.com,Dev
 HOST-SUFFIX,stacksnippets.net,Dev
+HOST-SUFFIX,static.fun,Dev
 HOST-SUFFIX,stockagainstphotography.com,Dev
 HOST-SUFFIX,strikingly.com,Dev
 HOST-SUFFIX,strikinglycdn.com,Dev
@@ -607,9 +615,12 @@ HOST-SUFFIX,tildacdn.com,Dev
 HOST-SUFFIX,tildacdn.net,Dev
 HOST-SUFFIX,timelinestoryteller.com,Dev
 HOST-SUFFIX,timestamp.apple.com,Dev
+HOST-SUFFIX,title.sh,Dev
 HOST-SUFFIX,tmimgcdn.com,Dev
 HOST-SUFFIX,topcoder.com,Dev
 HOST-SUFFIX,tortoisegit.org,Dev
+HOST-SUFFIX,turborepo.dev,Dev
+HOST-SUFFIX,turborepo.org,Dev
 HOST-SUFFIX,ubuntu-touch.io,Dev
 HOST-SUFFIX,ubuntu.com,Dev
 HOST-SUFFIX,ubuntu.net,Dev
@@ -619,11 +630,26 @@ HOST-SUFFIX,unity3d.com,Dev
 HOST-SUFFIX,universalscalablefirmware.org,Dev
 HOST-SUFFIX,unpkg.com,Dev
 HOST-SUFFIX,uwpcommunitytoolkit.com,Dev
+HOST-SUFFIX,v0.app,Dev
+HOST-SUFFIX,v0.com,Dev
 HOST-SUFFIX,v8.dev,Dev
 HOST-SUFFIX,v8project.org,Dev
 HOST-SUFFIX,vagrantcloud.com,Dev
 HOST-SUFFIX,vagrantup.com,Dev
 HOST-SUFFIX,vaultproject.io,Dev
+HOST-SUFFIX,vercel-dns.com,Dev
+HOST-SUFFIX,vercel-insights.com,Dev
+HOST-SUFFIX,vercel-status.com,Dev
+HOST-SUFFIX,vercel-storage.com,Dev
+HOST-SUFFIX,vercel.app,Dev
+HOST-SUFFIX,vercel.blog,Dev
+HOST-SUFFIX,vercel.com,Dev
+HOST-SUFFIX,vercel.dev,Dev
+HOST-SUFFIX,vercel.events,Dev
+HOST-SUFFIX,vercel.live,Dev
+HOST-SUFFIX,vercel.pub,Dev
+HOST-SUFFIX,vercel.sh,Dev
+HOST-SUFFIX,vercel.store,Dev
 HOST-SUFFIX,vfsforgit.com,Dev
 HOST-SUFFIX,vfsforgit.org,Dev
 HOST-SUFFIX,videojs.com,Dev
@@ -680,6 +706,13 @@ HOST-SUFFIX,xposed.info,Dev
 HOST-SUFFIX,yarnpkg.com,Dev
 HOST-SUFFIX,yogalayout.com,Dev
 HOST-SUFFIX,youtrack.cloud,Dev
+HOST-SUFFIX,zeit-world.co.uk,Dev
+HOST-SUFFIX,zeit-world.com,Dev
+HOST-SUFFIX,zeit-world.net,Dev
+HOST-SUFFIX,zeit-world.org,Dev
+HOST-SUFFIX,zeit.co,Dev
+HOST-SUFFIX,zeit.sh,Dev
+HOST-SUFFIX,zeitworld.com,Dev
 HOST-SUFFIX,ziglang.org,Dev
 HOST-SUFFIX,zsh.org,Dev
 URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Dev

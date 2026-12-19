@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 58
-# DOMAIN-SUFFIX: 213
-# TOTAL: 271
+# DOMAIN-SUFFIX: 221
+# TOTAL: 279
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -90,6 +90,7 @@ payload:
   - '+.arena.ai'
   - '+.artificialanalysis.ai'
   - '+.bard.google.com'
+  - '+.bolt.new'
   - '+.cerebras.ai'
   - '+.challenges.cloudflare.com'
   - '+.chat.com'
@@ -203,6 +204,9 @@ payload:
   - '+.llama.com'
   - '+.llamameta.net'
   - '+.lmstudio.ai'
+  - '+.lovable.app'
+  - '+.lovable.dev'
+  - '+.lovableproject.com'
   - '+.lovart.ai'
   - '+.lpsnmedia.net'
   - '+.magnific.com'
@@ -263,6 +267,8 @@ payload:
   - '+.sora.com'
   - '+.spicywriter.com'
   - '+.stitch.withgoogle.com'
+  - '+.suno.ai'
+  - '+.suno.com'
   - '+.syntx.ai'
   - '+.tabbit.ai'
   - '+.talkai.info'
@@ -273,6 +279,8 @@ payload:
   - '+.turn.livekit.cloud'
   - '+.typesafe.ai'
   - '+.undetectable.ai'
+  - '+.v0.app'
+  - '+.v0.dev'
   - '+.vibes.ai'
   - '+.windsurf.build'
   - '+.windsurf.com'

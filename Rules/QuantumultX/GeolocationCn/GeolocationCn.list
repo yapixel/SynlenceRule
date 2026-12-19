@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # HOST: 14
-# HOST-SUFFIX: 8126
+# HOST-SUFFIX: 8128
 # URL-REGEX: 3
-# TOTAL: 8143
+# TOTAL: 8145
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -2852,6 +2852,8 @@ HOST-SUFFIX,finzfin.com,GeolocationCn
 HOST-SUFFIX,fixdown.com,GeolocationCn
 HOST-SUFFIX,fjctyiptv.cn,GeolocationCn
 HOST-SUFFIX,fjsen.com,GeolocationCn
+HOST-SUFFIX,flashcat.cloud,GeolocationCn
+HOST-SUFFIX,flashduty.com,GeolocationCn
 HOST-SUFFIX,flgff.cn,GeolocationCn
 HOST-SUFFIX,fliggy.com,GeolocationCn
 HOST-SUFFIX,flowus.cn,GeolocationCn

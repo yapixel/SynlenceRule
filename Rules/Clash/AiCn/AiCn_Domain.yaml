@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 131
-# TOTAL: 133
+# DOMAIN-SUFFIX: 138
+# TOTAL: 140
 # SOURCES: dlc
 
 payload:
@@ -67,6 +67,7 @@ payload:
   - '+.happyhorse.cn'
   - '+.happyshrimp.cn'
   - '+.hi-butterfly.cn'
+  - '+.hivoice.cn'
   - '+.hunyuan.tencent.com'
   - '+.instreet.com'
   - '+.kakaxing.com'
@@ -81,6 +82,7 @@ payload:
   - '+.maoxiangai.com'
   - '+.marscode.cn'
   - '+.marscode.com.cn'
+  - '+.marvis.qq.com'
   - '+.mcbaas.work'
   - '+.mcdemo.show'
   - '+.mchost.guru'
@@ -91,6 +93,8 @@ payload:
   - '+.miaibox.com'
   - '+.miaoda.cn'
   - '+.miaoyanai.com'
+  - '+.mimo.mi.com'
+  - '+.mimo.xiaomi.com'
   - '+.minimaxi.com'
   - '+.moonshot.cn'
   - '+.myparallelstory.com'
@@ -117,6 +121,7 @@ payload:
   - '+.shunjing.xin'
   - '+.skillhub.cn'
   - '+.sleeplesshorizon.cn'
+  - '+.stepfun.com'
   - '+.tabbit.com'
   - '+.tapnow.top'
   - '+.tcwqqdy.guru'
@@ -126,6 +131,8 @@ payload:
   - '+.trae.cn'
   - '+.trae.com.cn'
   - '+.trae.guru'
+  - '+.unisound.com'
+  - '+.wenxin.baidu.com'
   - '+.workbuddy.cn'
   - '+.workbuddy.host'
   - '+.xiaoaiassist.com'
@@ -134,10 +141,10 @@ payload:
   - '+.xiezuocat.com'
   - '+.xinghuo.xfyun.cn'
   - '+.xingyeai.com'
-  - '+.yiyan.baidu.com'
   - '+.yoma.cn'
   - '+.yuanbao.tencent.com'
   - '+.yuanqi.tencent.com'
+  - '+.yunzhisheng.cn'
   - '+.yzsgo.com'
   - '+.z.ai'
   - '+.zhiexa.com'

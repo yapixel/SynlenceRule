@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "c88541f1d1a8ef17",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "7654560565e1c2af",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -330,9 +330,9 @@
   "upstream": "2026-10-27"
  },
  "AiCn": {
-  "rules_hash": "f8fbef445b69fdb7",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "e33d97f5dc0dc567",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "AiQiCha": {
   "rules_hash": "f1507b6b30e3a0f1",
@@ -1845,9 +1845,9 @@
   "upstream": "2026-10-27"
  },
  "Companies": {
-  "rules_hash": "77c9f471ed431f93",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "0abe89da04861f76",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "Comssone": {
   "rules_hash": "30c3ea0695c1fc4c",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "c9d7b78a11754e70",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "0b7816bf1fb4fdd7",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "GeolocationCn": {
-  "rules_hash": "a263c82bd5f64008",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "48f8cff4296b2631",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -5314,6 +5314,11 @@
   "updated": "2026-12-01",
   "upstream": "2026-10-27"
  },
+ "Mrbeast": {
+  "rules_hash": "e648bf694b7f43ac",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
+ },
  "Msi": {
   "rules_hash": "d17945406532f753",
   "updated": "2026-12-01",
@@ -6295,9 +6300,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "5c5e15f0c0ad962e",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "21d2932f7a55ccaf",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "ProxyGFWlist": {
   "rules_hash": "0c7dce6cfe0cd114",
@@ -8710,9 +8715,9 @@
   "upstream": "2025-10-18"
  },
  "XiaomiAi": {
-  "rules_hash": "865f7060e897ff36",
-  "updated": "2026-12-01",
-  "upstream": "2025-12-17"
+  "rules_hash": "a2aa5efd9abbff2f",
+  "updated": "2026-12-20",
+  "upstream": "2026-12-20"
  },
  "XiaomiIot": {
   "rules_hash": "2fdc0e438109fe46",

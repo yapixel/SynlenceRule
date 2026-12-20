@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7511
-# TOTAL: 7564
+# DOMAIN-SUFFIX: 7519
+# TOTAL: 7572
 # SOURCES: dlc
 
 payload:
@@ -1278,6 +1278,8 @@ payload:
   - '+.baterias-hp.com'
   - '+.bazel.build'
   - '+.bdn.dev'
+  - '+.beastgames.com'
+  - '+.beastphilanthropy.org'
   - '+.beatbd.com'
   - '+.beatbydre2013.com'
   - '+.beatbydreheadphonesonsale.com'
@@ -3035,6 +3037,7 @@ payload:
   - '+.feacbooke.com'
   - '+.feacebook.com'
   - '+.feanonlinear.com'
+  - '+.feastables.com'
   - '+.featurecam.com'
   - '+.fecbbok.com'
   - '+.fecbooc.com'
@@ -4783,6 +4786,7 @@ payload:
   - '+.lrfdsoftware.com'
   - '+.ls-apple.com.akadns.net'
   - '+.luckysrv.de'
+  - '+.lunchly.com'
   - '+.lunchwithpype.com'
   - '+.lvcampaign.com'
   - '+.lync.cn'
@@ -5267,6 +5271,9 @@ payload:
   - '+.mpnevolution.com'
   - '+.mr-apple.com.tw'
   - '+.mradx.net'
+  - '+.mrbeast.store'
+  - '+.mrbeastburger.com'
+  - '+.mrbeastjobs.com'
   - '+.mrgcdn.ru'
   - '+.ms-studiosmedia.com'
   - '+.ms365surfaceoffer.com'
@@ -6488,6 +6495,7 @@ payload:
   - '+.theintelstore.com'
   - '+.theinventionworks.com'
   - '+.theinventionworks.net'
+  - '+.themostdangerousgames.com'
   - '+.thequestion.ru'
   - '+.thinkboxsoftware.com'
   - '+.thinkdifferent.us'

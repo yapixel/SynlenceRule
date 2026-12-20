@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29185
+# DOMAIN-SUFFIX: 29198
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29418
+# TOTAL: 29431
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -4755,6 +4755,7 @@ domain_suffix_set:
   - boldgrid.com
   - bolehvpn.net
   - bollywoodlife.com
+  - bolt.new
   - boltdns.net
   - bonbonme.com
   - bondagecomixxx.net
@@ -11592,6 +11593,8 @@ domain_suffix_set:
   - gopivotal.net
   - goporngate.com
   - goproxing.net
+  - goq.co.jp
+  - goqsystem.com
   - goragay.com
   - gordonmoore.com
   - goreforum.com
@@ -15804,6 +15807,9 @@ domain_suffix_set:
   - lotuslight.org.hk
   - lotuslight.org.tw
   - louisvuitton.com
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - love-sextoys.co.uk
   - love4porn.com
@@ -22611,6 +22617,7 @@ domain_suffix_set:
   - sh-xuxingda.com
   - sh83.xyz
   - shadbase.com
+  - shadcn.com
   - shadeyouvpn.com
   - shadow.ma
   - shadowcomplex.com
@@ -25364,6 +25371,7 @@ domain_suffix_set:
   - turbogvideos.com
   - turbohide.com
   - turbopages.org
+  - turborepo.dev
   - turborepo.org
   - turbotax.com
   - turbotwitter.com
@@ -25930,6 +25938,9 @@ domain_suffix_set:
   - v.ps
   - v.recipes
   - v.roucdn
+  - v0.app
+  - v0.com
+  - v0.dev
   - v2.help
   - v2.hysteria.network
   - v2ex.co
@@ -26114,7 +26125,9 @@ domain_suffix_set:
   - vepornhd.club
   - veporno.net
   - vercel-dns.com
+  - vercel-insights.com
   - vercel-status.com
+  - vercel-storage.com
   - vercel.app
   - vercel.blog
   - vercel.com

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7511
-# TOTAL: 7564
+# DOMAIN-SUFFIX: 7519
+# TOTAL: 7572
 # SOURCES: dlc
 
 DOMAIN,adobeereg.com
@@ -1277,6 +1277,8 @@ DOMAIN-SUFFIX,baselinestudy.org
 DOMAIN-SUFFIX,baterias-hp.com
 DOMAIN-SUFFIX,bazel.build
 DOMAIN-SUFFIX,bdn.dev
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
 DOMAIN-SUFFIX,beatbd.com
 DOMAIN-SUFFIX,beatbydre2013.com
 DOMAIN-SUFFIX,beatbydreheadphonesonsale.com
@@ -3034,6 +3036,7 @@ DOMAIN-SUFFIX,feacbook.com
 DOMAIN-SUFFIX,feacbooke.com
 DOMAIN-SUFFIX,feacebook.com
 DOMAIN-SUFFIX,feanonlinear.com
+DOMAIN-SUFFIX,feastables.com
 DOMAIN-SUFFIX,featurecam.com
 DOMAIN-SUFFIX,fecbbok.com
 DOMAIN-SUFFIX,fecbooc.com
@@ -4782,6 +4785,7 @@ DOMAIN-SUFFIX,lovina.app
 DOMAIN-SUFFIX,lrfdsoftware.com
 DOMAIN-SUFFIX,ls-apple.com.akadns.net
 DOMAIN-SUFFIX,luckysrv.de
+DOMAIN-SUFFIX,lunchly.com
 DOMAIN-SUFFIX,lunchwithpype.com
 DOMAIN-SUFFIX,lvcampaign.com
 DOMAIN-SUFFIX,lync.cn
@@ -5266,6 +5270,9 @@ DOMAIN-SUFFIX,mpgw-my.com
 DOMAIN-SUFFIX,mpnevolution.com
 DOMAIN-SUFFIX,mr-apple.com.tw
 DOMAIN-SUFFIX,mradx.net
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
 DOMAIN-SUFFIX,mrgcdn.ru
 DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
@@ -6487,6 +6494,7 @@ DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,theintelstore.com
 DOMAIN-SUFFIX,theinventionworks.com
 DOMAIN-SUFFIX,theinventionworks.net
+DOMAIN-SUFFIX,themostdangerousgames.com
 DOMAIN-SUFFIX,thequestion.ru
 DOMAIN-SUFFIX,thinkboxsoftware.com
 DOMAIN-SUFFIX,thinkdifferent.us

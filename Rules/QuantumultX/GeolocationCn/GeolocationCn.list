@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # HOST: 14
-# HOST-SUFFIX: 8128
+# HOST-SUFFIX: 8132
 # URL-REGEX: 3
-# TOTAL: 8145
+# TOTAL: 8149
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -3419,6 +3419,7 @@ HOST-SUFFIX,hismarttv.com,GeolocationCn
 HOST-SUFFIX,hitevision-solutions.com,GeolocationCn
 HOST-SUFFIX,hitv.com,GeolocationCn
 HOST-SUFFIX,hiu58.cn,GeolocationCn
+HOST-SUFFIX,hivoice.cn,GeolocationCn
 HOST-SUFFIX,hiyd.com,GeolocationCn
 HOST-SUFFIX,hjapi.com,GeolocationCn
 HOST-SUFFIX,hjfile.cn,GeolocationCn
@@ -6205,6 +6206,7 @@ HOST-SUFFIX,stcn.com,GeolocationCn
 HOST-SUFFIX,stdaily.com,GeolocationCn
 HOST-SUFFIX,steam302.xyz,GeolocationCn
 HOST-SUFFIX,steampp.net,GeolocationCn
+HOST-SUFFIX,stepfun.com,GeolocationCn
 HOST-SUFFIX,stkfanli.com,GeolocationCn
 HOST-SUFFIX,sto-express.cn,GeolocationCn
 HOST-SUFFIX,sto-express.com,GeolocationCn
@@ -6860,6 +6862,7 @@ HOST-SUFFIX,uniscan.cn,GeolocationCn
 HOST-SUFFIX,unisdigital.com,GeolocationCn
 HOST-SUFFIX,unisemicon.com,GeolocationCn
 HOST-SUFFIX,unisoc.com,GeolocationCn
+HOST-SUFFIX,unisound.com,GeolocationCn
 HOST-SUFFIX,unispc.com,GeolocationCn
 HOST-SUFFIX,uniswdc.com,GeolocationCn
 HOST-SUFFIX,unity.cn,GeolocationCn
@@ -7867,6 +7870,7 @@ HOST-SUFFIX,yunxindns.com,GeolocationCn
 HOST-SUFFIX,yunxinfw.com,GeolocationCn
 HOST-SUFFIX,yunxiu.com,GeolocationCn
 HOST-SUFFIX,yunzhijia.com,GeolocationCn
+HOST-SUFFIX,yunzhisheng.cn,GeolocationCn
 HOST-SUFFIX,yunzhuxue.com,GeolocationCn
 HOST-SUFFIX,yupao.com,GeolocationCn
 HOST-SUFFIX,yupaowang.com,GeolocationCn

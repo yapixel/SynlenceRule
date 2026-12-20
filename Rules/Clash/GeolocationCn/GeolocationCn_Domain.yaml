@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8128
-# TOTAL: 8142
+# DOMAIN-SUFFIX: 8132
+# TOTAL: 8146
 # SOURCES: dlc
 
 payload:
@@ -3419,6 +3419,7 @@ payload:
   - '+.hitevision-solutions.com'
   - '+.hitv.com'
   - '+.hiu58.cn'
+  - '+.hivoice.cn'
   - '+.hiyd.com'
   - '+.hjapi.com'
   - '+.hjfile.cn'
@@ -6205,6 +6206,7 @@ payload:
   - '+.stdaily.com'
   - '+.steam302.xyz'
   - '+.steampp.net'
+  - '+.stepfun.com'
   - '+.stkfanli.com'
   - '+.sto-express.cn'
   - '+.sto-express.com'
@@ -6860,6 +6862,7 @@ payload:
   - '+.unisdigital.com'
   - '+.unisemicon.com'
   - '+.unisoc.com'
+  - '+.unisound.com'
   - '+.unispc.com'
   - '+.uniswdc.com'
   - '+.unity.cn'
@@ -7867,6 +7870,7 @@ payload:
   - '+.yunxinfw.com'
   - '+.yunxiu.com'
   - '+.yunzhijia.com'
+  - '+.yunzhisheng.cn'
   - '+.yunzhuxue.com'
   - '+.yupao.com'
   - '+.yupaowang.com'

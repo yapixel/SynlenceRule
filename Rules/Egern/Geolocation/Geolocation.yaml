@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24127
+# DOMAIN-SUFFIX: 24136
 # URL-REGEX: 157
-# TOTAL: 24423
+# TOTAL: 24432
 # SOURCES: dlc
 
 domain_set:
@@ -3134,7 +3134,9 @@ domain_suffix_set:
   - bdsmtubexxx.com
   - bdsmtv.cc
   - beascoremodel.com
+  - beastgames.com
   - beastiegals.com
+  - beastphilanthropy.org
   - beastysexlinks.com
   - beastythumbs.com
   - beatbd.com
@@ -8304,6 +8306,7 @@ domain_suffix_set:
   - feacbooke.com
   - feacebook.com
   - feanonlinear.com
+  - feastables.com
   - featurecam.com
   - fecbbok.com
   - fecbooc.com
@@ -12815,6 +12818,7 @@ domain_suffix_set:
   - kktv.com.tw
   - kktv.me
   - klik.me
+  - kling.ai
   - kmdhyy.com
   - kmeleonbrowser.org
   - kmff17.com
@@ -13345,6 +13349,7 @@ domain_suffix_set:
   - lucasfilm.com
   - luckysrv.de
   - lululu.one
+  - lunchly.com
   - lunchwithpype.com
   - luoli.info
   - luotihg-tv.buzz
@@ -14803,6 +14808,9 @@ domain_suffix_set:
   - mradx.net
   - mray.club
   - mrbdsm.com
+  - mrbeast.store
+  - mrbeastburger.com
+  - mrbeastjobs.com
   - mrchewsasianbeaver.com
   - mrcong.com
   - mrdeepfakes.com
@@ -20560,6 +20568,7 @@ domain_suffix_set:
   - themercury.com.au
   - themessengeradelaide.com.au
   - themilfmovies.com
+  - themostdangerousgames.com
   - themoviedb.org
   - thenationalpulse.com
   - thenewgirlspooping.com

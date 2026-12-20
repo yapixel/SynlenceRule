@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # HOST: 2
-# HOST-SUFFIX: 131
-# TOTAL: 133
+# HOST-SUFFIX: 138
+# TOTAL: 140
 # SOURCES: dlc
 
 HOST,ai.zhaomi.cn,AiCn
@@ -66,6 +66,7 @@ HOST-SUFFIX,hailuoai.com,AiCn
 HOST-SUFFIX,happyhorse.cn,AiCn
 HOST-SUFFIX,happyshrimp.cn,AiCn
 HOST-SUFFIX,hi-butterfly.cn,AiCn
+HOST-SUFFIX,hivoice.cn,AiCn
 HOST-SUFFIX,hunyuan.tencent.com,AiCn
 HOST-SUFFIX,instreet.com,AiCn
 HOST-SUFFIX,kakaxing.com,AiCn
@@ -80,6 +81,7 @@ HOST-SUFFIX,linka2a.net,AiCn
 HOST-SUFFIX,maoxiangai.com,AiCn
 HOST-SUFFIX,marscode.cn,AiCn
 HOST-SUFFIX,marscode.com.cn,AiCn
+HOST-SUFFIX,marvis.qq.com,AiCn
 HOST-SUFFIX,mcbaas.work,AiCn
 HOST-SUFFIX,mcdemo.show,AiCn
 HOST-SUFFIX,mchost.guru,AiCn
@@ -90,6 +92,8 @@ HOST-SUFFIX,metaso.cn,AiCn
 HOST-SUFFIX,miaibox.com,AiCn
 HOST-SUFFIX,miaoda.cn,AiCn
 HOST-SUFFIX,miaoyanai.com,AiCn
+HOST-SUFFIX,mimo.mi.com,AiCn
+HOST-SUFFIX,mimo.xiaomi.com,AiCn
 HOST-SUFFIX,minimaxi.com,AiCn
 HOST-SUFFIX,moonshot.cn,AiCn
 HOST-SUFFIX,myparallelstory.com,AiCn
@@ -116,6 +120,7 @@ HOST-SUFFIX,sensetime.com,AiCn
 HOST-SUFFIX,shunjing.xin,AiCn
 HOST-SUFFIX,skillhub.cn,AiCn
 HOST-SUFFIX,sleeplesshorizon.cn,AiCn
+HOST-SUFFIX,stepfun.com,AiCn
 HOST-SUFFIX,tabbit.com,AiCn
 HOST-SUFFIX,tapnow.top,AiCn
 HOST-SUFFIX,tcwqqdy.guru,AiCn
@@ -125,6 +130,8 @@ HOST-SUFFIX,tongyi.com,AiCn
 HOST-SUFFIX,trae.cn,AiCn
 HOST-SUFFIX,trae.com.cn,AiCn
 HOST-SUFFIX,trae.guru,AiCn
+HOST-SUFFIX,unisound.com,AiCn
+HOST-SUFFIX,wenxin.baidu.com,AiCn
 HOST-SUFFIX,workbuddy.cn,AiCn
 HOST-SUFFIX,workbuddy.host,AiCn
 HOST-SUFFIX,xiaoaiassist.com,AiCn
@@ -133,10 +140,10 @@ HOST-SUFFIX,xiaomimimo.com,AiCn
 HOST-SUFFIX,xiezuocat.com,AiCn
 HOST-SUFFIX,xinghuo.xfyun.cn,AiCn
 HOST-SUFFIX,xingyeai.com,AiCn
-HOST-SUFFIX,yiyan.baidu.com,AiCn
 HOST-SUFFIX,yoma.cn,AiCn
 HOST-SUFFIX,yuanbao.tencent.com,AiCn
 HOST-SUFFIX,yuanqi.tencent.com,AiCn
+HOST-SUFFIX,yunzhisheng.cn,AiCn
 HOST-SUFFIX,yzsgo.com,AiCn
 HOST-SUFFIX,z.ai,AiCn
 HOST-SUFFIX,zhiexa.com,AiCn

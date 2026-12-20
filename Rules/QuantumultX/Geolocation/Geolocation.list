@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # HOST: 139
-# HOST-SUFFIX: 24127
+# HOST-SUFFIX: 24136
 # URL-REGEX: 157
-# TOTAL: 24423
+# TOTAL: 24432
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -3132,7 +3132,9 @@ HOST-SUFFIX,bdsmstreak.com,Geolocation
 HOST-SUFFIX,bdsmtubexxx.com,Geolocation
 HOST-SUFFIX,bdsmtv.cc,Geolocation
 HOST-SUFFIX,beascoremodel.com,Geolocation
+HOST-SUFFIX,beastgames.com,Geolocation
 HOST-SUFFIX,beastiegals.com,Geolocation
+HOST-SUFFIX,beastphilanthropy.org,Geolocation
 HOST-SUFFIX,beastysexlinks.com,Geolocation
 HOST-SUFFIX,beastythumbs.com,Geolocation
 HOST-SUFFIX,beatbd.com,Geolocation
@@ -8302,6 +8304,7 @@ HOST-SUFFIX,feacbook.com,Geolocation
 HOST-SUFFIX,feacbooke.com,Geolocation
 HOST-SUFFIX,feacebook.com,Geolocation
 HOST-SUFFIX,feanonlinear.com,Geolocation
+HOST-SUFFIX,feastables.com,Geolocation
 HOST-SUFFIX,featurecam.com,Geolocation
 HOST-SUFFIX,fecbbok.com,Geolocation
 HOST-SUFFIX,fecbooc.com,Geolocation
@@ -12813,6 +12816,7 @@ HOST-SUFFIX,kktix.com,Geolocation
 HOST-SUFFIX,kktv.com.tw,Geolocation
 HOST-SUFFIX,kktv.me,Geolocation
 HOST-SUFFIX,klik.me,Geolocation
+HOST-SUFFIX,kling.ai,Geolocation
 HOST-SUFFIX,kmdhyy.com,Geolocation
 HOST-SUFFIX,kmeleonbrowser.org,Geolocation
 HOST-SUFFIX,kmff17.com,Geolocation
@@ -13343,6 +13347,7 @@ HOST-SUFFIX,lucasentertainment.com,Geolocation
 HOST-SUFFIX,lucasfilm.com,Geolocation
 HOST-SUFFIX,luckysrv.de,Geolocation
 HOST-SUFFIX,lululu.one,Geolocation
+HOST-SUFFIX,lunchly.com,Geolocation
 HOST-SUFFIX,lunchwithpype.com,Geolocation
 HOST-SUFFIX,luoli.info,Geolocation
 HOST-SUFFIX,luotihg-tv.buzz,Geolocation
@@ -14801,6 +14806,9 @@ HOST-SUFFIX,mr-tireman.jp,Geolocation
 HOST-SUFFIX,mradx.net,Geolocation
 HOST-SUFFIX,mray.club,Geolocation
 HOST-SUFFIX,mrbdsm.com,Geolocation
+HOST-SUFFIX,mrbeast.store,Geolocation
+HOST-SUFFIX,mrbeastburger.com,Geolocation
+HOST-SUFFIX,mrbeastjobs.com,Geolocation
 HOST-SUFFIX,mrchewsasianbeaver.com,Geolocation
 HOST-SUFFIX,mrcong.com,Geolocation
 HOST-SUFFIX,mrdeepfakes.com,Geolocation
@@ -20558,6 +20566,7 @@ HOST-SUFFIX,themeforest.net,Geolocation
 HOST-SUFFIX,themercury.com.au,Geolocation
 HOST-SUFFIX,themessengeradelaide.com.au,Geolocation
 HOST-SUFFIX,themilfmovies.com,Geolocation
+HOST-SUFFIX,themostdangerousgames.com,Geolocation
 HOST-SUFFIX,themoviedb.org,Geolocation
 HOST-SUFFIX,thenationalpulse.com,Geolocation
 HOST-SUFFIX,thenewgirlspooping.com,Geolocation

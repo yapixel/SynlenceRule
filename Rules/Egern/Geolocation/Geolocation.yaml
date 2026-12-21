@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24136
+# DOMAIN-SUFFIX: 24158
 # URL-REGEX: 157
-# TOTAL: 24432
+# TOTAL: 24454
 # SOURCES: dlc
 
 domain_set:
@@ -2312,6 +2312,7 @@ domain_suffix_set:
   - arabysexy.mobi
   - aranzadi.es
   - arcadewank.com
+  - arcane.com
   - arcgis.com
   - arcgisonline.com
   - architectural-cadcam.com
@@ -3007,6 +3008,7 @@ domain_suffix_set:
   - bandag.cc
   - bandag.com
   - bandcamp.com
+  - bandletale.com
   - bandpage.com
   - bandwagonhost.com
   - bang-dream.com
@@ -5645,6 +5647,7 @@ domain_suffix_set:
   - compass-system.com
   - compass-systems.com
   - compass.is
+  - competetft.com
   - componentkit.org
   - compose-spec.io
   - compresspdf.new
@@ -7467,6 +7470,7 @@ domain_suffix_set:
   - embs.org
   - emc.com
   - emcs.org
+  - emea-competitiveops.com
   - emerald.com
   - emergingsolutions.com
   - emojipedia.org
@@ -10487,6 +10491,7 @@ domain_suffix_set:
   - hex.pm
   - hexatronik.com
   - hexdocs.pm
+  - hextechmayhem.com
   - hey.boo
   - heydoga.com
   - heydouga.com
@@ -17086,6 +17091,8 @@ domain_suffix_set:
   - playporngame.com
   - playporngames.com
   - playpornogames.com
+  - playriftbound.com
+  - playruneterra.com
   - playsexgames.xxx
   - playsexygame.com
   - playshow.io
@@ -18039,6 +18046,7 @@ domain_suffix_set:
   - rbxtrk.com
   - rcl07.xyz
   - rclon.com
+  - rdatasrv.net
   - rdb.ru
   - rdrom.ru
   - rds-yes.buzz
@@ -18257,6 +18265,7 @@ domain_suffix_set:
   - rfa.org
   - rferl.org
   - rfi.fr
+  - rgmerch.io
   - rgpub.io
   - rhodeislandbmw.com
   - rhyw.me
@@ -18268,19 +18277,25 @@ domain_suffix_set:
   - rimg.com.tw
   - rinvdh7.xyz
   - riot-games.com
+  - riot-store.co.kr
   - riot.com
   - riot.im
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.co.kr
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.jp
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - ripple.com
   - risextube.com
   - rjgsp.buzz
@@ -19522,6 +19537,7 @@ domain_suffix_set:
   - solveforx.com
   - sonematic.net
   - sonemic.com
+  - songofnunu.com
   - sonorousporn.com
   - sony
   - sony-africa.com
@@ -20339,6 +20355,7 @@ domain_suffix_set:
   - tdev.by
   - teacherfucksteens.com
   - teachmyass.com
+  - teamfighttactics.com
   - teamneedforspeed.com
   - teamskeet.com
   - teamspeak-services.com
@@ -20425,6 +20442,7 @@ domain_suffix_set:
   - tellapart.com
   - tellme.pw
   - tellmewhygame.com
+  - tellstones.com
   - temetube.xyz
   - temp-mail.org
   - templatemonster.com
@@ -20561,6 +20579,7 @@ domain_suffix_set:
   - theleakbay.com
   - thelegendarystarfy.com
   - thelittleslush.com
+  - themageseeker.com
   - theman.in
   - themarvelexperiencetour.com
   - themathsfactor.com
@@ -21459,6 +21478,7 @@ domain_suffix_set:
   - vagrantcloud.com
   - vagrantup.com
   - valor.com.br
+  - valorantesports.com
   - valoreconomico.com.br
   - valorinveste.com
   - valorinveste.com.br
@@ -22119,6 +22139,7 @@ domain_suffix_set:
   - vodafoneziggo.nl
   - vokevr.com
   - vol.moe
+  - volna.top
   - volvo
   - volvo-truck.nl
   - volvo.ca
@@ -22729,6 +22750,7 @@ domain_suffix_set:
   - wildeberris.ru
   - wildfanny.com
   - wildfreevideos.com
+  - wildriftesports.com
   - wildxxxhardcore.com
   - wiley.com
   - wiliberes.ru

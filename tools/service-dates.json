@@ -230,9 +230,9 @@
   "upstream": "2026-12-16"
  },
  "AcFun": {
-  "rules_hash": "0a8d44352cd28786",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "e183555b6e1de904",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Acceleratedirectsites": {
   "rules_hash": "bc24bf2738b572b0",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "5dc888fd95eadd27",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "1fa85e9d4a063d58",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "4a97c285c3ffa0d9",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "68589edf1690b9a7",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "14c855cc49623d5a",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "3a031fb4912d2040",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "f7737437786d7921",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "53e6cf486d2ccf9b",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "3687faa3ab3c7970",
-  "updated": "2026-12-19",
-  "upstream": "2026-12-19"
+  "rules_hash": "237708f692a6e6e4",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -1935,9 +1935,9 @@
   "upstream": "2020-08-06"
  },
  "Crypto": {
-  "rules_hash": "c1ec893463c634b2",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "61080de82557ab79",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Csis": {
   "rules_hash": "87036d1d6bb4c6e2",
@@ -2590,9 +2590,9 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "c73cc66f56729753",
-  "updated": "2026-12-18",
-  "upstream": "2026-12-18"
+  "rules_hash": "c19c4a69464cfc99",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "EntertainmentCn": {
   "rules_hash": "7a7a3cb7c8cc044a",
@@ -2600,9 +2600,9 @@
   "upstream": "2026-12-10"
  },
  "EntertainmentRu": {
-  "rules_hash": "6f3eb63233f65b9f",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-28"
+  "rules_hash": "87018deb17196198",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Entrust": {
   "rules_hash": "505378e303c49182",
@@ -3080,9 +3080,9 @@
   "upstream": "2026-02-08"
  },
  "Game": {
-  "rules_hash": "ad411ee0d327e35b",
-  "updated": "2026-12-02",
-  "upstream": "2025-06-05"
+  "rules_hash": "41887b96c13a5124",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "GameAcceleratorCn": {
   "rules_hash": "af4b5a9eb0825b91",
@@ -3105,9 +3105,9 @@
   "upstream": "2025-05-20"
  },
  "Games": {
-  "rules_hash": "2d21a50027660fd3",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-04"
+  "rules_hash": "506350f5239078bf",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "GamesCn": {
   "rules_hash": "aa0bba36938430c8",
@@ -3175,9 +3175,9 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "0b7816bf1fb4fdd7",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "3aa79690933435a3",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "GeolocationCn": {
   "rules_hash": "48f8cff4296b2631",
@@ -5250,9 +5250,9 @@
   "upstream": "2026-07-11"
  },
  "Mojitianqi": {
-  "rules_hash": "545a5892abb367fb",
-  "updated": "2026-10-27",
-  "upstream": "2026-10-27"
+  "rules_hash": "789323e41fd2cd17",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Mongodb": {
   "rules_hash": "3c1b6f4d37abe74d",
@@ -6300,9 +6300,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "21d2932f7a55ccaf",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "6151cca46a47781e",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "ProxyGFWlist": {
   "rules_hash": "0c7dce6cfe0cd114",
@@ -6610,9 +6610,9 @@
   "upstream": "2021-10-11"
  },
  "Riot": {
-  "rules_hash": "6175b419568e0a3e",
-  "updated": "2026-10-27",
-  "upstream": "2026-10-27"
+  "rules_hash": "6463f9741c913392",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Roblox": {
   "rules_hash": "dd6aa33c3d4bb891",
@@ -6680,9 +6680,9 @@
   "upstream": "2021-01-15"
  },
  "Russia": {
-  "rules_hash": "cd9bb277543952e5",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "17d7ee410361321f",
+  "updated": "2026-12-21",
+  "upstream": "2026-12-21"
  },
  "Rust": {
   "rules_hash": "0a8ea93f1ef1e752",

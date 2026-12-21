@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-06-23
 # DOMAIN-SUFFIX: 13
 # TOTAL: 13
-# SOURCES: dlc
+# SOURCES: dlc, lmfirefly
 
 payload:
   - DOMAIN-SUFFIX,aki-game.com

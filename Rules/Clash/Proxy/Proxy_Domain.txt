@@ -2413,6 +2413,7 @@
 +.arabysexy.mobi
 +.aranzadi.es
 +.arcadewank.com
++.arcane.com
 +.arcgis.com
 +.arcgisonline.com
 +.architectural-cadcam.com
@@ -3133,6 +3134,7 @@
 +.bandag.com
 +.bandcamp.com
 +.bandisoft.com
++.bandletale.com
 +.bandpage.com
 +.bandwagonhost.com
 +.bang-dream.com
@@ -3300,7 +3302,9 @@
 +.beaconevents.com
 +.bearteach.com
 +.beascoremodel.com
++.beastgames.com
 +.beastiegals.com
++.beastphilanthropy.org
 +.beastysexlinks.com
 +.beastythumbs.com
 +.beatbd.com
@@ -6307,6 +6311,7 @@
 +.compass-system.com
 +.compass-systems.com
 +.compass.is
++.competetft.com
 +.compileheart.com
 +.componentkit.org
 +.compose-spec.io
@@ -8453,6 +8458,7 @@
 +.embs.org
 +.emc.com
 +.emcs.org
++.emea-competitiveops.com
 +.emerald.com
 +.emergingsolutions.com
 +.emilylau.org.hk
@@ -9441,6 +9447,7 @@
 +.feacbooke.com
 +.feacebook.com
 +.feanonlinear.com
++.feastables.com
 +.featurecam.com
 +.fecbbok.com
 +.fecbooc.com
@@ -12180,6 +12187,7 @@
 +.hexdocs.pm
 +.hexieshe.com
 +.hexieshe.xyz
++.hextechmayhem.com
 +.hexxeh.net
 +.hey.boo
 +.heydoga.com
@@ -15048,6 +15056,7 @@
 +.kktv.com.tw
 +.kktv.me
 +.klik.me
++.kling.ai
 +.klip.me
 +.kmdhyy.com
 +.kmeleonbrowser.org
@@ -15763,6 +15772,7 @@
 +.luke54.com
 +.luke54.org
 +.lululu.one
++.lunchly.com
 +.lunchwithpype.com
 +.luoli.info
 +.luotihg-tv.buzz
@@ -17431,6 +17441,9 @@
 +.mradx.net
 +.mray.club
 +.mrbdsm.com
++.mrbeast.store
++.mrbeastburger.com
++.mrbeastjobs.com
 +.mrbonus.com
 +.mrchewsasianbeaver.com
 +.mrcong.com
@@ -20139,6 +20152,8 @@
 +.playporngame.com
 +.playporngames.com
 +.playpornogames.com
++.playriftbound.com
++.playruneterra.com
 +.plays.com.tw
 +.playsexgames.xxx
 +.playsexygame.com
@@ -21289,6 +21304,7 @@
 +.rcl07.xyz
 +.rclon.com
 +.rd.com
++.rdatasrv.net
 +.rdb.ru
 +.rdrom.ru
 +.rds-yes.buzz
@@ -21548,6 +21564,7 @@
 +.rferl.org
 +.rfi.fr
 +.rfi.my
++.rgmerch.io
 +.rgpub.io
 +.rhodeislandbmw.com
 +.rhyw.me
@@ -21564,19 +21581,25 @@
 +.rimg.com.tw
 +.rinvdh7.xyz
 +.riot-games.com
++.riot-store.co.kr
 +.riot.com
 +.riot.im
 +.riot.net
++.riotcdn.com
 +.riotcdn.net
++.riotesports.com
++.riotesportsdata.com
 +.riotforgegames.com
 +.riotgames.co.kr
 +.riotgames.com
 +.riotgames.info
++.riotgames.io
 +.riotgames.jp
 +.riotgames.net
 +.riotgames.tv
 +.riotpin.com
 +.riotpoints.com
++.riotsports.com
 +.ripple.com
 +.riseup.net
 +.risextube.com
@@ -23102,6 +23125,7 @@
 +.sonematic.net
 +.sonemic.com
 +.songjianjun.com
++.songofnunu.com
 +.sonicbbs.cc
 +.sonidodelaesperanza.org
 +.sonorousporn.com
@@ -24164,6 +24188,7 @@
 +.teachmyass.com
 +.teachparentstech.org
 +.teamamericany.com
++.teamfighttactics.com
 +.teamneedforspeed.com
 +.teamskeet.com
 +.teamspeak-services.com
@@ -24264,6 +24289,7 @@
 +.tellapart.com
 +.tellme.pw
 +.tellmewhygame.com
++.tellstones.com
 +.temetube.xyz
 +.temp-mail.org
 +.templatemonster.com
@@ -24433,6 +24459,7 @@
 +.theleakbay.com
 +.thelegendarystarfy.com
 +.thelittleslush.com
++.themageseeker.com
 +.theman.in
 +.themarvelexperiencetour.com
 +.themathsfactor.com
@@ -24440,6 +24467,7 @@
 +.themercury.com.au
 +.themessengeradelaide.com.au
 +.themilfmovies.com
++.themostdangerousgames.com
 +.themoviedb.org
 +.thenationalpulse.com
 +.thenewgirlspooping.com
@@ -25843,6 +25871,7 @@
 +.vagrantup.com
 +.valeursactuelles.com
 +.valor.com.br
++.valorantesports.com
 +.valoreconomico.com.br
 +.valorinveste.com
 +.valorinveste.com.br
@@ -27335,6 +27364,7 @@
 +.wildeberris.ru
 +.wildfanny.com
 +.wildfreevideos.com
++.wildriftesports.com
 +.wildxxxhardcore.com
 +.wiley.com
 +.wiliberes.ru

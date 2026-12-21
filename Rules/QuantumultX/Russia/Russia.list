@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-16
-# UPSTREAM: 2026-12-16
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # HOST: 2
-# HOST-SUFFIX: 903
-# TOTAL: 905
+# HOST-SUFFIX: 904
+# TOTAL: 906
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
@@ -772,6 +772,7 @@ HOST-SUFFIX,vkuservideo.net,Russia
 HOST-SUFFIX,vkworkspace.kz,Russia
 HOST-SUFFIX,vmailru.net,Russia
 HOST-SUFFIX,volganet.net,Russia
+HOST-SUFFIX,volna.top,Russia
 HOST-SUFFIX,vscale.blog,Russia
 HOST-SUFFIX,vscale.io,Russia
 HOST-SUFFIX,vtb-direct.com,Russia

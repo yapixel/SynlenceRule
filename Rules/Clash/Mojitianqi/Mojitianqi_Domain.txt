@@ -1,6 +1,9 @@
 +.airnut.com
 +.moji.com
++.moji001.com
++.moji002.com
 +.mojicb.com
++.mojicdn.com
 +.mojichina.com
 +.mojitest.com
 +.moweather.com

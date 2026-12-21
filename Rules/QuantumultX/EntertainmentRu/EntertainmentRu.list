@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-28
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # HOST: 2
-# HOST-SUFFIX: 33
-# TOTAL: 35
+# HOST-SUFFIX: 34
+# TOTAL: 36
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,EntertainmentRu
@@ -42,5 +42,6 @@ HOST-SUFFIX,start.ru,EntertainmentRu
 HOST-SUFFIX,trbcdn.net,EntertainmentRu
 HOST-SUFFIX,tvigle.ru,EntertainmentRu
 HOST-SUFFIX,viju.ru,EntertainmentRu
+HOST-SUFFIX,volna.top,EntertainmentRu
 HOST-SUFFIX,wink.am,EntertainmentRu
 HOST-SUFFIX,wink.ru,EntertainmentRu

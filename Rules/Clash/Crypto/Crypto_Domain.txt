@@ -127,7 +127,6 @@
 +.chainid.network
 +.chippay.com
 +.clearpool.finance
-+.cloudbet.com
 +.coin.dance
 +.coinalyze.net
 +.coinbase.com
@@ -393,7 +392,6 @@
 +.wiseid.com
 +.wisekey.com
 +.wisekey.com.hk
-+.wmtransfer.com
 +.wsot2022.com
 +.wynd.network
 +.wyndlabs.ai

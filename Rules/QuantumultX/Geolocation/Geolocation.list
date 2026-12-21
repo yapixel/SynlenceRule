@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # HOST: 139
-# HOST-SUFFIX: 24136
+# HOST-SUFFIX: 24158
 # URL-REGEX: 157
-# TOTAL: 24432
+# TOTAL: 24454
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -2310,6 +2310,7 @@ HOST-SUFFIX,arabysexy.com,Geolocation
 HOST-SUFFIX,arabysexy.mobi,Geolocation
 HOST-SUFFIX,aranzadi.es,Geolocation
 HOST-SUFFIX,arcadewank.com,Geolocation
+HOST-SUFFIX,arcane.com,Geolocation
 HOST-SUFFIX,arcgis.com,Geolocation
 HOST-SUFFIX,arcgisonline.com,Geolocation
 HOST-SUFFIX,architectural-cadcam.com,Geolocation
@@ -3005,6 +3006,7 @@ HOST-SUFFIX,band.us,Geolocation
 HOST-SUFFIX,bandag.cc,Geolocation
 HOST-SUFFIX,bandag.com,Geolocation
 HOST-SUFFIX,bandcamp.com,Geolocation
+HOST-SUFFIX,bandletale.com,Geolocation
 HOST-SUFFIX,bandpage.com,Geolocation
 HOST-SUFFIX,bandwagonhost.com,Geolocation
 HOST-SUFFIX,bang-dream.com,Geolocation
@@ -5643,6 +5645,7 @@ HOST-SUFFIX,compaq.org,Geolocation
 HOST-SUFFIX,compass-system.com,Geolocation
 HOST-SUFFIX,compass-systems.com,Geolocation
 HOST-SUFFIX,compass.is,Geolocation
+HOST-SUFFIX,competetft.com,Geolocation
 HOST-SUFFIX,componentkit.org,Geolocation
 HOST-SUFFIX,compose-spec.io,Geolocation
 HOST-SUFFIX,compresspdf.new,Geolocation
@@ -7465,6 +7468,7 @@ HOST-SUFFIX,emblstatic.net,Geolocation
 HOST-SUFFIX,embs.org,Geolocation
 HOST-SUFFIX,emc.com,Geolocation
 HOST-SUFFIX,emcs.org,Geolocation
+HOST-SUFFIX,emea-competitiveops.com,Geolocation
 HOST-SUFFIX,emerald.com,Geolocation
 HOST-SUFFIX,emergingsolutions.com,Geolocation
 HOST-SUFFIX,emojipedia.org,Geolocation
@@ -10485,6 +10489,7 @@ HOST-SUFFIX,hewlettpackard.enterprises,Geolocation
 HOST-SUFFIX,hex.pm,Geolocation
 HOST-SUFFIX,hexatronik.com,Geolocation
 HOST-SUFFIX,hexdocs.pm,Geolocation
+HOST-SUFFIX,hextechmayhem.com,Geolocation
 HOST-SUFFIX,hey.boo,Geolocation
 HOST-SUFFIX,heydoga.com,Geolocation
 HOST-SUFFIX,heydouga.com,Geolocation
@@ -17084,6 +17089,8 @@ HOST-SUFFIX,playparagon.com,Geolocation
 HOST-SUFFIX,playporngame.com,Geolocation
 HOST-SUFFIX,playporngames.com,Geolocation
 HOST-SUFFIX,playpornogames.com,Geolocation
+HOST-SUFFIX,playriftbound.com,Geolocation
+HOST-SUFFIX,playruneterra.com,Geolocation
 HOST-SUFFIX,playsexgames.xxx,Geolocation
 HOST-SUFFIX,playsexygame.com,Geolocation
 HOST-SUFFIX,playshow.io,Geolocation
@@ -18037,6 +18044,7 @@ HOST-SUFFIX,rbxlabs.com,Geolocation
 HOST-SUFFIX,rbxtrk.com,Geolocation
 HOST-SUFFIX,rcl07.xyz,Geolocation
 HOST-SUFFIX,rclon.com,Geolocation
+HOST-SUFFIX,rdatasrv.net,Geolocation
 HOST-SUFFIX,rdb.ru,Geolocation
 HOST-SUFFIX,rdrom.ru,Geolocation
 HOST-SUFFIX,rds-yes.buzz,Geolocation
@@ -18255,6 +18263,7 @@ HOST-SUFFIX,rf-sim-mobile.ru,Geolocation
 HOST-SUFFIX,rfa.org,Geolocation
 HOST-SUFFIX,rferl.org,Geolocation
 HOST-SUFFIX,rfi.fr,Geolocation
+HOST-SUFFIX,rgmerch.io,Geolocation
 HOST-SUFFIX,rgpub.io,Geolocation
 HOST-SUFFIX,rhodeislandbmw.com,Geolocation
 HOST-SUFFIX,rhyw.me,Geolocation
@@ -18266,19 +18275,25 @@ HOST-SUFFIX,rigums.xyz,Geolocation
 HOST-SUFFIX,rimg.com.tw,Geolocation
 HOST-SUFFIX,rinvdh7.xyz,Geolocation
 HOST-SUFFIX,riot-games.com,Geolocation
+HOST-SUFFIX,riot-store.co.kr,Geolocation
 HOST-SUFFIX,riot.com,Geolocation
 HOST-SUFFIX,riot.im,Geolocation
 HOST-SUFFIX,riot.net,Geolocation
+HOST-SUFFIX,riotcdn.com,Geolocation
 HOST-SUFFIX,riotcdn.net,Geolocation
+HOST-SUFFIX,riotesports.com,Geolocation
+HOST-SUFFIX,riotesportsdata.com,Geolocation
 HOST-SUFFIX,riotforgegames.com,Geolocation
 HOST-SUFFIX,riotgames.co.kr,Geolocation
 HOST-SUFFIX,riotgames.com,Geolocation
 HOST-SUFFIX,riotgames.info,Geolocation
+HOST-SUFFIX,riotgames.io,Geolocation
 HOST-SUFFIX,riotgames.jp,Geolocation
 HOST-SUFFIX,riotgames.net,Geolocation
 HOST-SUFFIX,riotgames.tv,Geolocation
 HOST-SUFFIX,riotpin.com,Geolocation
 HOST-SUFFIX,riotpoints.com,Geolocation
+HOST-SUFFIX,riotsports.com,Geolocation
 HOST-SUFFIX,ripple.com,Geolocation
 HOST-SUFFIX,risextube.com,Geolocation
 HOST-SUFFIX,rjgsp.buzz,Geolocation
@@ -19520,6 +19535,7 @@ HOST-SUFFIX,solutionstation.com,Geolocation
 HOST-SUFFIX,solveforx.com,Geolocation
 HOST-SUFFIX,sonematic.net,Geolocation
 HOST-SUFFIX,sonemic.com,Geolocation
+HOST-SUFFIX,songofnunu.com,Geolocation
 HOST-SUFFIX,sonorousporn.com,Geolocation
 HOST-SUFFIX,sony,Geolocation
 HOST-SUFFIX,sony-africa.com,Geolocation
@@ -20337,6 +20353,7 @@ HOST-SUFFIX,tdesktop.com,Geolocation
 HOST-SUFFIX,tdev.by,Geolocation
 HOST-SUFFIX,teacherfucksteens.com,Geolocation
 HOST-SUFFIX,teachmyass.com,Geolocation
+HOST-SUFFIX,teamfighttactics.com,Geolocation
 HOST-SUFFIX,teamneedforspeed.com,Geolocation
 HOST-SUFFIX,teamskeet.com,Geolocation
 HOST-SUFFIX,teamspeak-services.com,Geolocation
@@ -20423,6 +20440,7 @@ HOST-SUFFIX,telex.cc,Geolocation
 HOST-SUFFIX,tellapart.com,Geolocation
 HOST-SUFFIX,tellme.pw,Geolocation
 HOST-SUFFIX,tellmewhygame.com,Geolocation
+HOST-SUFFIX,tellstones.com,Geolocation
 HOST-SUFFIX,temetube.xyz,Geolocation
 HOST-SUFFIX,temp-mail.org,Geolocation
 HOST-SUFFIX,templatemonster.com,Geolocation
@@ -20559,6 +20577,7 @@ HOST-SUFFIX,thelancet.com,Geolocation
 HOST-SUFFIX,theleakbay.com,Geolocation
 HOST-SUFFIX,thelegendarystarfy.com,Geolocation
 HOST-SUFFIX,thelittleslush.com,Geolocation
+HOST-SUFFIX,themageseeker.com,Geolocation
 HOST-SUFFIX,theman.in,Geolocation
 HOST-SUFFIX,themarvelexperiencetour.com,Geolocation
 HOST-SUFFIX,themathsfactor.com,Geolocation
@@ -21457,6 +21476,7 @@ HOST-SUFFIX,vaginapics.pro,Geolocation
 HOST-SUFFIX,vagrantcloud.com,Geolocation
 HOST-SUFFIX,vagrantup.com,Geolocation
 HOST-SUFFIX,valor.com.br,Geolocation
+HOST-SUFFIX,valorantesports.com,Geolocation
 HOST-SUFFIX,valoreconomico.com.br,Geolocation
 HOST-SUFFIX,valorinveste.com,Geolocation
 HOST-SUFFIX,valorinveste.com.br,Geolocation
@@ -22117,6 +22137,7 @@ HOST-SUFFIX,vodafone.nl,Geolocation
 HOST-SUFFIX,vodafoneziggo.nl,Geolocation
 HOST-SUFFIX,vokevr.com,Geolocation
 HOST-SUFFIX,vol.moe,Geolocation
+HOST-SUFFIX,volna.top,Geolocation
 HOST-SUFFIX,volvo,Geolocation
 HOST-SUFFIX,volvo-truck.nl,Geolocation
 HOST-SUFFIX,volvo.ca,Geolocation
@@ -22727,6 +22748,7 @@ HOST-SUFFIX,wildeberies.ru,Geolocation
 HOST-SUFFIX,wildeberris.ru,Geolocation
 HOST-SUFFIX,wildfanny.com,Geolocation
 HOST-SUFFIX,wildfreevideos.com,Geolocation
+HOST-SUFFIX,wildriftesports.com,Geolocation
 HOST-SUFFIX,wildxxxhardcore.com,Geolocation
 HOST-SUFFIX,wiley.com,Geolocation
 HOST-SUFFIX,wiliberes.ru,Geolocation

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
-# DOMAIN: 223
-# DOMAIN-SUFFIX: 1873
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
+# DOMAIN: 224
+# DOMAIN-SUFFIX: 1895
 # URL-REGEX: 10
-# TOTAL: 2106
+# TOTAL: 2129
 # SOURCES: dlc
 
 domain_set:
@@ -161,6 +161,7 @@ domain_set:
   - pubg1.battleye.com
   - pvr-hamivideo.cdn.hinet.net
   - q676790b.pmhcjk.com
+  - riotgamespatcher-a.akamaihd.net
   - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - roblox-poc.global.ssl.fastly.net
   - robloxcorp.s.llnwi.net
@@ -337,6 +338,7 @@ domain_suffix_set:
   - applemusicfestival.com
   - applepodcasts.com
   - appmedia.jp
+  - arcane.com
   - archiveofourown.com
   - archiveofourown.net
   - archiveofourown.org
@@ -360,6 +362,7 @@ domain_suffix_set:
   - bamgrid.com
   - bamtech.net
   - bandcamp.com
+  - bandletale.com
   - bang-dream.com
   - bangumi.tv
   - battle.net
@@ -472,6 +475,7 @@ domain_suffix_set:
   - comic-growl.com
   - comicbushi-web.com
   - commandandconquer.com
+  - competetft.com
   - conquerwithcharacter.com
   - content-ause1-ur-discovery1.uplynk.com
   - convrgencegame.com
@@ -698,6 +702,7 @@ domain_suffix_set:
   - elpionero.es
   - embark-studios.com
   - embark.games
+  - emea-competitiveops.com
   - enlisted.net
   - epicgames.com
   - epicgames.dev
@@ -886,6 +891,7 @@ domain_suffix_set:
   - heaven-burns-red.com
   - heroesofdragonage.com
   - heroesofthestorm.com
+  - hextechmayhem.com
   - hibiki-cast.jp
   - hidive.com
   - highmoonstudios.com
@@ -1378,6 +1384,8 @@ domain_suffix_set:
   - playnintendo.com
   - playoverwatch.com
   - playparagon.com
+  - playriftbound.com
+  - playruneterra.com
   - playshow.io
   - playshowtv.com
   - playstation
@@ -1465,6 +1473,7 @@ domain_suffix_set:
   - rbxinfra.net
   - rbxlabs.com
   - rbxtrk.com
+  - rdatasrv.net
   - reachthefinals.com
   - realityscan.com
   - realsound.jp
@@ -1479,20 +1488,27 @@ domain_suffix_set:
   - restream.ru
   - revuestarlight.com
   - rewrite-anime.tv
+  - rgmerch.io
   - rgpub.io
   - riot-games.com
+  - riot-store.co.kr
   - riot.com
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.co.kr
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.jp
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - ro-blox.com
   - roadblocks.com
   - roblocks.com
@@ -1582,6 +1598,7 @@ domain_suffix_set:
   - solidstate.com
   - sonematic.net
   - sonemic.com
+  - songofnunu.com
   - sonyclassics.com
   - sonyentertainmentnetwork.com
   - sonypictures.com
@@ -1695,14 +1712,17 @@ domain_suffix_set:
   - syosetu.com
   - take2games.com
   - tarkov.com
+  - teamfighttactics.com
   - teamneedforspeed.com
   - teinon.net
   - tellmewhygame.com
+  - tellstones.com
   - tgdaily.co.kr
   - theater-kktv.cdn.hinet.net
   - thedreadwolfrises.com
   - thehulubraintrust.com
   - thelegendarystarfy.com
+  - themageseeker.com
   - themarvelexperiencetour.com
   - themoviedb.org
   - thesims.com
@@ -1794,6 +1814,7 @@ domain_suffix_set:
   - uoherald.com
   - uplay.com
   - uxzw.club
+  - valorantesports.com
   - valve.net
   - valvesoftware.com
   - vhx.tv
@@ -1820,6 +1841,7 @@ domain_suffix_set:
   - viu.tv
   - vod360.net
   - vol.moe
+  - volna.top
   - vrchat.cloud
   - vrchat.com
   - vrchat.net
@@ -1854,6 +1876,7 @@ domain_suffix_set:
   - wiisportsresort.com
   - wiiugamepad.com
   - wiivc.net
+  - wildriftesports.com
   - wimpmusic.com
   - wink.am
   - wink.ru

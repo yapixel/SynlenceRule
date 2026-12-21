@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29198
+# DOMAIN-SUFFIX: 29228
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29431
+# TOTAL: 29461
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -2534,6 +2534,7 @@ domain_suffix_set:
   - arabysexy.mobi
   - aranzadi.es
   - arcadewank.com
+  - arcane.com
   - arcgis.com
   - arcgisonline.com
   - architectural-cadcam.com
@@ -3254,6 +3255,7 @@ domain_suffix_set:
   - bandag.com
   - bandcamp.com
   - bandisoft.com
+  - bandletale.com
   - bandpage.com
   - bandwagonhost.com
   - bang-dream.com
@@ -3421,7 +3423,9 @@ domain_suffix_set:
   - beaconevents.com
   - bearteach.com
   - beascoremodel.com
+  - beastgames.com
   - beastiegals.com
+  - beastphilanthropy.org
   - beastysexlinks.com
   - beastythumbs.com
   - beatbd.com
@@ -6428,6 +6432,7 @@ domain_suffix_set:
   - compass-system.com
   - compass-systems.com
   - compass.is
+  - competetft.com
   - compileheart.com
   - componentkit.org
   - compose-spec.io
@@ -8574,6 +8579,7 @@ domain_suffix_set:
   - embs.org
   - emc.com
   - emcs.org
+  - emea-competitiveops.com
   - emerald.com
   - emergingsolutions.com
   - emilylau.org.hk
@@ -9562,6 +9568,7 @@ domain_suffix_set:
   - feacbooke.com
   - feacebook.com
   - feanonlinear.com
+  - feastables.com
   - featurecam.com
   - fecbbok.com
   - fecbooc.com
@@ -12301,6 +12308,7 @@ domain_suffix_set:
   - hexdocs.pm
   - hexieshe.com
   - hexieshe.xyz
+  - hextechmayhem.com
   - hexxeh.net
   - hey.boo
   - heydoga.com
@@ -15169,6 +15177,7 @@ domain_suffix_set:
   - kktv.com.tw
   - kktv.me
   - klik.me
+  - kling.ai
   - klip.me
   - kmdhyy.com
   - kmeleonbrowser.org
@@ -15884,6 +15893,7 @@ domain_suffix_set:
   - luke54.com
   - luke54.org
   - lululu.one
+  - lunchly.com
   - lunchwithpype.com
   - luoli.info
   - luotihg-tv.buzz
@@ -17552,6 +17562,9 @@ domain_suffix_set:
   - mradx.net
   - mray.club
   - mrbdsm.com
+  - mrbeast.store
+  - mrbeastburger.com
+  - mrbeastjobs.com
   - mrbonus.com
   - mrchewsasianbeaver.com
   - mrcong.com
@@ -20260,6 +20273,8 @@ domain_suffix_set:
   - playporngame.com
   - playporngames.com
   - playpornogames.com
+  - playriftbound.com
+  - playruneterra.com
   - plays.com.tw
   - playsexgames.xxx
   - playsexygame.com
@@ -21410,6 +21425,7 @@ domain_suffix_set:
   - rcl07.xyz
   - rclon.com
   - rd.com
+  - rdatasrv.net
   - rdb.ru
   - rdrom.ru
   - rds-yes.buzz
@@ -21669,6 +21685,7 @@ domain_suffix_set:
   - rferl.org
   - rfi.fr
   - rfi.my
+  - rgmerch.io
   - rgpub.io
   - rhodeislandbmw.com
   - rhyw.me
@@ -21685,19 +21702,25 @@ domain_suffix_set:
   - rimg.com.tw
   - rinvdh7.xyz
   - riot-games.com
+  - riot-store.co.kr
   - riot.com
   - riot.im
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.co.kr
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.jp
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - ripple.com
   - riseup.net
   - risextube.com
@@ -23223,6 +23246,7 @@ domain_suffix_set:
   - sonematic.net
   - sonemic.com
   - songjianjun.com
+  - songofnunu.com
   - sonicbbs.cc
   - sonidodelaesperanza.org
   - sonorousporn.com
@@ -24285,6 +24309,7 @@ domain_suffix_set:
   - teachmyass.com
   - teachparentstech.org
   - teamamericany.com
+  - teamfighttactics.com
   - teamneedforspeed.com
   - teamskeet.com
   - teamspeak-services.com
@@ -24385,6 +24410,7 @@ domain_suffix_set:
   - tellapart.com
   - tellme.pw
   - tellmewhygame.com
+  - tellstones.com
   - temetube.xyz
   - temp-mail.org
   - templatemonster.com
@@ -24554,6 +24580,7 @@ domain_suffix_set:
   - theleakbay.com
   - thelegendarystarfy.com
   - thelittleslush.com
+  - themageseeker.com
   - theman.in
   - themarvelexperiencetour.com
   - themathsfactor.com
@@ -24561,6 +24588,7 @@ domain_suffix_set:
   - themercury.com.au
   - themessengeradelaide.com.au
   - themilfmovies.com
+  - themostdangerousgames.com
   - themoviedb.org
   - thenationalpulse.com
   - thenewgirlspooping.com
@@ -25964,6 +25992,7 @@ domain_suffix_set:
   - vagrantup.com
   - valeursactuelles.com
   - valor.com.br
+  - valorantesports.com
   - valoreconomico.com.br
   - valorinveste.com
   - valorinveste.com.br
@@ -27456,6 +27485,7 @@ domain_suffix_set:
   - wildeberris.ru
   - wildfanny.com
   - wildfreevideos.com
+  - wildriftesports.com
   - wildxxxhardcore.com
   - wiley.com
   - wiliberes.ru

@@ -2,15 +2,22 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Riot Games
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 55
-# TOTAL: 55
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 76
+# TOTAL: 77
 # SOURCES: dlc, fork, lmfirefly
 
 payload:
+  - 'riotgamespatcher-a.akamaihd.net'
+  - '+.arcane.com'
+  - '+.bandletale.com'
   - '+.championshipseriesleague.com'
+  - '+.competetft.com'
   - '+.convrgencegame.com'
+  - '+.emea-competitiveops.com'
+  - '+.hextechmayhem.com'
   - '+.historyofdota.com'
   - '+.historyofdota.net'
   - '+.historyofdota.org'
@@ -41,26 +48,42 @@ payload:
   - '+.lolusercontent.com'
   - '+.lpl.com.cn'
   - '+.molesports.com'
+  - '+.playriftbound.com'
+  - '+.playruneterra.com'
   - '+.playvalorant.com'
   - '+.pvp.net'
   - '+.pvp.tv'
+  - '+.rdatasrv.net'
+  - '+.rgmerch.io'
   - '+.rgpub.io'
   - '+.riot-games.com'
+  - '+.riot-store.co.kr'
   - '+.riot.com'
   - '+.riot.net'
+  - '+.riotcdn.com'
   - '+.riotcdn.net'
+  - '+.riotesports.com'
+  - '+.riotesportsdata.com'
   - '+.riotforgegames.com'
   - '+.riotgames.co.kr'
   - '+.riotgames.com'
   - '+.riotgames.info'
+  - '+.riotgames.io'
   - '+.riotgames.jp'
   - '+.riotgames.net'
   - '+.riotgames.tv'
   - '+.riotgames.zendesk.com'
   - '+.riotpin.com'
   - '+.riotpoints.com'
+  - '+.riotsports.com'
   - '+.rstatic.net'
   - '+.ruinedking.com'
+  - '+.songofnunu.com'
   - '+.supremacy.com'
   - '+.supremacy.net'
+  - '+.teamfighttactics.com'
+  - '+.tellstones.com'
+  - '+.themageseeker.com'
   - '+.ulol.com'
+  - '+.valorantesports.com'
+  - '+.wildriftesports.com'

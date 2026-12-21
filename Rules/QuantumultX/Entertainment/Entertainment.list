@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-18
-# UPSTREAM: 2026-12-18
-# HOST: 223
-# HOST-SUFFIX: 1873
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
+# HOST: 224
+# HOST-SUFFIX: 1895
 # URL-REGEX: 10
-# TOTAL: 2106
+# TOTAL: 2129
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
@@ -160,6 +160,7 @@ HOST,prodforza.blob.core.windows.net,Entertainment
 HOST,pubg1.battleye.com,Entertainment
 HOST,pvr-hamivideo.cdn.hinet.net,Entertainment
 HOST,q676790b.pmhcjk.com,Entertainment
+HOST,riotgamespatcher-a.akamaihd.net,Entertainment
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Entertainment
 HOST,roblox-poc.global.ssl.fastly.net,Entertainment
 HOST,robloxcorp.s.llnwi.net,Entertainment
@@ -335,6 +336,7 @@ HOST-SUFFIX,applemusicconnect.com,Entertainment
 HOST-SUFFIX,applemusicfestival.com,Entertainment
 HOST-SUFFIX,applepodcasts.com,Entertainment
 HOST-SUFFIX,appmedia.jp,Entertainment
+HOST-SUFFIX,arcane.com,Entertainment
 HOST-SUFFIX,archiveofourown.com,Entertainment
 HOST-SUFFIX,archiveofourown.net,Entertainment
 HOST-SUFFIX,archiveofourown.org,Entertainment
@@ -358,6 +360,7 @@ HOST-SUFFIX,bahamut.com.tw,Entertainment
 HOST-SUFFIX,bamgrid.com,Entertainment
 HOST-SUFFIX,bamtech.net,Entertainment
 HOST-SUFFIX,bandcamp.com,Entertainment
+HOST-SUFFIX,bandletale.com,Entertainment
 HOST-SUFFIX,bang-dream.com,Entertainment
 HOST-SUFFIX,bangumi.tv,Entertainment
 HOST-SUFFIX,battle.net,Entertainment
@@ -470,6 +473,7 @@ HOST-SUFFIX,colorfulstage.com,Entertainment
 HOST-SUFFIX,comic-growl.com,Entertainment
 HOST-SUFFIX,comicbushi-web.com,Entertainment
 HOST-SUFFIX,commandandconquer.com,Entertainment
+HOST-SUFFIX,competetft.com,Entertainment
 HOST-SUFFIX,conquerwithcharacter.com,Entertainment
 HOST-SUFFIX,content-ause1-ur-discovery1.uplynk.com,Entertainment
 HOST-SUFFIX,convrgencegame.com,Entertainment
@@ -696,6 +700,7 @@ HOST-SUFFIX,electronicarts.fr,Entertainment
 HOST-SUFFIX,elpionero.es,Entertainment
 HOST-SUFFIX,embark-studios.com,Entertainment
 HOST-SUFFIX,embark.games,Entertainment
+HOST-SUFFIX,emea-competitiveops.com,Entertainment
 HOST-SUFFIX,enlisted.net,Entertainment
 HOST-SUFFIX,epicgames.com,Entertainment
 HOST-SUFFIX,epicgames.dev,Entertainment
@@ -884,6 +889,7 @@ HOST-SUFFIX,hbotvsales.com,Entertainment
 HOST-SUFFIX,heaven-burns-red.com,Entertainment
 HOST-SUFFIX,heroesofdragonage.com,Entertainment
 HOST-SUFFIX,heroesofthestorm.com,Entertainment
+HOST-SUFFIX,hextechmayhem.com,Entertainment
 HOST-SUFFIX,hibiki-cast.jp,Entertainment
 HOST-SUFFIX,hidive.com,Entertainment
 HOST-SUFFIX,highmoonstudios.com,Entertainment
@@ -1376,6 +1382,8 @@ HOST-SUFFIX,playmation.com,Entertainment
 HOST-SUFFIX,playnintendo.com,Entertainment
 HOST-SUFFIX,playoverwatch.com,Entertainment
 HOST-SUFFIX,playparagon.com,Entertainment
+HOST-SUFFIX,playriftbound.com,Entertainment
+HOST-SUFFIX,playruneterra.com,Entertainment
 HOST-SUFFIX,playshow.io,Entertainment
 HOST-SUFFIX,playshowtv.com,Entertainment
 HOST-SUFFIX,playstation,Entertainment
@@ -1463,6 +1471,7 @@ HOST-SUFFIX,rbxcdn.com,Entertainment
 HOST-SUFFIX,rbxinfra.net,Entertainment
 HOST-SUFFIX,rbxlabs.com,Entertainment
 HOST-SUFFIX,rbxtrk.com,Entertainment
+HOST-SUFFIX,rdatasrv.net,Entertainment
 HOST-SUFFIX,reachthefinals.com,Entertainment
 HOST-SUFFIX,realityscan.com,Entertainment
 HOST-SUFFIX,realsound.jp,Entertainment
@@ -1477,20 +1486,27 @@ HOST-SUFFIX,restream-media.net,Entertainment
 HOST-SUFFIX,restream.ru,Entertainment
 HOST-SUFFIX,revuestarlight.com,Entertainment
 HOST-SUFFIX,rewrite-anime.tv,Entertainment
+HOST-SUFFIX,rgmerch.io,Entertainment
 HOST-SUFFIX,rgpub.io,Entertainment
 HOST-SUFFIX,riot-games.com,Entertainment
+HOST-SUFFIX,riot-store.co.kr,Entertainment
 HOST-SUFFIX,riot.com,Entertainment
 HOST-SUFFIX,riot.net,Entertainment
+HOST-SUFFIX,riotcdn.com,Entertainment
 HOST-SUFFIX,riotcdn.net,Entertainment
+HOST-SUFFIX,riotesports.com,Entertainment
+HOST-SUFFIX,riotesportsdata.com,Entertainment
 HOST-SUFFIX,riotforgegames.com,Entertainment
 HOST-SUFFIX,riotgames.co.kr,Entertainment
 HOST-SUFFIX,riotgames.com,Entertainment
 HOST-SUFFIX,riotgames.info,Entertainment
+HOST-SUFFIX,riotgames.io,Entertainment
 HOST-SUFFIX,riotgames.jp,Entertainment
 HOST-SUFFIX,riotgames.net,Entertainment
 HOST-SUFFIX,riotgames.tv,Entertainment
 HOST-SUFFIX,riotpin.com,Entertainment
 HOST-SUFFIX,riotpoints.com,Entertainment
+HOST-SUFFIX,riotsports.com,Entertainment
 HOST-SUFFIX,ro-blox.com,Entertainment
 HOST-SUFFIX,roadblocks.com,Entertainment
 HOST-SUFFIX,roblocks.com,Entertainment
@@ -1580,6 +1596,7 @@ HOST-SUFFIX,snowmiku.com,Entertainment
 HOST-SUFFIX,solidstate.com,Entertainment
 HOST-SUFFIX,sonematic.net,Entertainment
 HOST-SUFFIX,sonemic.com,Entertainment
+HOST-SUFFIX,songofnunu.com,Entertainment
 HOST-SUFFIX,sonyclassics.com,Entertainment
 HOST-SUFFIX,sonyentertainmentnetwork.com,Entertainment
 HOST-SUFFIX,sonypictures.com,Entertainment
@@ -1693,14 +1710,17 @@ HOST-SUFFIX,swtor.net,Entertainment
 HOST-SUFFIX,syosetu.com,Entertainment
 HOST-SUFFIX,take2games.com,Entertainment
 HOST-SUFFIX,tarkov.com,Entertainment
+HOST-SUFFIX,teamfighttactics.com,Entertainment
 HOST-SUFFIX,teamneedforspeed.com,Entertainment
 HOST-SUFFIX,teinon.net,Entertainment
 HOST-SUFFIX,tellmewhygame.com,Entertainment
+HOST-SUFFIX,tellstones.com,Entertainment
 HOST-SUFFIX,tgdaily.co.kr,Entertainment
 HOST-SUFFIX,theater-kktv.cdn.hinet.net,Entertainment
 HOST-SUFFIX,thedreadwolfrises.com,Entertainment
 HOST-SUFFIX,thehulubraintrust.com,Entertainment
 HOST-SUFFIX,thelegendarystarfy.com,Entertainment
+HOST-SUFFIX,themageseeker.com,Entertainment
 HOST-SUFFIX,themarvelexperiencetour.com,Entertainment
 HOST-SUFFIX,themoviedb.org,Entertainment
 HOST-SUFFIX,thesims.com,Entertainment
@@ -1792,6 +1812,7 @@ HOST-SUFFIX,uo.com,Entertainment
 HOST-SUFFIX,uoherald.com,Entertainment
 HOST-SUFFIX,uplay.com,Entertainment
 HOST-SUFFIX,uxzw.club,Entertainment
+HOST-SUFFIX,valorantesports.com,Entertainment
 HOST-SUFFIX,valve.net,Entertainment
 HOST-SUFFIX,valvesoftware.com,Entertainment
 HOST-SUFFIX,vhx.tv,Entertainment
@@ -1818,6 +1839,7 @@ HOST-SUFFIX,viu.com,Entertainment
 HOST-SUFFIX,viu.tv,Entertainment
 HOST-SUFFIX,vod360.net,Entertainment
 HOST-SUFFIX,vol.moe,Entertainment
+HOST-SUFFIX,volna.top,Entertainment
 HOST-SUFFIX,vrchat.cloud,Entertainment
 HOST-SUFFIX,vrchat.com,Entertainment
 HOST-SUFFIX,vrchat.net,Entertainment
@@ -1852,6 +1874,7 @@ HOST-SUFFIX,wiisports.com,Entertainment
 HOST-SUFFIX,wiisportsresort.com,Entertainment
 HOST-SUFFIX,wiiugamepad.com,Entertainment
 HOST-SUFFIX,wiivc.net,Entertainment
+HOST-SUFFIX,wildriftesports.com,Entertainment
 HOST-SUFFIX,wimpmusic.com,Entertainment
 HOST-SUFFIX,wink.am,Entertainment
 HOST-SUFFIX,wink.ru,Entertainment

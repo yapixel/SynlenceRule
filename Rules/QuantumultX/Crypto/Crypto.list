@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # HOST: 9
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 409
-# TOTAL: 422
+# HOST-SUFFIX: 407
+# TOTAL: 420
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 HOST,bybit-exchange.github.io,Crypto
@@ -148,7 +148,6 @@ HOST-SUFFIX,chainbroker.io,Crypto
 HOST-SUFFIX,chainid.network,Crypto
 HOST-SUFFIX,chippay.com,Crypto
 HOST-SUFFIX,clearpool.finance,Crypto
-HOST-SUFFIX,cloudbet.com,Crypto
 HOST-SUFFIX,coin.dance,Crypto
 HOST-SUFFIX,coinalyze.net,Crypto
 HOST-SUFFIX,coinbase.com,Crypto
@@ -414,7 +413,6 @@ HOST-SUFFIX,wisecoin.com,Crypto
 HOST-SUFFIX,wiseid.com,Crypto
 HOST-SUFFIX,wisekey.com,Crypto
 HOST-SUFFIX,wisekey.com.hk,Crypto
-HOST-SUFFIX,wmtransfer.com,Crypto
 HOST-SUFFIX,wsot2022.com,Crypto
 HOST-SUFFIX,wynd.network,Crypto
 HOST-SUFFIX,wyndlabs.ai,Crypto

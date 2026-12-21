@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29198
+# DOMAIN-SUFFIX: 29228
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29431
+# TOTAL: 29461
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -2532,6 +2532,7 @@ payload:
   - DOMAIN-SUFFIX,arabysexy.mobi
   - DOMAIN-SUFFIX,aranzadi.es
   - DOMAIN-SUFFIX,arcadewank.com
+  - DOMAIN-SUFFIX,arcane.com
   - DOMAIN-SUFFIX,arcgis.com
   - DOMAIN-SUFFIX,arcgisonline.com
   - DOMAIN-SUFFIX,architectural-cadcam.com
@@ -3252,6 +3253,7 @@ payload:
   - DOMAIN-SUFFIX,bandag.com
   - DOMAIN-SUFFIX,bandcamp.com
   - DOMAIN-SUFFIX,bandisoft.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,bandpage.com
   - DOMAIN-SUFFIX,bandwagonhost.com
   - DOMAIN-SUFFIX,bang-dream.com
@@ -3419,7 +3421,9 @@ payload:
   - DOMAIN-SUFFIX,beaconevents.com
   - DOMAIN-SUFFIX,bearteach.com
   - DOMAIN-SUFFIX,beascoremodel.com
+  - DOMAIN-SUFFIX,beastgames.com
   - DOMAIN-SUFFIX,beastiegals.com
+  - DOMAIN-SUFFIX,beastphilanthropy.org
   - DOMAIN-SUFFIX,beastysexlinks.com
   - DOMAIN-SUFFIX,beastythumbs.com
   - DOMAIN-SUFFIX,beatbd.com
@@ -6426,6 +6430,7 @@ payload:
   - DOMAIN-SUFFIX,compass-system.com
   - DOMAIN-SUFFIX,compass-systems.com
   - DOMAIN-SUFFIX,compass.is
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,compileheart.com
   - DOMAIN-SUFFIX,componentkit.org
   - DOMAIN-SUFFIX,compose-spec.io
@@ -8572,6 +8577,7 @@ payload:
   - DOMAIN-SUFFIX,embs.org
   - DOMAIN-SUFFIX,emc.com
   - DOMAIN-SUFFIX,emcs.org
+  - DOMAIN-SUFFIX,emea-competitiveops.com
   - DOMAIN-SUFFIX,emerald.com
   - DOMAIN-SUFFIX,emergingsolutions.com
   - DOMAIN-SUFFIX,emilylau.org.hk
@@ -9560,6 +9566,7 @@ payload:
   - DOMAIN-SUFFIX,feacbooke.com
   - DOMAIN-SUFFIX,feacebook.com
   - DOMAIN-SUFFIX,feanonlinear.com
+  - DOMAIN-SUFFIX,feastables.com
   - DOMAIN-SUFFIX,featurecam.com
   - DOMAIN-SUFFIX,fecbbok.com
   - DOMAIN-SUFFIX,fecbooc.com
@@ -12299,6 +12306,7 @@ payload:
   - DOMAIN-SUFFIX,hexdocs.pm
   - DOMAIN-SUFFIX,hexieshe.com
   - DOMAIN-SUFFIX,hexieshe.xyz
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,hexxeh.net
   - DOMAIN-SUFFIX,hey.boo
   - DOMAIN-SUFFIX,heydoga.com
@@ -15167,6 +15175,7 @@ payload:
   - DOMAIN-SUFFIX,kktv.com.tw
   - DOMAIN-SUFFIX,kktv.me
   - DOMAIN-SUFFIX,klik.me
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,klip.me
   - DOMAIN-SUFFIX,kmdhyy.com
   - DOMAIN-SUFFIX,kmeleonbrowser.org
@@ -15882,6 +15891,7 @@ payload:
   - DOMAIN-SUFFIX,luke54.com
   - DOMAIN-SUFFIX,luke54.org
   - DOMAIN-SUFFIX,lululu.one
+  - DOMAIN-SUFFIX,lunchly.com
   - DOMAIN-SUFFIX,lunchwithpype.com
   - DOMAIN-SUFFIX,luoli.info
   - DOMAIN-SUFFIX,luotihg-tv.buzz
@@ -17550,6 +17560,9 @@ payload:
   - DOMAIN-SUFFIX,mradx.net
   - DOMAIN-SUFFIX,mray.club
   - DOMAIN-SUFFIX,mrbdsm.com
+  - DOMAIN-SUFFIX,mrbeast.store
+  - DOMAIN-SUFFIX,mrbeastburger.com
+  - DOMAIN-SUFFIX,mrbeastjobs.com
   - DOMAIN-SUFFIX,mrbonus.com
   - DOMAIN-SUFFIX,mrchewsasianbeaver.com
   - DOMAIN-SUFFIX,mrcong.com
@@ -20258,6 +20271,8 @@ payload:
   - DOMAIN-SUFFIX,playporngame.com
   - DOMAIN-SUFFIX,playporngames.com
   - DOMAIN-SUFFIX,playpornogames.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,plays.com.tw
   - DOMAIN-SUFFIX,playsexgames.xxx
   - DOMAIN-SUFFIX,playsexygame.com
@@ -21408,6 +21423,7 @@ payload:
   - DOMAIN-SUFFIX,rcl07.xyz
   - DOMAIN-SUFFIX,rclon.com
   - DOMAIN-SUFFIX,rd.com
+  - DOMAIN-SUFFIX,rdatasrv.net
   - DOMAIN-SUFFIX,rdb.ru
   - DOMAIN-SUFFIX,rdrom.ru
   - DOMAIN-SUFFIX,rds-yes.buzz
@@ -21667,6 +21683,7 @@ payload:
   - DOMAIN-SUFFIX,rferl.org
   - DOMAIN-SUFFIX,rfi.fr
   - DOMAIN-SUFFIX,rfi.my
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,rhodeislandbmw.com
   - DOMAIN-SUFFIX,rhyw.me
@@ -21683,19 +21700,25 @@ payload:
   - DOMAIN-SUFFIX,rimg.com.tw
   - DOMAIN-SUFFIX,rinvdh7.xyz
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.im
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,ripple.com
   - DOMAIN-SUFFIX,riseup.net
   - DOMAIN-SUFFIX,risextube.com
@@ -23221,6 +23244,7 @@ payload:
   - DOMAIN-SUFFIX,sonematic.net
   - DOMAIN-SUFFIX,sonemic.com
   - DOMAIN-SUFFIX,songjianjun.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,sonicbbs.cc
   - DOMAIN-SUFFIX,sonidodelaesperanza.org
   - DOMAIN-SUFFIX,sonorousporn.com
@@ -24283,6 +24307,7 @@ payload:
   - DOMAIN-SUFFIX,teachmyass.com
   - DOMAIN-SUFFIX,teachparentstech.org
   - DOMAIN-SUFFIX,teamamericany.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,teamneedforspeed.com
   - DOMAIN-SUFFIX,teamskeet.com
   - DOMAIN-SUFFIX,teamspeak-services.com
@@ -24383,6 +24408,7 @@ payload:
   - DOMAIN-SUFFIX,tellapart.com
   - DOMAIN-SUFFIX,tellme.pw
   - DOMAIN-SUFFIX,tellmewhygame.com
+  - DOMAIN-SUFFIX,tellstones.com
   - DOMAIN-SUFFIX,temetube.xyz
   - DOMAIN-SUFFIX,temp-mail.org
   - DOMAIN-SUFFIX,templatemonster.com
@@ -24552,6 +24578,7 @@ payload:
   - DOMAIN-SUFFIX,theleakbay.com
   - DOMAIN-SUFFIX,thelegendarystarfy.com
   - DOMAIN-SUFFIX,thelittleslush.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,theman.in
   - DOMAIN-SUFFIX,themarvelexperiencetour.com
   - DOMAIN-SUFFIX,themathsfactor.com
@@ -24559,6 +24586,7 @@ payload:
   - DOMAIN-SUFFIX,themercury.com.au
   - DOMAIN-SUFFIX,themessengeradelaide.com.au
   - DOMAIN-SUFFIX,themilfmovies.com
+  - DOMAIN-SUFFIX,themostdangerousgames.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thenationalpulse.com
   - DOMAIN-SUFFIX,thenewgirlspooping.com
@@ -25962,6 +25990,7 @@ payload:
   - DOMAIN-SUFFIX,vagrantup.com
   - DOMAIN-SUFFIX,valeursactuelles.com
   - DOMAIN-SUFFIX,valor.com.br
+  - DOMAIN-SUFFIX,valorantesports.com
   - DOMAIN-SUFFIX,valoreconomico.com.br
   - DOMAIN-SUFFIX,valorinveste.com
   - DOMAIN-SUFFIX,valorinveste.com.br
@@ -27454,6 +27483,7 @@ payload:
   - DOMAIN-SUFFIX,wildeberris.ru
   - DOMAIN-SUFFIX,wildfanny.com
   - DOMAIN-SUFFIX,wildfreevideos.com
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN-SUFFIX,wildxxxhardcore.com
   - DOMAIN-SUFFIX,wiley.com
   - DOMAIN-SUFFIX,wiliberes.ru

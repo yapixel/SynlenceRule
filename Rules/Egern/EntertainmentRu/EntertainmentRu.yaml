@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-28
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 33
-# TOTAL: 35
+# DOMAIN-SUFFIX: 34
+# TOTAL: 36
 # SOURCES: dlc
 
 domain_set:
@@ -44,5 +44,6 @@ domain_suffix_set:
   - trbcdn.net
   - tvigle.ru
   - viju.ru
+  - volna.top
   - wink.am
   - wink.ru

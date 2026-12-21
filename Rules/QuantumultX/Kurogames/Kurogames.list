@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-06-23
 # HOST-SUFFIX: 13
 # TOTAL: 13
-# SOURCES: dlc
+# SOURCES: dlc, lmfirefly
 
 HOST-SUFFIX,aki-game.com,Kurogames
 HOST-SUFFIX,aki-game.net,Kurogames

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-22
+# UPSTREAM: 2026-12-22
 # DOMAIN: 103
-# DOMAIN-SUFFIX: 29228
-# TOTAL: 29331
+# DOMAIN-SUFFIX: 29229
+# TOTAL: 29332
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -26701,6 +26701,7 @@ payload:
   - '+.voicettank.org'
   - '+.vokevr.com'
   - '+.vol.moe'
+  - '+.volna.top'
   - '+.volvo'
   - '+.volvo-truck.nl'
   - '+.volvo.ca'

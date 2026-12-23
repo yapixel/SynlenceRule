@@ -845,9 +845,9 @@
   "upstream": "2026-12-16"
  },
  "Baidu": {
-  "rules_hash": "16238552c2334fe0",
-  "updated": "2026-12-02",
-  "upstream": "2026-10-27"
+  "rules_hash": "27436c7a335cb1a5",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "Baishancloud": {
   "rules_hash": "324afac3f302d687",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "1fa85e9d4a063d58",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "c1e9fa1c5bc7054b",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "68589edf1690b9a7",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "809b60a8fcb63e63",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "3a031fb4912d2040",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "2e9026387dc6cf75",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "53e6cf486d2ccf9b",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "b6d1bb73147e698b",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "237708f692a6e6e4",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "ef5065f6ea469d1e",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -3770,9 +3770,9 @@
   "upstream": "2024-08-07"
  },
  "HuYa": {
-  "rules_hash": "41d95e696e734c0a",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "18f3a96e08d9fadc",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "HuaShuTV": {
   "rules_hash": "f2713e1db398a4f7",
@@ -6385,9 +6385,9 @@
   "upstream": "2026-04-28"
  },
  "Qihoo360": {
-  "rules_hash": "84841528020bc97d",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "064656c6468c8837",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "Qimao": {
   "rules_hash": "21910ef67ff1ab84",
@@ -7505,9 +7505,9 @@
   "upstream": "2026-06-16"
  },
  "TaiheMusic": {
-  "rules_hash": "9e2de9d3334c0bd9",
-  "updated": "2026-10-27",
-  "upstream": "2026-10-27"
+  "rules_hash": "7ce499f6fdaaed54",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "Tailscale": {
   "rules_hash": "b3426b72805a6a2e",

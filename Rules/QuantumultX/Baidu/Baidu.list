@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 287
-# TOTAL: 287
+# UPDATED: 2026-12-23
+# UPSTREAM: 2026-12-23
+# HOST-SUFFIX: 291
+# TOTAL: 291
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 HOST-SUFFIX,17swan.com,Baidu
@@ -14,6 +14,7 @@ HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
 HOST-SUFFIX,911dns.cn,Baidu
 HOST-SUFFIX,911dns.com.cn,Baidu
+HOST-SUFFIX,91q.com,Baidu
 HOST-SUFFIX,aicdn.work,Baidu
 HOST-SUFFIX,aipage.com,Baidu
 HOST-SUFFIX,aiqicha.cn,Baidu
@@ -225,11 +226,14 @@ HOST-SUFFIX,sanguows.com,Baidu
 HOST-SUFFIX,searchcraft.cn,Baidu
 HOST-SUFFIX,sg.work,Baidu
 HOST-SUFFIX,shifen.com,Baidu
+HOST-SUFFIX,showstart.com,Baidu
 HOST-SUFFIX,siteapp-static.com,Baidu
 HOST-SUFFIX,smartapps.cn,Baidu
 HOST-SUFFIX,submusic.cn,Baidu
 HOST-SUFFIX,swan366.com,Baidu
 HOST-SUFFIX,taihe.com,Baidu
+HOST-SUFFIX,taihemusic.cn,Baidu
+HOST-SUFFIX,th-music.com,Baidu
 HOST-SUFFIX,tieba.com,Baidu
 HOST-SUFFIX,tiebaimg.com,Baidu
 HOST-SUFFIX,tradaquan.com,Baidu

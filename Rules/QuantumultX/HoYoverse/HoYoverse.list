@@ -7,7 +7,7 @@
 # UPSTREAM: 2026-10-27
 # HOST-SUFFIX: 12
 # TOTAL: 12
-# SOURCES: dlc, fork, lmfirefly
+# SOURCES: dlc, fork
 
 HOST-SUFFIX,genshinimpact.com,HoYoverse
 HOST-SUFFIX,honkaiimpact3.com,HoYoverse

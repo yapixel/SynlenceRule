@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 287
-# TOTAL: 287
+# UPDATED: 2026-12-23
+# UPSTREAM: 2026-12-23
+# DOMAIN-SUFFIX: 291
+# TOTAL: 291
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 payload:
@@ -15,6 +15,7 @@ payload:
   - '+.91.com'
   - '+.911dns.cn'
   - '+.911dns.com.cn'
+  - '+.91q.com'
   - '+.aicdn.work'
   - '+.aipage.com'
   - '+.aiqicha.cn'
@@ -226,11 +227,14 @@ payload:
   - '+.searchcraft.cn'
   - '+.sg.work'
   - '+.shifen.com'
+  - '+.showstart.com'
   - '+.siteapp-static.com'
   - '+.smartapps.cn'
   - '+.submusic.cn'
   - '+.swan366.com'
   - '+.taihe.com'
+  - '+.taihemusic.cn'
+  - '+.th-music.com'
   - '+.tieba.com'
   - '+.tiebaimg.com'
   - '+.tradaquan.com'

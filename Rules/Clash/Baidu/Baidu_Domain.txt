@@ -3,6 +3,7 @@
 +.91.com
 +.911dns.cn
 +.911dns.com.cn
++.91q.com
 +.aicdn.work
 +.aipage.com
 +.aiqicha.cn
@@ -214,11 +215,14 @@
 +.searchcraft.cn
 +.sg.work
 +.shifen.com
++.showstart.com
 +.siteapp-static.com
 +.smartapps.cn
 +.submusic.cn
 +.swan366.com
 +.taihe.com
++.taihemusic.cn
++.th-music.com
 +.tieba.com
 +.tiebaimg.com
 +.tradaquan.com

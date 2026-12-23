@@ -9,7 +9,6 @@
 +.360chou.com
 +.360daikuan.com
 +.360dlcdn.com
-+.360doc.com
 +.360huzhubao.com
 +.360jie.com
 +.360jinrong.net
@@ -88,7 +87,6 @@
 +.starworldgames.com
 +.theworld.cn
 +.urlqh.cn
-+.useso.com
 +.warsaga.cn
 +.wggames.cn
 +.worldofship.cn

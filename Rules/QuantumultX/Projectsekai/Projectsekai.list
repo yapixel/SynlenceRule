@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-02-01
 # HOST-SUFFIX: 2
 # TOTAL: 2
-# SOURCES: dlc
+# SOURCES: dlc, lmfirefly
 
 HOST-SUFFIX,pjsekai.sega.jp,Projectsekai
 HOST-SUFFIX,sekai.colorfulpalette.org,Projectsekai

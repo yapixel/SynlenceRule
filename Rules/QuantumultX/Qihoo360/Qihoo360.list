@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qihoo360 相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# HOST-SUFFIX: 112
-# TOTAL: 112
-# SOURCES: dlc, lmfirefly
+# UPDATED: 2026-12-23
+# UPSTREAM: 2026-12-23
+# HOST-SUFFIX: 110
+# TOTAL: 110
+# SOURCES: dlc
 
 HOST-SUFFIX,360-api.cn,Qihoo360
 HOST-SUFFIX,360-g.cn,Qihoo360
@@ -19,7 +19,6 @@ HOST-SUFFIX,360.net,Qihoo360
 HOST-SUFFIX,360chou.com,Qihoo360
 HOST-SUFFIX,360daikuan.com,Qihoo360
 HOST-SUFFIX,360dlcdn.com,Qihoo360
-HOST-SUFFIX,360doc.com,Qihoo360
 HOST-SUFFIX,360huzhubao.com,Qihoo360
 HOST-SUFFIX,360jie.com,Qihoo360
 HOST-SUFFIX,360jinrong.net,Qihoo360
@@ -98,7 +97,6 @@ HOST-SUFFIX,sou.com,Qihoo360
 HOST-SUFFIX,starworldgames.com,Qihoo360
 HOST-SUFFIX,theworld.cn,Qihoo360
 HOST-SUFFIX,urlqh.cn,Qihoo360
-HOST-SUFFIX,useso.com,Qihoo360
 HOST-SUFFIX,warsaga.cn,Qihoo360
 HOST-SUFFIX,wggames.cn,Qihoo360
 HOST-SUFFIX,worldofship.cn,Qihoo360

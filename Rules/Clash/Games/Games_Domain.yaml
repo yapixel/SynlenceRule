@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 CategoryGames!cn（DLC @cn 属性分类：游戏）
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 95
-# DOMAIN-SUFFIX: 806
-# TOTAL: 901
+# DOMAIN-SUFFIX: 807
+# TOTAL: 902
 # SOURCES: dlc
 
 payload:
@@ -733,6 +733,7 @@ payload:
   - '+.starcraft2.com'
   - '+.starfox.com'
   - '+.stargazer-games.com'
+  - '+.starrails.com'
   - '+.starwarsbattlefront.com'
   - '+.starwarsbattlefront2.com'
   - '+.starwarsfallenorder.com'

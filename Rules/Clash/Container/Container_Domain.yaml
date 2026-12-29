@@ -2,13 +2,14 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 容器与云原生
-# UPDATED: 2026-12-01
-# UPSTREAM: 2023-02-23
-# DOMAIN-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 # SOURCES: dlc
 
 payload:
+  - '+.azurecr.cn'
   - '+.azurecr.io'
   - '+.docker.io'
   - '+.ecr.aws'

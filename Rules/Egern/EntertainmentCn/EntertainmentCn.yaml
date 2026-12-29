@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 877
+# DOMAIN-SUFFIX: 888
 # URL-REGEX: 1
-# TOTAL: 890
+# TOTAL: 901
 # SOURCES: dlc
 
 domain_set:
@@ -124,6 +124,12 @@ domain_suffix_set:
   - aligames.com
   - aliwx.com.cn
   - aliwx.net
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsapp.cn
+  - allsaintsm.com
+  - allsaintsmusic.com
   - amemv.cn
   - amemv.com
   - amemv.net
@@ -137,6 +143,11 @@ domain_suffix_set:
   - arcaea.cn
   - arknights.com
   - arknights.com.cn
+  - asofme.cn
+  - asofme.com
+  - asofone.cn
+  - asofone.com
+  - asofone.xyz
   - astral-vector.com
   - atianqi.com
   - awemeughun.com

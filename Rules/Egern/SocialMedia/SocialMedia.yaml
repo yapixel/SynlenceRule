@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 CategorySocialMedia!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-08-19
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 603
-# TOTAL: 607
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 605
+# TOTAL: 610
 # SOURCES: dlc
 
 domain_set:
@@ -14,6 +14,7 @@ domain_set:
   - fbcdn-a.akamaihd.net
   - licdn.cn.cdn20.com
   - linkedin.sc.omtrdc.net
+  - o30969.ingest.us.sentry.io
 domain_suffix_set:
   - 9ineverse.com
   - aboutfacebook.com
@@ -26,6 +27,7 @@ domain_suffix_set:
   - acheterfollowersinstagram.com
   - ads-twitter.com
   - advancediddetection.com
+  - alive.bar
   - apiok.ru
   - askfacebook.net
   - askfacebook.org
@@ -570,6 +572,7 @@ domain_suffix_set:
   - twvid.com
   - userapi.com
   - userapi.ru
+  - utopia.cool
   - viewpointsfromfacebook.com
   - vine.co
   - vk-analytics.ru

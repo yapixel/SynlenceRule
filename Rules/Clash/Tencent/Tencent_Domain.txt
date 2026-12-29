@@ -1805,6 +1805,7 @@
 +.tencentcloudlab.com
 +.tencentcloudlive.cn
 +.tencentcloudlive.com
++.tencentcloudmaas.com
 +.tencentcloudmarket.com
 +.tencentcloudmq.cn
 +.tencentcloudmq.com
@@ -1893,6 +1894,7 @@
 +.tencentlink.com
 +.tencentlkfz.com
 +.tencentlog.com
++.tencentmaas.com
 +.tencentmdb.cn
 +.tencentmdb.com
 +.tencentmdb.com.cn

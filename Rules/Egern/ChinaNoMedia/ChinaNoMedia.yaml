@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108286
+# DOMAIN-SUFFIX: 108304
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 108343
+# TOTAL: 108361
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 no_resolve: true
@@ -10539,6 +10539,10 @@ domain_suffix_set:
   - allrace.com
   - allred.vip
   - allsafeip.com
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsm.com
   - allsaintsmusic.com
   - allschool.com
   - allschoolcdn.com
@@ -11782,6 +11786,9 @@ domain_suffix_set:
   - aso114.com
   - aso120.com
   - asoasm.com
+  - asofme.com
+  - asofone.com
+  - asofone.xyz
   - asosde.com
   - asosoaiid.com
   - asp168.com
@@ -12651,6 +12658,7 @@ domain_suffix_set:
   - baiduxiaodai.com
   - baiduxiaoshuo.com
   - baiduyangguang.org
+  - baiduyijian.com
   - baiduyun.com
   - baiduyun.wiki
   - baiduyuncdn.com
@@ -17995,6 +18003,7 @@ domain_suffix_set:
   - cddscj.com
   - cddsgk.com
   - cddwlkj.com
+  - cddyjy.com
   - cdeaa.com
   - cdedu.com
   - cdeledu.com
@@ -18729,6 +18738,7 @@ domain_suffix_set:
   - cgris.net
   - cgrpark.com
   - cgrzzl.com
+  - cgsan.com
   - cgsec.com
   - cgsfusion.com
   - cgsoft.net
@@ -25169,6 +25179,7 @@ domain_suffix_set:
   - cys.world
   - cysq.com
   - cystool.com
+  - cysuo.com
   - cyswkj.com
   - cyswxa.com
   - cysy-cn.com
@@ -28329,6 +28340,7 @@ domain_suffix_set:
   - doubanio.com
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubaozhidao.com
@@ -55105,6 +55117,7 @@ domain_suffix_set:
   - kdclub.net
   - kdcnu.com
   - kdf.ink
+  - kdgalaxy.com
   - kdgcsoft.com
   - kdhaf.com
   - kdhj-edu.net
@@ -59855,6 +59868,7 @@ domain_suffix_set:
   - lousj.com
   - lousw.com
   - louyue.com
+  - lovart.ai
   - lovcuty.com
   - love-freedom.com
   - love-math-edu.com
@@ -62480,6 +62494,7 @@ domain_suffix_set:
   - mengso.com
   - mengte.online
   - mengtian.com
+  - mengtuoshi.wang
   - mengxiang.com
   - mengxiangeka.com
   - mengxintianxia.com
@@ -71634,6 +71649,7 @@ domain_suffix_set:
   - qianwanku.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - qianxiangbank.com
   - qianxibj.net
   - qianximiye.com
@@ -72551,6 +72567,7 @@ domain_suffix_set:
   - qq.md
   - qq.net
   - qq.travel
+  - qq.wang
   - qq.zone
   - qq11999.com
   - qq123.xin
@@ -85024,6 +85041,7 @@ domain_suffix_set:
   - tencentcloudipv6.com
   - tencentcloudlab.com
   - tencentcloudlive.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudmq.com
   - tencentcloudns.com
@@ -88002,6 +88020,7 @@ domain_suffix_set:
   - txgirl2.com
   - txhttpdns.net
   - txhy1699.com
+  - txidc.wang
   - txie.club
   - txitech.com
   - txjhqh.com
@@ -90687,7 +90706,6 @@ domain_suffix_set:
   - wanfudaluye.com
   - wanfukang.cc
   - wanfuqianqiu.com
-  - wang
   - wang-li.com
   - wang-nan.com
   - wang-russell.cc

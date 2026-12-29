@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 138
-# TOTAL: 140
+# DOMAIN-SUFFIX: 145
+# TOTAL: 147
 # SOURCES: dlc
 
 domain_set:
@@ -26,6 +26,7 @@ domain_suffix_set:
   - building.fun
   - butterfly-static.cn
   - butterflyai.cn
+  - chat.baidu.com
   - chatglm.cn
   - chatterfly.cn
   - chatterfly.tencent.com
@@ -54,6 +55,7 @@ domain_suffix_set:
   - diandianlife.top
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doudou.com
@@ -96,7 +98,9 @@ domain_suffix_set:
   - miaoyanai.com
   - mimo.mi.com
   - mimo.xiaomi.com
+  - minimax.cn
   - minimaxi.com
+  - modelscope.cn
   - moonshot.cn
   - myparallelstory.com
   - n.cn
@@ -110,6 +114,7 @@ domain_suffix_set:
   - qianwen.aliyun.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - rwkv.cn
   - rwkv.com
   - safeskill.cn
@@ -120,6 +125,7 @@ domain_suffix_set:
   - sensenova.cn
   - sensetime.com
   - shunjing.xin
+  - siliconflow.cn
   - skillhub.cn
   - sleeplesshorizon.cn
   - stepfun.com
@@ -142,6 +148,7 @@ domain_suffix_set:
   - xiezuocat.com
   - xinghuo.xfyun.cn
   - xingyeai.com
+  - yiyan.baidu.com
   - yoma.cn
   - yuanbao.tencent.com
   - yuanqi.tencent.com

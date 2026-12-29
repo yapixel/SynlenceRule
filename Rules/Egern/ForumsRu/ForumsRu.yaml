@@ -2,15 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯论坛类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-19
-# DOMAIN-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 # SOURCES: dlc
 
 domain_suffix_set:
   - dtf.ru
   - joyreactor.cc
+  - li.ru
+  - liveinternet.ru
   - opennet.dev
   - opennet.ru
   - pikabu.ru

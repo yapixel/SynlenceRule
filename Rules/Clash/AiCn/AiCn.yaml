@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 138
-# TOTAL: 140
+# DOMAIN-SUFFIX: 145
+# TOTAL: 147
 # SOURCES: dlc
 
 payload:
@@ -25,6 +25,7 @@ payload:
   - DOMAIN-SUFFIX,building.fun
   - DOMAIN-SUFFIX,butterfly-static.cn
   - DOMAIN-SUFFIX,butterflyai.cn
+  - DOMAIN-SUFFIX,chat.baidu.com
   - DOMAIN-SUFFIX,chatglm.cn
   - DOMAIN-SUFFIX,chatterfly.cn
   - DOMAIN-SUFFIX,chatterfly.tencent.com
@@ -53,6 +54,7 @@ payload:
   - DOMAIN-SUFFIX,diandianlife.top
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,doudou.com
@@ -95,7 +97,9 @@ payload:
   - DOMAIN-SUFFIX,miaoyanai.com
   - DOMAIN-SUFFIX,mimo.mi.com
   - DOMAIN-SUFFIX,mimo.xiaomi.com
+  - DOMAIN-SUFFIX,minimax.cn
   - DOMAIN-SUFFIX,minimaxi.com
+  - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,moonshot.cn
   - DOMAIN-SUFFIX,myparallelstory.com
   - DOMAIN-SUFFIX,n.cn
@@ -109,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
+  - DOMAIN-SUFFIX,qianwenaiapi.com
   - DOMAIN-SUFFIX,rwkv.cn
   - DOMAIN-SUFFIX,rwkv.com
   - DOMAIN-SUFFIX,safeskill.cn
@@ -119,6 +124,7 @@ payload:
   - DOMAIN-SUFFIX,sensenova.cn
   - DOMAIN-SUFFIX,sensetime.com
   - DOMAIN-SUFFIX,shunjing.xin
+  - DOMAIN-SUFFIX,siliconflow.cn
   - DOMAIN-SUFFIX,skillhub.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
   - DOMAIN-SUFFIX,stepfun.com
@@ -141,6 +147,7 @@ payload:
   - DOMAIN-SUFFIX,xiezuocat.com
   - DOMAIN-SUFFIX,xinghuo.xfyun.cn
   - DOMAIN-SUFFIX,xingyeai.com
+  - DOMAIN-SUFFIX,yiyan.baidu.com
   - DOMAIN-SUFFIX,yoma.cn
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com

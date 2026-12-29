@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7520
-# TOTAL: 7573
+# DOMAIN-SUFFIX: 7541
+# TOTAL: 7594
 # SOURCES: dlc
 
 payload:
@@ -1234,6 +1234,7 @@ payload:
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecr-test.cn
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azuredatabricks.net
   - DOMAIN-SUFFIX,azuredevopslaunch.com
   - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -3377,6 +3378,7 @@ payload:
   - DOMAIN-SUFFIX,google-syndication.com
   - DOMAIN-SUFFIX,google.ad
   - DOMAIN-SUFFIX,google.ae
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,google.al
   - DOMAIN-SUFFIX,google.am
   - DOMAIN-SUFFIX,google.as
@@ -4169,6 +4171,7 @@ payload:
   - DOMAIN-SUFFIX,instaplayer.net
   - DOMAIN-SUFFIX,instastyle.tv
   - DOMAIN-SUFFIX,instgram.com
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,intagram.com
   - DOMAIN-SUFFIX,intagrm.com
   - DOMAIN-SUFFIX,intc.com
@@ -5952,6 +5955,7 @@ payload:
   - DOMAIN-SUFFIX,reg.com
   - DOMAIN-SUFFIX,reg.ru
   - DOMAIN-SUFFIX,registeridm.com
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,relateiq.com
   - DOMAIN-SUFFIX,renderingtoolkit.org
   - DOMAIN-SUFFIX,renovacionoffice.com
@@ -6397,6 +6401,8 @@ payload:
   - DOMAIN-SUFFIX,sun.com
   - DOMAIN-SUFFIX,sundanceignite2016.com
   - DOMAIN-SUFFIX,sundayready.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,supersrv.de
   - DOMAIN-SUFFIX,support-uber.com
   - DOMAIN-SUFFIX,supportfacebook.com
@@ -6964,6 +6970,7 @@ payload:
   - DOMAIN-SUFFIX,wifiman.com
   - DOMAIN-SUFFIX,windows
   - DOMAIN-SUFFIX,windows-int.net
+  - DOMAIN-SUFFIX,windows-ppe.net
   - DOMAIN-SUFFIX,windows.com
   - DOMAIN-SUFFIX,windows.net
   - DOMAIN-SUFFIX,windows.nl
@@ -7414,11 +7421,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -7436,6 +7448,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -7449,6 +7462,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -7481,6 +7495,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
@@ -7489,8 +7504,10 @@ payload:
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -7501,6 +7518,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu
@@ -7542,6 +7560,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubecisco.com
   - DOMAIN-SUFFIX,youtubeeducation.com
   - DOMAIN-SUFFIX,youtubefanfest.com
@@ -7554,6 +7573,8 @@ payload:
   - DOMAIN-SUFFIX,youtubego.in
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
+  - DOMAIN-SUFFIX,youtubemusic.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,ypncdn.com
   - DOMAIN-SUFFIX,yt.be
   - DOMAIN-SUFFIX,ytimg.com

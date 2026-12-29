@@ -5,6 +5,7 @@
 +.911dns.com.cn
 +.91q.com
 +.aicdn.work
++.aipage.cn
 +.aipage.com
 +.aiqicha.cn
 +.aiqicha.com
@@ -55,6 +56,7 @@
 +.baiduxiaodai.cn
 +.baiduxiaodai.com
 +.baiduyangguang.org
++.baiduyijian.com
 +.baiduyuncdn.cn
 +.baiduyuncdn.com
 +.baiduyuncdn.net
@@ -116,6 +118,7 @@
 +.cloudajs.org
 +.combofin.com
 +.content4ads.com
++.cysuo.com
 +.daoru.in
 +.data-schema.org.cn
 +.dlnel.com

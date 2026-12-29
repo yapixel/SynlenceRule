@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 108286
-# TOTAL: 108292
+# DOMAIN-SUFFIX: 108304
+# TOTAL: 108310
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 payload:
@@ -10531,6 +10531,10 @@ payload:
   - '+.allrace.com'
   - '+.allred.vip'
   - '+.allsafeip.com'
+  - '+.allsaints.group'
+  - '+.allsaints.site'
+  - '+.allsaints.tv'
+  - '+.allsaintsm.com'
   - '+.allsaintsmusic.com'
   - '+.allschool.com'
   - '+.allschoolcdn.com'
@@ -11774,6 +11778,9 @@ payload:
   - '+.aso114.com'
   - '+.aso120.com'
   - '+.asoasm.com'
+  - '+.asofme.com'
+  - '+.asofone.com'
+  - '+.asofone.xyz'
   - '+.asosde.com'
   - '+.asosoaiid.com'
   - '+.asp168.com'
@@ -12643,6 +12650,7 @@ payload:
   - '+.baiduxiaodai.com'
   - '+.baiduxiaoshuo.com'
   - '+.baiduyangguang.org'
+  - '+.baiduyijian.com'
   - '+.baiduyun.com'
   - '+.baiduyun.wiki'
   - '+.baiduyuncdn.com'
@@ -17987,6 +17995,7 @@ payload:
   - '+.cddscj.com'
   - '+.cddsgk.com'
   - '+.cddwlkj.com'
+  - '+.cddyjy.com'
   - '+.cdeaa.com'
   - '+.cdedu.com'
   - '+.cdeledu.com'
@@ -18721,6 +18730,7 @@ payload:
   - '+.cgris.net'
   - '+.cgrpark.com'
   - '+.cgrzzl.com'
+  - '+.cgsan.com'
   - '+.cgsec.com'
   - '+.cgsfusion.com'
   - '+.cgsoft.net'
@@ -25161,6 +25171,7 @@ payload:
   - '+.cys.world'
   - '+.cysq.com'
   - '+.cystool.com'
+  - '+.cysuo.com'
   - '+.cyswkj.com'
   - '+.cyswxa.com'
   - '+.cysy-cn.com'
@@ -28321,6 +28332,7 @@ payload:
   - '+.doubanio.com'
   - '+.doubao-dev.com'
   - '+.doubao.com'
+  - '+.doubao.link'
   - '+.doubaoapps.com'
   - '+.doubaocdn.com'
   - '+.doubaozhidao.com'
@@ -55097,6 +55109,7 @@ payload:
   - '+.kdclub.net'
   - '+.kdcnu.com'
   - '+.kdf.ink'
+  - '+.kdgalaxy.com'
   - '+.kdgcsoft.com'
   - '+.kdhaf.com'
   - '+.kdhj-edu.net'
@@ -59847,6 +59860,7 @@ payload:
   - '+.lousj.com'
   - '+.lousw.com'
   - '+.louyue.com'
+  - '+.lovart.ai'
   - '+.lovcuty.com'
   - '+.love-freedom.com'
   - '+.love-math-edu.com'
@@ -62472,6 +62486,7 @@ payload:
   - '+.mengso.com'
   - '+.mengte.online'
   - '+.mengtian.com'
+  - '+.mengtuoshi.wang'
   - '+.mengxiang.com'
   - '+.mengxiangeka.com'
   - '+.mengxintianxia.com'
@@ -71626,6 +71641,7 @@ payload:
   - '+.qianwanku.com'
   - '+.qianwen.com'
   - '+.qianwenai.com'
+  - '+.qianwenaiapi.com'
   - '+.qianxiangbank.com'
   - '+.qianxibj.net'
   - '+.qianximiye.com'
@@ -72543,6 +72559,7 @@ payload:
   - '+.qq.md'
   - '+.qq.net'
   - '+.qq.travel'
+  - '+.qq.wang'
   - '+.qq.zone'
   - '+.qq11999.com'
   - '+.qq123.xin'
@@ -85016,6 +85033,7 @@ payload:
   - '+.tencentcloudipv6.com'
   - '+.tencentcloudlab.com'
   - '+.tencentcloudlive.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudmq.com'
   - '+.tencentcloudns.com'
@@ -87994,6 +88012,7 @@ payload:
   - '+.txgirl2.com'
   - '+.txhttpdns.net'
   - '+.txhy1699.com'
+  - '+.txidc.wang'
   - '+.txie.club'
   - '+.txitech.com'
   - '+.txjhqh.com'
@@ -90679,7 +90698,6 @@ payload:
   - '+.wanfudaluye.com'
   - '+.wanfukang.cc'
   - '+.wanfuqianqiu.com'
-  - '+.wang'
   - '+.wang-li.com'
   - '+.wang-nan.com'
   - '+.wang-russell.cc'

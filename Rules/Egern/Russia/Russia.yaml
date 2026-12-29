@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 905
-# TOTAL: 907
+# DOMAIN-SUFFIX: 907
+# TOTAL: 909
 # SOURCES: dlc
 
 domain_set:
@@ -389,6 +389,7 @@ domain_suffix_set:
   - maritimebank.com
   - mcc250.pub.3gppnetwork.org
   - mcs.st
+  - mediascope.net
   - medrocket.me
   - medsi.com
   - medsi.pro
@@ -842,6 +843,7 @@ domain_suffix_set:
   - xn--p1ai
   - ya.cc
   - yadi.sk
+  - yadro.com
   - yads.tech
   - yandex
   - yandex-ad.cn

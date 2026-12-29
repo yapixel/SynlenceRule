@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24164
-# TOTAL: 24303
+# DOMAIN-SUFFIX: 24188
+# TOTAL: 24327
 # SOURCES: dlc
 
 payload:
@@ -1451,6 +1451,7 @@ payload:
   - '+.alienware.se'
   - '+.alienware.us'
   - '+.alive-project.com'
+  - '+.alive.bar'
   - '+.aliveipc.com'
   - '+.aliveitsm.com'
   - '+.aliveprofiler.com'
@@ -9647,6 +9648,7 @@ payload:
   - '+.google-syndication.com'
   - '+.google.ad'
   - '+.google.ae'
+  - '+.google.ai'
   - '+.google.al'
   - '+.google.am'
   - '+.google.as'
@@ -11645,6 +11647,7 @@ payload:
   - '+.instgram.com'
   - '+.instituteofwar.org'
   - '+.insuyo.xyz'
+  - '+.int-azure-api.net'
   - '+.intagram.com'
   - '+.intagrm.com'
   - '+.intc.com'
@@ -15180,6 +15183,7 @@ payload:
   - '+.namethatporn.com'
   - '+.namethatpornad.com'
   - '+.nan-net.com'
+  - '+.nano.org'
   - '+.nantobank.co.jp'
   - '+.naoconto.com'
   - '+.napiszex.com'
@@ -18193,6 +18197,7 @@ payload:
   - '+.regiongold.com'
   - '+.registerhulu.com'
   - '+.registeridm.com'
+  - '+.regprivate.ru'
   - '+.reiporno.com'
   - '+.relateiq.com'
   - '+.remirepo.net'
@@ -19909,6 +19914,7 @@ payload:
   - '+.starott.com'
   - '+.starp2p.com'
   - '+.starplus.com'
+  - '+.starrails.com'
   - '+.starship-ent.com'
   - '+.starsze.icu'
   - '+.start.com'
@@ -19978,6 +19984,7 @@ payload:
   - '+.steelbrick.com'
   - '+.steemit.com'
   - '+.steezylist.com'
+  - '+.stel.com'
   - '+.stellasora.global'
   - '+.stellasora.jp'
   - '+.stepdaughter.love'
@@ -21424,6 +21431,7 @@ payload:
   - '+.usvimosquito.com'
   - '+.usvimosquitoproject.com'
   - '+.utdstc.com'
+  - '+.utopia.cool'
   - '+.uug22.com'
   - '+.uug23.com'
   - '+.uug25.com'
@@ -21464,6 +21472,7 @@ payload:
   - '+.v0.dev'
   - '+.v2ex.co'
   - '+.v2ex.com'
+  - '+.v2ex.pro'
   - '+.v2fly.org'
   - '+.v2ph.com'
   - '+.v2ray.com'
@@ -22764,6 +22773,7 @@ payload:
   - '+.wimpmusic.com'
   - '+.windows'
   - '+.windows-int.net'
+  - '+.windows-ppe.net'
   - '+.windows.com'
   - '+.windows.net'
   - '+.windows.nl'
@@ -23958,11 +23968,16 @@ payload:
   - '+.youtube.co.id'
   - '+.youtube.co.il'
   - '+.youtube.co.in'
+  - '+.youtube.co.it'
   - '+.youtube.co.jp'
   - '+.youtube.co.ke'
   - '+.youtube.co.kr'
   - '+.youtube.co.ma'
+  - '+.youtube.co.me'
+  - '+.youtube.co.ni'
+  - '+.youtube.co.nl'
   - '+.youtube.co.nz'
+  - '+.youtube.co.rs'
   - '+.youtube.co.th'
   - '+.youtube.co.tz'
   - '+.youtube.co.ug'
@@ -23980,6 +23995,7 @@ payload:
   - '+.youtube.com.br'
   - '+.youtube.com.by'
   - '+.youtube.com.co'
+  - '+.youtube.com.cy'
   - '+.youtube.com.do'
   - '+.youtube.com.ec'
   - '+.youtube.com.ee'
@@ -23993,6 +24009,7 @@ payload:
   - '+.youtube.com.hr'
   - '+.youtube.com.jm'
   - '+.youtube.com.jo'
+  - '+.youtube.com.kh'
   - '+.youtube.com.kw'
   - '+.youtube.com.lb'
   - '+.youtube.com.lv'
@@ -24025,6 +24042,7 @@ payload:
   - '+.youtube.cz'
   - '+.youtube.de'
   - '+.youtube.dk'
+  - '+.youtube.ec'
   - '+.youtube.ee'
   - '+.youtube.es'
   - '+.youtube.fi'
@@ -24033,8 +24051,10 @@ payload:
   - '+.youtube.gr'
   - '+.youtube.gt'
   - '+.youtube.hk'
+  - '+.youtube.hn'
   - '+.youtube.hr'
   - '+.youtube.hu'
+  - '+.youtube.id'
   - '+.youtube.ie'
   - '+.youtube.in'
   - '+.youtube.iq'
@@ -24045,6 +24065,7 @@ payload:
   - '+.youtube.kr'
   - '+.youtube.kz'
   - '+.youtube.la'
+  - '+.youtube.li'
   - '+.youtube.lk'
   - '+.youtube.lt'
   - '+.youtube.lu'
@@ -24086,6 +24107,7 @@ payload:
   - '+.youtube.ug'
   - '+.youtube.uy'
   - '+.youtube.vn'
+  - '+.youtubebrandcast.com'
   - '+.youtubecisco.com'
   - '+.youtubeeducation.com'
   - '+.youtubefanfest.com'
@@ -24098,6 +24120,8 @@ payload:
   - '+.youtubego.in'
   - '+.youtubekids.com'
   - '+.youtubemobilesupport.com'
+  - '+.youtubemusic.com'
+  - '+.youtubetv.com'
   - '+.youwuss.com'
   - '+.youx.xxx'
   - '+.youyu.services'

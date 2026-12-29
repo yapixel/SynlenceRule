@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qcloud 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-04
-# DOMAIN-SUFFIX: 287
-# TOTAL: 287
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 289
+# TOTAL: 289
 # SOURCES: dlc
 
 payload:
@@ -235,6 +235,7 @@ payload:
   - '+.tencentcloudapi.com'
   - '+.tencentcloudclub.com'
   - '+.tencentcloudcr.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudns.com'
   - '+.tencentcloudsec.com'
@@ -253,6 +254,7 @@ payload:
   - '+.tencentelasticsearch.com'
   - '+.tencentid.com'
   - '+.tencentidentity.com'
+  - '+.tencentmaas.com'
   - '+.tencentproxy.com'
   - '+.tencentrio.com'
   - '+.tencenttid.com'

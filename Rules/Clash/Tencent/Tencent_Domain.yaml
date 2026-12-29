@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 腾讯
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/2a/b1/a32ab1e5-cd01-25e3-723a-d8fd05d35089/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-28
-# DOMAIN-SUFFIX: 2601
-# TOTAL: 2601
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 2603
+# TOTAL: 2603
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 payload:
@@ -1817,6 +1817,7 @@ payload:
   - '+.tencentcloudlab.com'
   - '+.tencentcloudlive.cn'
   - '+.tencentcloudlive.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudmq.cn'
   - '+.tencentcloudmq.com'
@@ -1905,6 +1906,7 @@ payload:
   - '+.tencentlink.com'
   - '+.tencentlkfz.com'
   - '+.tencentlog.com'
+  - '+.tencentmaas.com'
   - '+.tencentmdb.cn'
   - '+.tencentmdb.com'
   - '+.tencentmdb.com.cn'

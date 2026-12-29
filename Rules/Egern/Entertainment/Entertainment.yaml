@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# DOMAIN: 224
-# DOMAIN-SUFFIX: 1896
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN: 230
+# DOMAIN-SUFFIX: 1908
 # URL-REGEX: 10
-# TOTAL: 2130
+# TOTAL: 2148
 # SOURCES: dlc
 
 domain_set:
@@ -127,6 +127,7 @@ domain_set:
   - images-na.ssl-images-amazon.com
   - iosapps.itunes.g.aaplimg.com
   - itunesconnect.apple.com
+  - jnn-pa.googleapis.com
   - kp-config-smart-tv.akamaized.net
   - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
   - lastfm-img.freetls.fastly.net
@@ -232,8 +233,13 @@ domain_set:
   - weblive-hamivideo.cdn.hinet.net
   - weblivea-hamivideo.cdn.hinet.net
   - webvodad-hamivideo.cdn.hinet.net
+  - wide-youtube.l.google.com
   - ws.audioscrobbler.com
   - xz.pphimalayanrt.com
+  - youtube-ui.l.google.com
+  - youtube.googleapis.com
+  - youtubeembeddedplayer.googleapis.com
+  - youtubei.googleapis.com
   - yt3.googleusercontent.com
 domain_suffix_set:
   - 100classicbooks.com
@@ -1648,6 +1654,7 @@ domain_suffix_set:
   - stargazer-games.com
   - starott.com
   - starplus.com
+  - starrails.com
   - start.ru
   - starwars.com
   - starwarsbattlefront.com
@@ -1689,6 +1696,8 @@ domain_suffix_set:
   - stellasora.jp
   - streamingdisney.net
   - subscene.com
+  - suno.ai
+  - suno.com
   - supercell.com
   - supercell.net
   - supercellcreators.com
@@ -1868,7 +1877,6 @@ domain_suffix_set:
   - wgcrowd.io
   - wheelpop.com
   - whvn.cc
-  - wide-youtube.l.google.com
   - wii-u.com
   - wiifit.com
   - wiifitu.com
@@ -1949,7 +1957,6 @@ domain_suffix_set:
   - youtube
   - youtube-3rd-party.com
   - youtube-nocookie.com
-  - youtube-ui.l.google.com
   - youtube.ae
   - youtube.al
   - youtube.am
@@ -1973,11 +1980,16 @@ domain_suffix_set:
   - youtube.co.id
   - youtube.co.il
   - youtube.co.in
+  - youtube.co.it
   - youtube.co.jp
   - youtube.co.ke
   - youtube.co.kr
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.ni
+  - youtube.co.nl
   - youtube.co.nz
+  - youtube.co.rs
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -1995,6 +2007,7 @@ domain_suffix_set:
   - youtube.com.br
   - youtube.com.by
   - youtube.com.co
+  - youtube.com.cy
   - youtube.com.do
   - youtube.com.ec
   - youtube.com.ee
@@ -2008,6 +2021,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -2040,17 +2054,19 @@ domain_suffix_set:
   - youtube.cz
   - youtube.de
   - youtube.dk
+  - youtube.ec
   - youtube.ee
   - youtube.es
   - youtube.fi
   - youtube.fr
   - youtube.ge
-  - youtube.googleapis.com
   - youtube.gr
   - youtube.gt
   - youtube.hk
+  - youtube.hn
   - youtube.hr
   - youtube.hu
+  - youtube.id
   - youtube.ie
   - youtube.in
   - youtube.iq
@@ -2061,6 +2077,7 @@ domain_suffix_set:
   - youtube.kr
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -2102,8 +2119,8 @@ domain_suffix_set:
   - youtube.ug
   - youtube.uy
   - youtube.vn
+  - youtubebrandcast.com
   - youtubeeducation.com
-  - youtubeembeddedplayer.googleapis.com
   - youtubefanfest.com
   - youtubegaming.com
   - youtubego.co.id
@@ -2112,9 +2129,10 @@ domain_suffix_set:
   - youtubego.com.br
   - youtubego.id
   - youtubego.in
-  - youtubei.googleapis.com
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - yt.be
   - ytimg.com
   - yucf.top

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 843
-# TOTAL: 862
+# DOMAIN-SUFFIX: 858
+# TOTAL: 877
 # SOURCES: dlc
 
 payload:
@@ -280,6 +280,7 @@ payload:
   - '+.google-syndication.com'
   - '+.google.ad'
   - '+.google.ae'
+  - '+.google.ai'
   - '+.google.al'
   - '+.google.am'
   - '+.google.as'
@@ -730,11 +731,16 @@ payload:
   - '+.youtube.co.id'
   - '+.youtube.co.il'
   - '+.youtube.co.in'
+  - '+.youtube.co.it'
   - '+.youtube.co.jp'
   - '+.youtube.co.ke'
   - '+.youtube.co.kr'
   - '+.youtube.co.ma'
+  - '+.youtube.co.me'
+  - '+.youtube.co.ni'
+  - '+.youtube.co.nl'
   - '+.youtube.co.nz'
+  - '+.youtube.co.rs'
   - '+.youtube.co.th'
   - '+.youtube.co.tz'
   - '+.youtube.co.ug'
@@ -752,6 +758,7 @@ payload:
   - '+.youtube.com.br'
   - '+.youtube.com.by'
   - '+.youtube.com.co'
+  - '+.youtube.com.cy'
   - '+.youtube.com.do'
   - '+.youtube.com.ec'
   - '+.youtube.com.ee'
@@ -765,6 +772,7 @@ payload:
   - '+.youtube.com.hr'
   - '+.youtube.com.jm'
   - '+.youtube.com.jo'
+  - '+.youtube.com.kh'
   - '+.youtube.com.kw'
   - '+.youtube.com.lb'
   - '+.youtube.com.lv'
@@ -797,6 +805,7 @@ payload:
   - '+.youtube.cz'
   - '+.youtube.de'
   - '+.youtube.dk'
+  - '+.youtube.ec'
   - '+.youtube.ee'
   - '+.youtube.es'
   - '+.youtube.fi'
@@ -805,8 +814,10 @@ payload:
   - '+.youtube.gr'
   - '+.youtube.gt'
   - '+.youtube.hk'
+  - '+.youtube.hn'
   - '+.youtube.hr'
   - '+.youtube.hu'
+  - '+.youtube.id'
   - '+.youtube.ie'
   - '+.youtube.in'
   - '+.youtube.iq'
@@ -817,6 +828,7 @@ payload:
   - '+.youtube.kr'
   - '+.youtube.kz'
   - '+.youtube.la'
+  - '+.youtube.li'
   - '+.youtube.lk'
   - '+.youtube.lt'
   - '+.youtube.lu'
@@ -858,6 +870,7 @@ payload:
   - '+.youtube.ug'
   - '+.youtube.uy'
   - '+.youtube.vn'
+  - '+.youtubebrandcast.com'
   - '+.youtubeeducation.com'
   - '+.youtubefanfest.com'
   - '+.youtubegaming.com'
@@ -869,6 +882,8 @@ payload:
   - '+.youtubego.in'
   - '+.youtubekids.com'
   - '+.youtubemobilesupport.com'
+  - '+.youtubemusic.com'
+  - '+.youtubetv.com'
   - '+.yt.be'
   - '+.ytimg.com'
   - '+.zukunftswerkstatt.de'

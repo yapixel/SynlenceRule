@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Microsoft 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/c6/8c/5bc68c14-5fdf-93b2-9467-764d5ecb5c27/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-27
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 753
-# TOTAL: 762
+# DOMAIN-SUFFIX: 755
+# TOTAL: 764
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 payload:
@@ -118,6 +118,7 @@ payload:
   - '+.azurecosmosdb.net'
   - '+.azurecr-test.cn'
   - '+.azurecr.cn'
+  - '+.azurecr.io'
   - '+.azuredatabricks.net'
   - '+.azuredevopslaunch.com'
   - '+.azuredigitaltwin.com'
@@ -309,6 +310,7 @@ payload:
   - '+.img-s-msn-com.akamaized.net'
   - '+.ingads.com'
   - '+.insiderdevtour.com'
+  - '+.int-azure-api.net'
   - '+.internetexplorer.co'
   - '+.internetexplorer.com'
   - '+.intunewiki.com'

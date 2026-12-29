@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
-# DOMAIN-SUFFIX: 291
-# TOTAL: 291
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 294
+# TOTAL: 294
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 domain_suffix_set:
@@ -17,6 +17,7 @@ domain_suffix_set:
   - 911dns.com.cn
   - 91q.com
   - aicdn.work
+  - aipage.cn
   - aipage.com
   - aiqicha.cn
   - aiqicha.com
@@ -67,6 +68,7 @@ domain_suffix_set:
   - baiduxiaodai.cn
   - baiduxiaodai.com
   - baiduyangguang.org
+  - baiduyijian.com
   - baiduyuncdn.cn
   - baiduyuncdn.com
   - baiduyuncdn.net
@@ -128,6 +130,7 @@ domain_suffix_set:
   - cloudajs.org
   - combofin.com
   - content4ads.com
+  - cysuo.com
   - daoru.in
   - data-schema.org.cn
   - dlnel.com

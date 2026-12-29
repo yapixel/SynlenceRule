@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯媒体类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-19
-# DOMAIN-SUFFIX: 148
-# TOTAL: 148
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 149
+# TOTAL: 149
 # SOURCES: dlc
 
 payload:
@@ -64,6 +64,7 @@ payload:
   - DOMAIN-SUFFIX,kanzlerdaddy.ru
   - DOMAIN-SUFFIX,khangar.net
   - DOMAIN-SUFFIX,ktech.team
+  - DOMAIN-SUFFIX,mediametrics.ru
   - DOMAIN-SUFFIX,noticias-rt.com
   - DOMAIN-SUFFIX,notimundo.press
   - DOMAIN-SUFFIX,oknovrossiu.ru

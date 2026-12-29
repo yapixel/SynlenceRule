@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "31a7cb152e58df3a",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "46fc7d3796d0579d",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -330,9 +330,9 @@
   "upstream": "2026-10-27"
  },
  "AiCn": {
-  "rules_hash": "e33d97f5dc0dc567",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "f28697084ba8496e",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "AiQiCha": {
   "rules_hash": "f1507b6b30e3a0f1",
@@ -400,9 +400,9 @@
   "upstream": "2026-06-02"
  },
  "Aliyun": {
-  "rules_hash": "9fc868698fb1c4e0",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "55a5721e8a182632",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "AliyunDrive": {
   "rules_hash": "107a9012f07efd21",
@@ -415,9 +415,9 @@
   "upstream": "2026-10-27"
  },
  "Alphabet": {
-  "rules_hash": "b3d3897900840527",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "7242c8bde863f036",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Amazon": {
   "rules_hash": "a2be69098920e64e",
@@ -795,9 +795,9 @@
   "upstream": "2026-05-19"
  },
  "Azure": {
-  "rules_hash": "304334ece370bbe7",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-26"
+  "rules_hash": "36c0586adb9dc573",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "B3log": {
   "rules_hash": "92f923e689a6d9c1",
@@ -845,9 +845,9 @@
   "upstream": "2026-12-16"
  },
  "Baidu": {
-  "rules_hash": "27436c7a335cb1a5",
-  "updated": "2026-12-24",
-  "upstream": "2026-12-24"
+  "rules_hash": "14befe31369da3f0",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Baishancloud": {
   "rules_hash": "324afac3f302d687",
@@ -1250,9 +1250,9 @@
   "upstream": "2026-12-05"
  },
  "ByteDance": {
-  "rules_hash": "4e857a27f74a0701",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-01"
+  "rules_hash": "5f27b55cbc24c1f6",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "BytedanceAi": {
   "rules_hash": "d7235df4f9e27eca",
@@ -1520,9 +1520,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "eebe30011c82eb18",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "cbfdc652cf95c338",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1545,19 +1545,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "4f4857745f5920d7",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "90a2511fffefb3c6",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "8d045df541994693",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "ee11692977b46c2c",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "03cd39989572d652",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "bc840456f2621d4e",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1575,9 +1575,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "7383576b6e40ee68",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "2d584d3b013f976b",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -1755,9 +1755,9 @@
   "upstream": "2026-10-27"
  },
  "CnExpat": {
-  "rules_hash": "13df655a263c2751",
-  "updated": "2026-12-01",
-  "upstream": "2026-12-01"
+  "rules_hash": "975529b6af82d3b1",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Cnb": {
   "rules_hash": "a2b9c27639343652",
@@ -1840,9 +1840,9 @@
   "upstream": "2025-11-28"
  },
  "Communication": {
-  "rules_hash": "20e4199159895564",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-21"
+  "rules_hash": "55d8b53e0899b459",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Comodo": {
   "rules_hash": "280262a0832e748e",
@@ -1850,9 +1850,9 @@
   "upstream": "2026-10-27"
  },
  "Companies": {
-  "rules_hash": "4eefd6ae02f98766",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "c3b12c554d25ba0c",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Comssone": {
   "rules_hash": "30c3ea0695c1fc4c",
@@ -1870,9 +1870,9 @@
   "upstream": "2026-06-17"
  },
  "Container": {
-  "rules_hash": "a6ff31522714a3a2",
-  "updated": "2026-12-01",
-  "upstream": "2023-02-23"
+  "rules_hash": "19d5c71b3ee823fb",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Contentful": {
   "rules_hash": "c1c83d87240d989f",
@@ -1940,9 +1940,9 @@
   "upstream": "2020-08-06"
  },
  "Crypto": {
-  "rules_hash": "b9764ed6762aa5ff",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "5dd0ac9a0c765dfe",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Csis": {
   "rules_hash": "87036d1d6bb4c6e2",
@@ -2120,9 +2120,9 @@
   "upstream": "2020-07-29"
  },
  "Dev": {
-  "rules_hash": "d55907c145491f79",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "59cf9874af1ae92d",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "DevCn": {
   "rules_hash": "1ea84e4bc87c5464",
@@ -2325,9 +2325,9 @@
   "upstream": "2026-10-27"
  },
  "Doubao": {
-  "rules_hash": "5bbb6dc1be84fc79",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-01"
+  "rules_hash": "355ad590d2d5290b",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Douyu": {
   "rules_hash": "3cd6422e88dc41c8",
@@ -2595,14 +2595,14 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "08aa95a8955e471a",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "3ccaefa2b341a429",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "EntertainmentCn": {
-  "rules_hash": "7a7a3cb7c8cc044a",
-  "updated": "2026-12-10",
-  "upstream": "2026-12-10"
+  "rules_hash": "528244c88ffe459b",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "EntertainmentRu": {
   "rules_hash": "97a1f7e7f4558bdf",
@@ -2990,9 +2990,9 @@
   "upstream": "2026-07-20"
  },
  "Forums": {
-  "rules_hash": "40fcabe8d46a51f3",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "337c8c96f08b3ad7",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ForumsIr": {
   "rules_hash": "f7514e1ee8ed39a0",
@@ -3000,9 +3000,9 @@
   "upstream": "2025-12-06"
  },
  "ForumsRu": {
-  "rules_hash": "8ef1610fe999e5bd",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-19"
+  "rules_hash": "1c07d0a9de176306",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Forza": {
   "rules_hash": "aa8936510af8d801",
@@ -3085,9 +3085,9 @@
   "upstream": "2026-02-08"
  },
  "Game": {
-  "rules_hash": "41887b96c13a5124",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "d5ebba95ecf6b3c5",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GameAcceleratorCn": {
   "rules_hash": "af4b5a9eb0825b91",
@@ -3110,9 +3110,9 @@
   "upstream": "2025-05-20"
  },
  "Games": {
-  "rules_hash": "506350f5239078bf",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "07f67eaf1330cb56",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GamesCn": {
   "rules_hash": "aa0bba36938430c8",
@@ -3170,9 +3170,9 @@
   "upstream": "2020-09-02"
  },
  "Gemini": {
-  "rules_hash": "ada31f80e02a6051",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "cbfb3899016564f6",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GenotekRu": {
   "rules_hash": "fc038a7bdf03ac0f",
@@ -3180,14 +3180,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "e36067601a851f7d",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "8512e365405197c8",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GeolocationCn": {
-  "rules_hash": "e396b266dfcb40f0",
-  "updated": "2026-12-26",
-  "upstream": "2026-12-26"
+  "rules_hash": "3cc9716aa6439e2b",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -3235,9 +3235,9 @@
   "upstream": "2026-10-27"
  },
  "GitHub": {
-  "rules_hash": "2f164b6447474ee1",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "0933366d4a3fe439",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GitHubCopilot": {
   "rules_hash": "fcde3563c2e8245d",
@@ -3330,9 +3330,9 @@
   "upstream": "2022-04-13"
  },
  "Google": {
-  "rules_hash": "d5f72b0679c1a67c",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "2c5b5296ecd33f06",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "GoogleDrive": {
   "rules_hash": "9301a0ec1e561fc8",
@@ -5010,9 +5010,9 @@
   "upstream": "2026-10-26"
  },
  "MediaRu": {
-  "rules_hash": "a747b9c166ed8bda",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-19"
+  "rules_hash": "3bc9e8a1e8b1621e",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "MediaRuBlocked": {
   "rules_hash": "0630ef61b566c704",
@@ -5023,6 +5023,11 @@
   "rules_hash": "e3efcbe234dd40fb",
   "updated": "2026-12-01",
   "upstream": "2021-01-15"
+ },
+ "MediascopeRu": {
+  "rules_hash": "d5a75a3098ee4d1b",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "MedicineRu": {
   "rules_hash": "76269c05dbdf5594",
@@ -5115,9 +5120,9 @@
   "upstream": "2022-09-19"
  },
  "Microsoft": {
-  "rules_hash": "eb9d4ca2ff86fdeb",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-27"
+  "rules_hash": "fc7354938db90458",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "MicrosoftDev": {
   "rules_hash": "26168865a53e6757",
@@ -6305,9 +6310,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "00e967aa84f446b6",
-  "updated": "2026-12-27",
-  "upstream": "2026-12-27"
+  "rules_hash": "d0312bf816dd10e7",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "ProxyGFWlist": {
   "rules_hash": "d753936f32ebca54",
@@ -6375,9 +6380,9 @@
   "upstream": "2026-07-14"
  },
  "Qcloud": {
-  "rules_hash": "3094f3fac821416a",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-04"
+  "rules_hash": "f1b0efac9870b2ed",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "QiNiuYun": {
   "rules_hash": "25803d87a9a1befe",
@@ -6570,9 +6575,9 @@
   "upstream": "2023-02-28"
  },
  "Regru": {
-  "rules_hash": "49b88d8a4c0fde21",
-  "updated": "2026-12-01",
-  "upstream": "2026-06-14"
+  "rules_hash": "1f6b829bb26e1a91",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Remnawave": {
   "rules_hash": "b1aea77219ec3e37",
@@ -6623,6 +6628,11 @@
   "rules_hash": "dd6aa33c3d4bb891",
   "updated": "2026-12-01",
   "upstream": "2026-10-18"
+ },
+ "Roborock": {
+  "rules_hash": "4f67e336a41f85ec",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Rockstar": {
   "rules_hash": "41616c3034f01da3",
@@ -6685,9 +6695,9 @@
   "upstream": "2021-01-15"
  },
  "Russia": {
-  "rules_hash": "297b43188967f717",
-  "updated": "2026-12-25",
-  "upstream": "2026-12-25"
+  "rules_hash": "fed8841ca1d382fc",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Rust": {
   "rules_hash": "0a8ea93f1ef1e752",
@@ -7090,9 +7100,9 @@
   "upstream": "2026-07-14"
  },
  "SocialMedia": {
-  "rules_hash": "23944b4816a1023e",
-  "updated": "2026-12-01",
-  "upstream": "2026-08-19"
+  "rules_hash": "b108f5cbbf6ad566",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "SocialMediaCn": {
   "rules_hash": "ebc6fcf68403f34f",
@@ -7394,6 +7404,11 @@
   "updated": "2026-12-01",
   "upstream": "2026-07-14"
  },
+ "Suno": {
+  "rules_hash": "283cb1995928638c",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
+ },
  "Supercell": {
   "rules_hash": "1ee4ce238beadc57",
   "updated": "2026-12-01",
@@ -7640,9 +7655,9 @@
   "upstream": "2025-12-01"
  },
  "Tencent": {
-  "rules_hash": "4121426812453d9b",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-28"
+  "rules_hash": "b43fbfc3538a6ae9",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "TencentDev": {
   "rules_hash": "169fc3abe84ab4f2",
@@ -8000,9 +8015,9 @@
   "upstream": "2026-10-27"
  },
  "Twitter": {
-  "rules_hash": "83d7a23259f12276",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "4660eaad45400cde",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "Typekit": {
   "rules_hash": "457b43373da34ac6",
@@ -8153,6 +8168,11 @@
   "rules_hash": "632b967490fb1cc7",
   "updated": "2026-12-01",
   "upstream": "2022-06-27"
+ },
+ "V2ex": {
+  "rules_hash": "1390f68141b824ee",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "V2ray": {
   "rules_hash": "e5b4b719e18d7e84",
@@ -8789,6 +8809,11 @@
   "updated": "2026-10-27",
   "upstream": "2026-10-27"
  },
+ "Yadro": {
+  "rules_hash": "354776d3500224fb",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
+ },
  "Yahoo": {
   "rules_hash": "74d6df5586ad63b6",
   "updated": "2026-12-01",
@@ -8855,9 +8880,9 @@
   "upstream": "2026-10-27"
  },
  "YouTube": {
-  "rules_hash": "b86bbe523b53b41c",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "89106d482f0755e0",
+  "updated": "2026-12-29",
+  "upstream": "2026-12-29"
  },
  "YouTubeMusic": {
   "rules_hash": "7e7a9b980d78e020",

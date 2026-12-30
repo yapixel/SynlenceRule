@@ -900,9 +900,9 @@
   "upstream": "2024-09-20"
  },
  "BankRu": {
-  "rules_hash": "9d3f8213b65c3cce",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "b6a12fd2da4a3b88",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "BaoFengYingYin": {
   "rules_hash": "4ab2bebeb63990f7",
@@ -2595,9 +2595,9 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "3ccaefa2b341a429",
-  "updated": "2026-12-29",
-  "upstream": "2026-12-29"
+  "rules_hash": "fd814f3750d01538",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "EntertainmentCn": {
   "rules_hash": "528244c88ffe459b",
@@ -2855,9 +2855,9 @@
   "upstream": "2023-05-09"
  },
  "Finance": {
-  "rules_hash": "961cd9a473eb5e07",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "81b48a087b43146f",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "FindMy": {
   "rules_hash": "db6652ef5cfc34fb",
@@ -3180,9 +3180,9 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "8512e365405197c8",
-  "updated": "2026-12-29",
-  "upstream": "2026-12-29"
+  "rules_hash": "7b03e1ec1954a0da",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "GeolocationCn": {
   "rules_hash": "3cc9716aa6439e2b",
@@ -3485,9 +3485,9 @@
   "upstream": "2024-11-04"
  },
  "HBO": {
-  "rules_hash": "4e8e83d9ead25ceb",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-21"
+  "rules_hash": "8990f054f16d075c",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "HBOAsia": {
   "rules_hash": "ea4b7e1f1c6a824d",
@@ -6310,9 +6310,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "d0312bf816dd10e7",
-  "updated": "2026-12-29",
-  "upstream": "2026-12-29"
+  "rules_hash": "1dd38687566ddd95",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "ProxyGFWlist": {
   "rules_hash": "d753936f32ebca54",
@@ -8810,9 +8810,9 @@
   "upstream": "2026-10-27"
  },
  "Yadro": {
-  "rules_hash": "354776d3500224fb",
-  "updated": "2026-12-29",
-  "upstream": "2026-12-29"
+  "rules_hash": "b4617c4752000074",
+  "updated": "2026-12-30",
+  "upstream": "2026-12-30"
  },
  "Yahoo": {
   "rules_hash": "74d6df5586ad63b6",

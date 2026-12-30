@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29287
+# DOMAIN-SUFFIX: 29294
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29520
+# TOTAL: 29527
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -13779,6 +13779,7 @@ domain_suffix_set:
   - instituteofwar.org
   - instructables.com
   - insuyo.xyz
+  - int-azure-api.net
   - intagram.com
   - intagrm.com
   - intc.com
@@ -18029,6 +18030,7 @@ domain_suffix_set:
   - namgyalmonastery.org
   - namu.wiki
   - nan-net.com
+  - nano.org
   - nanopool.org
   - nantobank.co.jp
   - nanyang.com
@@ -21622,6 +21624,7 @@ domain_suffix_set:
   - regiongold.com
   - registerhulu.com
   - registeridm.com
+  - regprivate.ru
   - reimu.net
   - reiporno.com
   - relateiq.com
@@ -23723,6 +23726,7 @@ domain_suffix_set:
   - starott.com
   - starp2p.com
   - starplus.com
+  - starrails.com
   - starship-ent.com
   - starsze.icu
   - start.com
@@ -25949,6 +25953,7 @@ domain_suffix_set:
   - usvimosquito.com
   - usvimosquitoproject.com
   - utdstc.com
+  - utopia.cool
   - utopianpal.com
   - uu-gg.com
   - uug22.com
@@ -26700,6 +26705,7 @@ domain_suffix_set:
   - vmwservices.com
   - vmwxw.com
   - vnanchoi.ca
+  - vneshtbank.ru
   - vnet.link
   - vnware.net
   - voa.gov
@@ -27543,6 +27549,7 @@ domain_suffix_set:
   - wimpmusic.com
   - windows
   - windows-int.net
+  - windows-ppe.net
   - windows.com
   - windows.net
   - windows.nl

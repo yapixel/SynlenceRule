@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24188
-# TOTAL: 24327
+# DOMAIN-SUFFIX: 24189
+# TOTAL: 24328
 # SOURCES: dlc
 
 payload:
@@ -22111,6 +22111,7 @@ payload:
   - '+.vmwservices.com'
   - '+.vmwxw.com'
   - '+.vnanchoi.ca'
+  - '+.vneshtbank.ru'
   - '+.vnware.net'
   - '+.voa.gov'
   - '+.voaafaanoromoo.com'

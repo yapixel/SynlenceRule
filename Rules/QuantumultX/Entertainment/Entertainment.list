@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
-# HOST: 230
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST: 231
 # HOST-SUFFIX: 1908
 # URL-REGEX: 10
-# TOTAL: 2148
+# TOTAL: 2149
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
@@ -40,6 +40,7 @@ HOST,d1fijc56o1fzod.cloudfront.net,Entertainment
 HOST,d1g1f25tn8m2e6.cloudfront.net,Entertainment
 HOST,d1k2us671qcoau.cloudfront.net,Entertainment
 HOST,d1m7jfoe9zdc1j.cloudfront.net,Entertainment
+HOST,d1mgq2hv32qvw2.cloudfront.net,Entertainment
 HOST,d1mhjrowxxagfy.cloudfront.net,Entertainment
 HOST,d1ndex63qxojbr.cloudfront.net,Entertainment
 HOST,d1nu566dreq9vj.cloudfront.net,Entertainment

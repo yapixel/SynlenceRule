@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 139
-# HOST-SUFFIX: 24188
+# HOST-SUFFIX: 24189
 # URL-REGEX: 158
-# TOTAL: 24485
+# TOTAL: 24486
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -22111,6 +22111,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Geolocation
 HOST-SUFFIX,vmwservices.com,Geolocation
 HOST-SUFFIX,vmwxw.com,Geolocation
 HOST-SUFFIX,vnanchoi.ca,Geolocation
+HOST-SUFFIX,vneshtbank.ru,Geolocation
 HOST-SUFFIX,vnware.net,Geolocation
 HOST-SUFFIX,voa.gov,Geolocation
 HOST-SUFFIX,voaafaanoromoo.com,Geolocation

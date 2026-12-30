@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
-# DOMAIN-SUFFIX: 357
-# TOTAL: 357
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# DOMAIN-SUFFIX: 358
+# TOTAL: 358
 # SOURCES: dlc
 
 payload:
@@ -341,6 +341,7 @@ payload:
   - '+.vfbank.ru'
   - '+.vlb100.ru'
   - '+.vlbb.ru'
+  - '+.vneshtbank.ru'
   - '+.vtb-direct.com'
   - '+.vtb-grants.fut.ru'
   - '+.vtb.com'

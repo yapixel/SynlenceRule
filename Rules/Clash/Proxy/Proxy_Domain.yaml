@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 103
-# DOMAIN-SUFFIX: 29287
-# TOTAL: 29390
+# DOMAIN-SUFFIX: 29294
+# TOTAL: 29397
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -13773,6 +13773,7 @@ payload:
   - '+.instituteofwar.org'
   - '+.instructables.com'
   - '+.insuyo.xyz'
+  - '+.int-azure-api.net'
   - '+.intagram.com'
   - '+.intagrm.com'
   - '+.intc.com'
@@ -18023,6 +18024,7 @@ payload:
   - '+.namgyalmonastery.org'
   - '+.namu.wiki'
   - '+.nan-net.com'
+  - '+.nano.org'
   - '+.nanopool.org'
   - '+.nantobank.co.jp'
   - '+.nanyang.com'
@@ -21616,6 +21618,7 @@ payload:
   - '+.regiongold.com'
   - '+.registerhulu.com'
   - '+.registeridm.com'
+  - '+.regprivate.ru'
   - '+.reimu.net'
   - '+.reiporno.com'
   - '+.relateiq.com'
@@ -23717,6 +23720,7 @@ payload:
   - '+.starott.com'
   - '+.starp2p.com'
   - '+.starplus.com'
+  - '+.starrails.com'
   - '+.starship-ent.com'
   - '+.starsze.icu'
   - '+.start.com'
@@ -25943,6 +25947,7 @@ payload:
   - '+.usvimosquito.com'
   - '+.usvimosquitoproject.com'
   - '+.utdstc.com'
+  - '+.utopia.cool'
   - '+.utopianpal.com'
   - '+.uu-gg.com'
   - '+.uug22.com'
@@ -26694,6 +26699,7 @@ payload:
   - '+.vmwservices.com'
   - '+.vmwxw.com'
   - '+.vnanchoi.ca'
+  - '+.vneshtbank.ru'
   - '+.vnet.link'
   - '+.vnware.net'
   - '+.voa.gov'
@@ -27537,6 +27543,7 @@ payload:
   - '+.wimpmusic.com'
   - '+.windows'
   - '+.windows-int.net'
+  - '+.windows-ppe.net'
   - '+.windows.com'
   - '+.windows.net'
   - '+.windows.nl'

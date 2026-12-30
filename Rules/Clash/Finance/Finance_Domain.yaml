@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 1269
-# TOTAL: 1272
+# DOMAIN-SUFFIX: 1270
+# TOTAL: 1273
 # SOURCES: dlc
 
 payload:
@@ -1232,6 +1232,7 @@ payload:
   - '+.visb.org'
   - '+.vlb100.ru'
   - '+.vlbb.ru'
+  - '+.vneshtbank.ru'
   - '+.vtb-direct.com'
   - '+.vtb-grants.fut.ru'
   - '+.vtb.com'

@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 103
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29287
+# HOST-SUFFIX: 29294
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29520
+# TOTAL: 29527
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 HOST,1password.drift.click,Proxy
@@ -13776,6 +13776,7 @@ HOST-SUFFIX,institut-tibetain.org,Proxy
 HOST-SUFFIX,instituteofwar.org,Proxy
 HOST-SUFFIX,instructables.com,Proxy
 HOST-SUFFIX,insuyo.xyz,Proxy
+HOST-SUFFIX,int-azure-api.net,Proxy
 HOST-SUFFIX,intagram.com,Proxy
 HOST-SUFFIX,intagrm.com,Proxy
 HOST-SUFFIX,intc.com,Proxy
@@ -18026,6 +18027,7 @@ HOST-SUFFIX,namgyal.org,Proxy
 HOST-SUFFIX,namgyalmonastery.org,Proxy
 HOST-SUFFIX,namu.wiki,Proxy
 HOST-SUFFIX,nan-net.com,Proxy
+HOST-SUFFIX,nano.org,Proxy
 HOST-SUFFIX,nanopool.org,Proxy
 HOST-SUFFIX,nantobank.co.jp,Proxy
 HOST-SUFFIX,nanyang.com,Proxy
@@ -21619,6 +21621,7 @@ HOST-SUFFIX,regex101.com,Proxy
 HOST-SUFFIX,regiongold.com,Proxy
 HOST-SUFFIX,registerhulu.com,Proxy
 HOST-SUFFIX,registeridm.com,Proxy
+HOST-SUFFIX,regprivate.ru,Proxy
 HOST-SUFFIX,reimu.net,Proxy
 HOST-SUFFIX,reiporno.com,Proxy
 HOST-SUFFIX,relateiq.com,Proxy
@@ -23720,6 +23723,7 @@ HOST-SUFFIX,starlink.com,Proxy
 HOST-SUFFIX,starott.com,Proxy
 HOST-SUFFIX,starp2p.com,Proxy
 HOST-SUFFIX,starplus.com,Proxy
+HOST-SUFFIX,starrails.com,Proxy
 HOST-SUFFIX,starship-ent.com,Proxy
 HOST-SUFFIX,starsze.icu,Proxy
 HOST-SUFFIX,start.com,Proxy
@@ -25946,6 +25950,7 @@ HOST-SUFFIX,usus.cc,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
+HOST-SUFFIX,utopia.cool,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,uu-gg.com,Proxy
 HOST-SUFFIX,uug22.com,Proxy
@@ -26697,6 +26702,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Proxy
 HOST-SUFFIX,vmwservices.com,Proxy
 HOST-SUFFIX,vmwxw.com,Proxy
 HOST-SUFFIX,vnanchoi.ca,Proxy
+HOST-SUFFIX,vneshtbank.ru,Proxy
 HOST-SUFFIX,vnet.link,Proxy
 HOST-SUFFIX,vnware.net,Proxy
 HOST-SUFFIX,voa.gov,Proxy
@@ -27540,6 +27546,7 @@ HOST-SUFFIX,wilsoncenter.org,Proxy
 HOST-SUFFIX,wimpmusic.com,Proxy
 HOST-SUFFIX,windows,Proxy
 HOST-SUFFIX,windows-int.net,Proxy
+HOST-SUFFIX,windows-ppe.net,Proxy
 HOST-SUFFIX,windows.com,Proxy
 HOST-SUFFIX,windows.net,Proxy
 HOST-SUFFIX,windows.nl,Proxy

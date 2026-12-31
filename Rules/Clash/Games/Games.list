@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 CategoryGames!cn（DLC @cn 属性分类：游戏）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 95
-# DOMAIN-SUFFIX: 807
-# TOTAL: 902
+# DOMAIN-SUFFIX: 808
+# TOTAL: 903
 # SOURCES: dlc
 
 DOMAIN,a.ppy.sh
@@ -164,6 +164,7 @@ DOMAIN-SUFFIX,blox.com
 DOMAIN-SUFFIX,bluearchive-cn.com
 DOMAIN-SUFFIX,bluearchive.jp
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bohemia.net
 DOMAIN-SUFFIX,boombeach.com
 DOMAIN-SUFFIX,bowsersinsidestory.com

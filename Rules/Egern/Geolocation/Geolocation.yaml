@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24189
+# DOMAIN-SUFFIX: 24197
 # URL-REGEX: 158
-# TOTAL: 24486
+# TOTAL: 24494
 # SOURCES: dlc
 
 domain_set:
@@ -999,6 +999,7 @@ domain_suffix_set:
   - ads-pixiv.net
   - ads-twitter.com
   - adsadvisor.io
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -3925,6 +3926,7 @@ domain_suffix_set:
   - blurams.com
   - blylq.buzz
   - blz-contentstack.com
+  - blzstatic.com
   - bm-bank.ru
   - bmi.ir
   - bmia.org
@@ -9874,6 +9876,7 @@ domain_suffix_set:
   - googlefiber.com
   - googlefiber.net
   - googlefinland.com
+  - googlegroups.com
   - googlemail.com
   - googlemaps.com
   - googleoptimize-cn.com
@@ -15932,6 +15935,7 @@ domain_suffix_set:
   - nudelive.com
   - nudematurewomenpics.com
   - nudemilfporn.com
+  - nudeov.com
   - nudes7.com
   - nudespree.com
   - nudeteen.org
@@ -17707,6 +17711,7 @@ domain_suffix_set:
   - prostores.com.cn
   - prostudiobeatscybersale.com
   - prothots.com
+  - protobuf.dev
   - proton.me
   - protondb.com
   - protonmail.ch
@@ -18782,6 +18787,7 @@ domain_suffix_set:
   - screenwisetrends.com
   - screenwisetrendspanel.com
   - screw-my-wife.com
+  - scriptcat.org
   - scripts-for-ucoz.ru
   - scrolller.com
   - sculpoly.com
@@ -21066,6 +21072,7 @@ domain_suffix_set:
   - tsundora.com
   - tsuradou.noonvob.com
   - tsyum.com
+  - tt.ru
   - ttcdn-us.com
   - ttlivecdn.com
   - ttoverseaus.net
@@ -22876,6 +22883,7 @@ domain_suffix_set:
   - wordpress.net
   - wordpress.org
   - wordpress.tv
+  - workbuddy.ai
   - workers.dev
   - workplace.com
   - workplaceusecases.com

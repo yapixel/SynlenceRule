@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国教育类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 210
-# TOTAL: 211
+# DOMAIN-SUFFIX: 218
+# TOTAL: 219
 # SOURCES: dlc
 
 payload:
@@ -71,6 +71,7 @@ payload:
   - '+.eduyun.cn'
   - '+.eoffcn.com'
   - '+.eol.cn'
+  - '+.ezijing.com'
   - '+.fbstatic.cn'
   - '+.fenbi.com'
   - '+.fenbike.cn'
@@ -82,6 +83,8 @@ payload:
   - '+.gaojidata.com'
   - '+.gaokao.cn'
   - '+.gaokao.com'
+  - '+.gaotu.cn'
+  - '+.gaotu100.com'
   - '+.gatzs.com.cn'
   - '+.gfbzb.cn'
   - '+.gfbzb.com'
@@ -89,7 +92,10 @@ payload:
   - '+.gfbzb.gov.cn'
   - '+.gfbzb.net'
   - '+.gk100.com'
+  - '+.gsxcdn.com'
+  - '+.gsxtj.com'
   - '+.guojibk.com'
+  - '+.gwy.com'
   - '+.gzasc.com'
   - '+.hanyuguoxue.com'
   - '+.haofenshu.com'
@@ -186,6 +192,8 @@ payload:
   - '+.xmcimg.com'
   - '+.xueersi.com'
   - '+.xuetangx.com'
+  - '+.yangcong345.com'
+  - '+.yangcongxueyuan.com'
   - '+.ybccode.com'
   - '+.yeshj.com'
   - '+.yooc.me'

@@ -11,6 +11,7 @@
 +.didimobility.co.jp
 +.didimobility.com
 +.didiopenapi.com
++.didipayment.com.cn
 +.didiqiche.com
 +.didistatic.com
 +.diditaxi.com

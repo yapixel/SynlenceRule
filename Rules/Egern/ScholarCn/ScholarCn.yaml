@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国学术类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-09-20
-# DOMAIN-SUFFIX: 96
-# TOTAL: 96
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 97
+# TOTAL: 97
 # SOURCES: dlc
 
 domain_suffix_set:
@@ -20,6 +20,7 @@ domain_suffix_set:
   - blyun.com
   - cae.cn
   - cas.cn
+  - cass.cn
   - ccf.org.cn
   - chaoxing.cc
   - chaoxing.com

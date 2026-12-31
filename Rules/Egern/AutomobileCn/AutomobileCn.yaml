@@ -2,25 +2,37 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国汽车类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-20
-# DOMAIN-SUFFIX: 52
-# TOTAL: 52
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 72
+# TOTAL: 72
 # SOURCES: dlc
 
 domain_suffix_set:
   - 12365auto.com
   - 1hai.cn
+  - 360che.com
+  - 3imx.cn
   - autohome.com
   - autohome.com.cn
   - autohome.tel
   - autoimg.cn
   - autoimg.com.cn
+  - autoreview.com.cn
   - bitauto.com
   - bitautoimg.com
   - byd.com
+  - bydauto.com.cn
+  - bydglobal.com
+  - bydoceanauto.com
+  - c-ncap.org.cn
+  - caam.org.cn
+  - catarc.ac.cn
+  - catarc.org.cn
+  - catarc.tech
   - chery.cn
   - cheyisou.com
+  - d1ev.com
   - dcarapi.com
   - dcarimg.com
   - dcarlive.com
@@ -29,6 +41,7 @@ domain_suffix_set:
   - dcdapp.com
   - dongchedi.com
   - dongchediapp.com
+  - fangchengbao.com
   - faw-vw.com
   - faw.cn
   - geely.com
@@ -42,6 +55,7 @@ domain_suffix_set:
   - jac.com.cn
   - jiakaobaodian.com
   - kakamobi.com
+  - kcimg.cn
   - lixiang.com
   - lynkco-test.com
   - lynkco.com
@@ -52,9 +66,15 @@ domain_suffix_set:
   - nio.cn
   - nio.com
   - niohome.com
+  - sae-china.org
   - seres.cn
+  - tengshiauto.com
+  - touchev.com
   - wkzuche.com
+  - xcar.com.cn
+  - xcarimg.com
   - xiaopeng.com
+  - yangwangauto.com
   - yccdn.com
   - yiche.com
   - zeekrgroup.com

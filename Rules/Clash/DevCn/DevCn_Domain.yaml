@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国开发类域名
-# UPDATED: 2026-12-17
-# UPSTREAM: 2026-12-17
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 134
-# TOTAL: 143
+# DOMAIN-SUFFIX: 139
+# TOTAL: 148
 # SOURCES: dlc
 
 payload:
@@ -102,10 +102,15 @@ payload:
   - '+.moark.com'
   - '+.mysxl.cn'
   - '+.nnthink.com'
+  - '+.oafimg.cn'
   - '+.oend.net'
+  - '+.openatom.cn'
+  - '+.openeuler.org'
   - '+.openkylin.top'
+  - '+.openloongarch.cn'
   - '+.openmidas.com'
   - '+.openvela.com'
+  - '+.oschina.cn'
   - '+.oschina.net'
   - '+.owsgo.com'
   - '+.pgyer.com'

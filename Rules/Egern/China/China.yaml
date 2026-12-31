@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108425
+# DOMAIN-SUFFIX: 108438
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108486
+# TOTAL: 108499
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -14408,6 +14408,7 @@ domain_suffix_set:
   - bigdatasafe.org
   - bigdatastudy.net
   - bigdatawuhan.com
+  - bigdataxy.com
   - bigddg.com
   - bige0.com
   - bigecko.com
@@ -17511,6 +17512,7 @@ domain_suffix_set:
   - cat898.com
   - catalike.com
   - catalyst-loading.com
+  - catarc.tech
   - catcat321.com
   - catchingdoll.com
   - catchyrime.com
@@ -31569,6 +31571,7 @@ domain_suffix_set:
   - ezhu.com
   - ezhun.com
   - ezhupei.com
+  - ezijing.com
   - eziot.com
   - ezjhw.com
   - ezlippi.com
@@ -48076,6 +48079,7 @@ domain_suffix_set:
   - iflyink.com
   - iflyiot.com
   - iflynote.com
+  - iflypix.com
   - iflyread.com
   - iflyrec.com
   - iflyresearch.com
@@ -55189,6 +55193,7 @@ domain_suffix_set:
   - kdclub.net
   - kdcnu.com
   - kdf.ink
+  - kdfpy.com
   - kdgalaxy.com
   - kdgcsoft.com
   - kdhaf.com
@@ -55631,6 +55636,8 @@ domain_suffix_set:
   - kingdee.com
   - kingdee.com.tw
   - kingdee.org
+  - kingdeect.com
+  - kingdeepay.com
   - kingdeestar.com
   - kingdeeyun.com
   - kingdelgc.com
@@ -63231,6 +63238,7 @@ domain_suffix_set:
   - mingjiudu.com
   - mingjuyoupin.com
   - minglian.com
+  - mingluji.com
   - minglunlaw.com
   - minglv.cc
   - minglv.com
@@ -81417,6 +81425,7 @@ domain_suffix_set:
   - spsicloudport.com
   - spsisctgroup.com
   - spsisncl.com
+  - spsspro.com
   - spst1.com
   - spst2.com
   - spsy.org
@@ -95202,6 +95211,7 @@ domain_suffix_set:
   - xfannix.com
   - xfaqwlw.com
   - xfb315.com
+  - xfb365.com
   - xfbst.com
   - xfcjn.com
   - xfcn.com
@@ -98266,6 +98276,7 @@ domain_suffix_set:
   - xundupdf.com
   - xunfan.net
   - xunfang.com
+  - xunfeihealthcare.com
   - xunfeivr.com
   - xunfeixxj.com
   - xungejiang.com
@@ -101529,6 +101540,7 @@ domain_suffix_set:
   - yonjan.com
   - yonkersz.com
   - yonlive.com
+  - yonsuite.com
   - yonthin.com
   - yonyou.com
   - yonyouaud.com
@@ -102805,6 +102817,7 @@ domain_suffix_set:
   - yundangnet.com
   - yundaomen.com
   - yundasys.com
+  - yundeeiot.com
   - yundianseo.com
   - yundiantech.com
   - yundingdun.com

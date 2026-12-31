@@ -56,11 +56,13 @@
 +.iflybi.cn
 +.iflydatahub.com
 +.iflydocs.com
++.iflyhealth.com
 +.iflyink.com
 +.iflyinsure.cn
 +.iflyiot.com
 +.iflynote.com
 +.iflyos.cn
++.iflypix.com
 +.iflyread.cn
 +.iflyread.com
 +.iflyrec.com
@@ -137,6 +139,7 @@
 +.xunfei.cn
 +.xunfeia.com
 +.xunfeib.com
++.xunfeihealthcare.com
 +.xunfeixxj.com
 +.xx-sapce.com
 +.yanshiservice.cn

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: CnExpat 相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 376
-# TOTAL: 385
+# DOMAIN-SUFFIX: 377
+# TOTAL: 386
 # SOURCES: dlc
 
 domain_set:
@@ -394,5 +394,6 @@ domain_suffix_set:
   - webnovel.com
   - wetv.vip
   - wetvinfo.com
+  - xiaomiauto.com
   - youku.tv
   - youkuplay.com

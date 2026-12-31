@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则全集（含 GeoIP）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 108425
-# TOTAL: 108431
+# DOMAIN-SUFFIX: 108438
+# TOTAL: 108444
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -14400,6 +14400,7 @@ payload:
   - '+.bigdatasafe.org'
   - '+.bigdatastudy.net'
   - '+.bigdatawuhan.com'
+  - '+.bigdataxy.com'
   - '+.bigddg.com'
   - '+.bige0.com'
   - '+.bigecko.com'
@@ -17503,6 +17504,7 @@ payload:
   - '+.cat898.com'
   - '+.catalike.com'
   - '+.catalyst-loading.com'
+  - '+.catarc.tech'
   - '+.catcat321.com'
   - '+.catchingdoll.com'
   - '+.catchyrime.com'
@@ -31561,6 +31563,7 @@ payload:
   - '+.ezhu.com'
   - '+.ezhun.com'
   - '+.ezhupei.com'
+  - '+.ezijing.com'
   - '+.eziot.com'
   - '+.ezjhw.com'
   - '+.ezlippi.com'
@@ -48068,6 +48071,7 @@ payload:
   - '+.iflyink.com'
   - '+.iflyiot.com'
   - '+.iflynote.com'
+  - '+.iflypix.com'
   - '+.iflyread.com'
   - '+.iflyrec.com'
   - '+.iflyresearch.com'
@@ -55181,6 +55185,7 @@ payload:
   - '+.kdclub.net'
   - '+.kdcnu.com'
   - '+.kdf.ink'
+  - '+.kdfpy.com'
   - '+.kdgalaxy.com'
   - '+.kdgcsoft.com'
   - '+.kdhaf.com'
@@ -55623,6 +55628,8 @@ payload:
   - '+.kingdee.com'
   - '+.kingdee.com.tw'
   - '+.kingdee.org'
+  - '+.kingdeect.com'
+  - '+.kingdeepay.com'
   - '+.kingdeestar.com'
   - '+.kingdeeyun.com'
   - '+.kingdelgc.com'
@@ -63223,6 +63230,7 @@ payload:
   - '+.mingjiudu.com'
   - '+.mingjuyoupin.com'
   - '+.minglian.com'
+  - '+.mingluji.com'
   - '+.minglunlaw.com'
   - '+.minglv.cc'
   - '+.minglv.com'
@@ -81409,6 +81417,7 @@ payload:
   - '+.spsicloudport.com'
   - '+.spsisctgroup.com'
   - '+.spsisncl.com'
+  - '+.spsspro.com'
   - '+.spst1.com'
   - '+.spst2.com'
   - '+.spsy.org'
@@ -95194,6 +95203,7 @@ payload:
   - '+.xfannix.com'
   - '+.xfaqwlw.com'
   - '+.xfb315.com'
+  - '+.xfb365.com'
   - '+.xfbst.com'
   - '+.xfcjn.com'
   - '+.xfcn.com'
@@ -98258,6 +98268,7 @@ payload:
   - '+.xundupdf.com'
   - '+.xunfan.net'
   - '+.xunfang.com'
+  - '+.xunfeihealthcare.com'
   - '+.xunfeivr.com'
   - '+.xunfeixxj.com'
   - '+.xungejiang.com'
@@ -101521,6 +101532,7 @@ payload:
   - '+.yonjan.com'
   - '+.yonkersz.com'
   - '+.yonlive.com'
+  - '+.yonsuite.com'
   - '+.yonthin.com'
   - '+.yonyou.com'
   - '+.yonyouaud.com'
@@ -102797,6 +102809,7 @@ payload:
   - '+.yundangnet.com'
   - '+.yundaomen.com'
   - '+.yundasys.com'
+  - '+.yundeeiot.com'
   - '+.yundianseo.com'
   - '+.yundiantech.com'
   - '+.yundingdun.com'

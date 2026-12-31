@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 滴滴出行
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/f2/73/adf2737f-f578-5792-687c-de639c2fb55d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 26
-# TOTAL: 26
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 27
+# TOTAL: 27
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 domain_suffix_set:
@@ -23,6 +23,7 @@ domain_suffix_set:
   - didimobility.co.jp
   - didimobility.com
   - didiopenapi.com
+  - didipayment.com.cn
   - didiqiche.com
   - didistatic.com
   - diditaxi.com

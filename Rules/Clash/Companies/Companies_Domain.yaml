@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7541
-# TOTAL: 7594
+# DOMAIN-SUFFIX: 7543
+# TOTAL: 7596
 # SOURCES: dlc
 
 payload:
@@ -266,6 +266,7 @@ payload:
   - '+.adobetechcommdemo.com'
   - '+.adobexdplatform.com'
   - '+.adsadvisor.io'
+  - '+.adsbygoogle.com'
   - '+.adsense.com'
   - '+.adsensecustomsearchads.com'
   - '+.adsenseformobileapps.com'
@@ -3601,6 +3602,7 @@ payload:
   - '+.googlefiber.com'
   - '+.googlefiber.net'
   - '+.googlefinland.com'
+  - '+.googlegroups.com'
   - '+.googlemail.com'
   - '+.googlemaps.com'
   - '+.googleoptimize-cn.com'

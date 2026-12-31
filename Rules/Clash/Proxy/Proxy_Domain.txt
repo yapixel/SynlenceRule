@@ -1005,6 +1005,7 @@
 +.ads-pixiv.net
 +.ads-twitter.com
 +.adsadvisor.io
++.adsbygoogle.com
 +.adsense.com
 +.adsensecustomsearchads.com
 +.adsenseformobileapps.com
@@ -4204,6 +4205,7 @@
 +.blurams.com
 +.blylq.buzz
 +.blz-contentstack.com
++.blzstatic.com
 +.bm-bank.ru
 +.bmdru.com
 +.bmfinn.com
@@ -18786,6 +18788,7 @@
 +.nudelive.com
 +.nudematurewomenpics.com
 +.nudemilfporn.com
++.nudeov.com
 +.nudes7.com
 +.nudespree.com
 +.nudeteen.org
@@ -20865,6 +20868,7 @@
 +.prostores.com
 +.prostudiobeatscybersale.com
 +.prothots.com
++.protobuf.dev
 +.proton.me
 +.protondb.com
 +.protonmail.ch
@@ -22192,6 +22196,7 @@
 +.screenwisetrendspanel.com
 +.screw-my-wife.com
 +.scribd.com
++.scriptcat.org
 +.scripts-for-ucoz.ru
 +.scriptspot.com
 +.scrolller.com
@@ -27551,6 +27556,7 @@
 +.wordpress.tv
 +.work2icu.org
 +.workatruna.com
++.workbuddy.ai
 +.workerdemo.org.hk
 +.workerempowerment.org
 +.workers.dev

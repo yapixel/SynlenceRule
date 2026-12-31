@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 暴雪娱乐
 # ICON: https://www.google.com/s2/favicons?domain_url=battle.net&sz=256
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 41
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 42
 # IP-CIDR: 23
-# TOTAL: 64
+# TOTAL: 65
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 no_resolve: true
@@ -28,6 +28,7 @@ domain_suffix_set:
   - blzmedia-a.akamaihd.net
   - blznav.akamaized.net
   - blzstatic.cn
+  - blzstatic.com
   - bnet.163.com
   - bnetcmsus-a.akamaihd.net
   - bnetproduct-a.akamaihd.net

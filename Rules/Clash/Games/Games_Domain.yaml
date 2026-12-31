@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 CategoryGames!cn（DLC @cn 属性分类：游戏）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 95
-# DOMAIN-SUFFIX: 807
-# TOTAL: 902
+# DOMAIN-SUFFIX: 808
+# TOTAL: 903
 # SOURCES: dlc
 
 payload:
@@ -165,6 +165,7 @@ payload:
   - '+.bluearchive-cn.com'
   - '+.bluearchive.jp'
   - '+.blz-contentstack.com'
+  - '+.blzstatic.com'
   - '+.bohemia.net'
   - '+.boombeach.com'
   - '+.bowsersinsidestory.com'

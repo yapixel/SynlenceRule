@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 231
-# DOMAIN-SUFFIX: 1908
-# TOTAL: 2139
+# DOMAIN-SUFFIX: 1909
+# TOTAL: 2140
 # SOURCES: dlc
 
 payload:
@@ -408,6 +408,7 @@ payload:
   - '+.bluearchive-cn.com'
   - '+.bluearchive.jp'
   - '+.blz-contentstack.com'
+  - '+.blzstatic.com'
   - '+.bnxz.net'
   - '+.bohemia.net'
   - '+.boombeach.com'

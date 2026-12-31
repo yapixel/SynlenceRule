@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 633
+# DOMAIN-SUFFIX: 634
 # URL-REGEX: 2
-# TOTAL: 690
+# TOTAL: 691
 # SOURCES: dlc
 
 domain_set:
@@ -474,6 +474,7 @@ domain_suffix_set:
   - poshtestgallery.com
   - postgresql.org
   - postman.com
+  - protobuf.dev
   - pub.dev
   - putty.org
   - pwabuilder.com

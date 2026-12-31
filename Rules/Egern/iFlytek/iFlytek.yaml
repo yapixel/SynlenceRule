@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 科大讯飞
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 152
-# TOTAL: 152
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 155
+# TOTAL: 155
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 domain_suffix_set:
@@ -67,11 +67,13 @@ domain_suffix_set:
   - iflybi.cn
   - iflydatahub.com
   - iflydocs.com
+  - iflyhealth.com
   - iflyink.com
   - iflyinsure.cn
   - iflyiot.com
   - iflynote.com
   - iflyos.cn
+  - iflypix.com
   - iflyread.cn
   - iflyread.com
   - iflyrec.com
@@ -148,6 +150,7 @@ domain_suffix_set:
   - xunfei.cn
   - xunfeia.com
   - xunfeib.com
+  - xunfeihealthcare.com
   - xunfeixxj.com
   - xx-sapce.com
   - yanshiservice.cn

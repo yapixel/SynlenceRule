@@ -1,0 +1,25 @@
+# NAME: Kingdee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kingdee 相关域名规则
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+domain_suffix_set:
+  - apusic.com
+  - bigdataxy.com
+  - cargeer.com
+  - guanyiyun.com
+  - jdy.com
+  - kdfpy.com
+  - kdzwy.com
+  - kingdee.com
+  - kingdeect.com
+  - kingdeepay.com
+  - wojiacloud.com
+  - yundeeiot.com
+  - yunzhijia.com
+  - zhihuiji.cn

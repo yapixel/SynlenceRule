@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 阿里巴巴
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/3b/1b/293b1b5b-5299-b13f-da7e-bfd31420c1ac/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-01
-# DOMAIN-SUFFIX: 1360
-# TOTAL: 1360
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 1361
+# TOTAL: 1361
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 payload:
@@ -379,6 +379,7 @@ payload:
   - '+.dvkors.com'
   - '+.e22a.com'
   - '+.edcfda.com'
+  - '+.effirst.com'
   - '+.eghimalayanak.com'
   - '+.ejhimalayanje.com'
   - '+.ele.me'

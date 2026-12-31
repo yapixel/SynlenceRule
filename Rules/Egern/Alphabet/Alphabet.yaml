@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 858
+# DOMAIN-SUFFIX: 860
 # URL-REGEX: 2
-# TOTAL: 879
+# TOTAL: 881
 # SOURCES: dlc
 
 domain_set:
@@ -44,6 +44,7 @@ domain_suffix_set:
   - admeld.com
   - admob-cn.com
   - admob.com
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -505,6 +506,7 @@ domain_suffix_set:
   - googlefiber.com
   - googlefiber.net
   - googlefinland.com
+  - googlegroups.com
   - googlemail.com
   - googlemaps.com
   - googleoptimize-cn.com

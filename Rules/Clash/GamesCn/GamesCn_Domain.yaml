@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国游戏类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 309
-# TOTAL: 311
+# DOMAIN-SUFFIX: 311
+# TOTAL: 313
 # SOURCES: dlc
 
 payload:
@@ -138,6 +138,7 @@ payload:
   - '+.huanle.com'
   - '+.hycdn.cn'
   - '+.hycdn.com'
+  - '+.hyhudong.com'
   - '+.hypergryph.cn'
   - '+.hypergryph.com'
   - '+.hypergryph.com.cn'
@@ -175,6 +176,7 @@ payload:
   - '+.mail4399.com'
   - '+.maimai.wahlap.com'
   - '+.maindown4399.com'
+  - '+.manjuu.com'
   - '+.me4399.com'
   - '+.metalrevolution.com'
   - '+.mhystatic.com'

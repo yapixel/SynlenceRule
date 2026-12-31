@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29294
+# DOMAIN-SUFFIX: 29300
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29527
+# TOTAL: 29533
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -1126,6 +1126,7 @@ domain_suffix_set:
   - ads-pixiv.net
   - ads-twitter.com
   - adsadvisor.io
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -4325,6 +4326,7 @@ domain_suffix_set:
   - blurams.com
   - blylq.buzz
   - blz-contentstack.com
+  - blzstatic.com
   - bm-bank.ru
   - bmdru.com
   - bmfinn.com
@@ -18907,6 +18909,7 @@ domain_suffix_set:
   - nudelive.com
   - nudematurewomenpics.com
   - nudemilfporn.com
+  - nudeov.com
   - nudes7.com
   - nudespree.com
   - nudeteen.org
@@ -20986,6 +20989,7 @@ domain_suffix_set:
   - prostores.com
   - prostudiobeatscybersale.com
   - prothots.com
+  - protobuf.dev
   - proton.me
   - protondb.com
   - protonmail.ch
@@ -22313,6 +22317,7 @@ domain_suffix_set:
   - screenwisetrendspanel.com
   - screw-my-wife.com
   - scribd.com
+  - scriptcat.org
   - scripts-for-ucoz.ru
   - scriptspot.com
   - scrolller.com
@@ -27672,6 +27677,7 @@ domain_suffix_set:
   - wordpress.tv
   - work2icu.org
   - workatruna.com
+  - workbuddy.ai
   - workerdemo.org.hk
   - workerempowerment.org
   - workers.dev

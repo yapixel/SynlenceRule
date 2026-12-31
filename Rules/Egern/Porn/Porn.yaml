@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryPorn（完整域名清单）与 Porn（关键词规则）
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-11-21
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 6517
+# DOMAIN-SUFFIX: 6518
 # URL-REGEX: 140
-# TOTAL: 6660
+# TOTAL: 6661
 # SOURCES: acl4ssr, dlc
 
 domain_set:
@@ -3972,6 +3972,7 @@ domain_suffix_set:
   - nudelive.com
   - nudematurewomenpics.com
   - nudemilfporn.com
+  - nudeov.com
   - nudes7.com
   - nudespree.com
   - nudeteen.org

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 888
+# DOMAIN-SUFFIX: 891
 # URL-REGEX: 1
-# TOTAL: 901
+# TOTAL: 904
 # SOURCES: dlc
 
 domain_set:
@@ -453,6 +453,7 @@ domain_suffix_set:
   - huya.com
   - hycdn.cn
   - hycdn.com
+  - hyhudong.com
   - hypercachenode.com
   - hypergryph.cn
   - hypergryph.com
@@ -600,6 +601,7 @@ domain_suffix_set:
   - manben.com
   - manbenapi.com
   - manhuaren.com
+  - manjuu.com
   - manmankan.com
   - maoer.com
   - maoercdn.com
@@ -900,6 +902,7 @@ domain_suffix_set:
   - yystatic.com
   - yystv.cn
   - yzyxgame.com
+  - zaimanhua.com
   - zcjbgame.com
   - zhanqi.tv
   - zhibo8.cc

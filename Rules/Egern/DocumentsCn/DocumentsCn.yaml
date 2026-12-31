@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国文档类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-11
-# DOMAIN-SUFFIX: 23
-# TOTAL: 23
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
 # SOURCES: dlc
 
 domain_suffix_set:
@@ -25,10 +25,13 @@ domain_suffix_set:
   - haohaodoc.com
   - jinchutou.com
   - lazyer.net
+  - lfppt.com
   - renrendoc.com
   - safewk.com
   - taodocs.com
+  - tukuppt.com
   - wenkeju.com
   - wenkub.com
+  - wykw.com
   - ypppt.com
   - zhijidoc.com

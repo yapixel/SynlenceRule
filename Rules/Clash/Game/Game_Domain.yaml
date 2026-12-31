@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryGames（内容相同，仅保留 Game）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/bb/56/84bb560c-395e-de01-128e-8bd5c1e6806b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 97
-# DOMAIN-SUFFIX: 1114
-# TOTAL: 1211
+# DOMAIN-SUFFIX: 1117
+# TOTAL: 1214
 # SOURCES: dlc
 
 payload:
@@ -240,6 +240,7 @@ payload:
   - '+.bluearchive-cn.com'
   - '+.bluearchive.jp'
   - '+.blz-contentstack.com'
+  - '+.blzstatic.com'
   - '+.bohemia.net'
   - '+.boombeach.com'
   - '+.bowsersinsidestory.com'
@@ -490,6 +491,7 @@ payload:
   - '+.hutpromos.com'
   - '+.hycdn.cn'
   - '+.hycdn.com'
+  - '+.hyhudong.com'
   - '+.hypergryph.cn'
   - '+.hypergryph.com'
   - '+.hypergryph.com.cn'
@@ -593,6 +595,7 @@ payload:
   - '+.maimai.wahlap.com'
   - '+.maindown4399.com'
   - '+.makearmanotwar.com'
+  - '+.manjuu.com'
   - '+.marioandluigidreamteam.com'
   - '+.mariobroswii.com'
   - '+.mariokart.cn'

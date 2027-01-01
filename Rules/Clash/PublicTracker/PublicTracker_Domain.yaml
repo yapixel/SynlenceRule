@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: PublicTracker 相关域名规则
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 197
-# DOMAIN-SUFFIX: 72
-# TOTAL: 269
+# DOMAIN-SUFFIX: 73
+# TOTAL: 270
 # SOURCES: dlc
 
 payload:
@@ -246,6 +246,7 @@ payload:
   - '+.nyaatracker.com'
   - '+.ohys.net'
   - '+.ololosh.space'
+  - '+.opentor.org'
   - '+.opentracker.xyz'
   - '+.opentrackr.org'
   - '+.peckservers.com'

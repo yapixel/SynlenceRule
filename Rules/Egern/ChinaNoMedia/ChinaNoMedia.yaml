@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108317
+# DOMAIN-SUFFIX: 108351
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 108374
+# TOTAL: 108408
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 no_resolve: true
@@ -5873,6 +5873,7 @@ domain_suffix_set:
   - 5dfp.com
   - 5dfsd2.com
   - 5dgz.com
+  - 5dinc.com
   - 5ding.com
   - 5dmail.net
   - 5dplay.net
@@ -9042,6 +9043,7 @@ domain_suffix_set:
   - advance.ai
   - advanced-microsemi.com
   - advanced-pneumatics.com
+  - advantagex.co
   - advertcn.com
   - adveteran.com
   - advich.com
@@ -9186,6 +9188,7 @@ domain_suffix_set:
   - agelocer.com
   - agenge.com
   - agenow.com
+  - agentos-worker.net
   - agentscope.io
   - agentyun.com
   - agentzh.org
@@ -11916,6 +11919,7 @@ domain_suffix_set:
   - attop.com
   - attri.mobi
   - attribuly.com
+  - attrifytech.com
   - atuoyi.com
   - atwbz.com
   - atyomi.com
@@ -14345,6 +14349,7 @@ domain_suffix_set:
   - bidianer.com
   - bidingxing.com
   - bidizhaobiao.com
+  - bidmatrixdsp.com
   - bidns.net
   - bidtoolads.com
   - biduo.cc
@@ -19476,6 +19481,7 @@ domain_suffix_set:
   - chiefpharma.com
   - chieftin.org
   - chietom.com
+  - chiffonmai.cloud
   - chihao.com
   - chihealbio.com
   - chiheba.com
@@ -23170,6 +23176,7 @@ domain_suffix_set:
   - comocloud.net
   - compal.com
   - companydns.com
+  - compass-fit.jp
   - compassedu.hk
   - compevt.com
   - compgoo.com
@@ -29143,6 +29150,7 @@ domain_suffix_set:
   - dwywood.com
   - dwywooden.com
   - dwz.lc
+  - dwz0.cc
   - dwzhs.com
   - dwzjd.com
   - dx-job.com
@@ -30745,6 +30753,7 @@ domain_suffix_set:
   - eoacme-dev.com
   - eoaluminium.com
   - eobuwieplonline.com
+  - eodeliver.com
   - eoeandroid.com
   - eoemarket.com
   - eoemarket.net
@@ -40691,6 +40700,7 @@ domain_suffix_set:
   - hainanruiyuan.com
   - hainanwangdai.com
   - hainanyouxi.com
+  - hainanyuanyu.com
   - hainanyuyue.com
   - hainanzuojia.com
   - hainawater.com
@@ -42158,6 +42168,7 @@ domain_suffix_set:
   - healthcareyun.com
   - healthcn.com
   - healthjd.com
+  - healthlinkiot.com
   - healthr.com
   - healthybaike.com
   - healthych.com
@@ -42711,6 +42722,7 @@ domain_suffix_set:
   - heytapimage.com
   - heytapmobi.com
   - heytapugc.com
+  - heytapvideomode.com
   - heytea-co.com
   - heytea.com
   - heythings-iot.com
@@ -45587,6 +45599,7 @@ domain_suffix_set:
   - huayun.com
   - huayunfl.com
   - huayuzj.com
+  - huazan.com
   - huazhangautomation.com
   - huazhanggroup.com
   - huazhen-gs.com
@@ -54942,6 +54955,7 @@ domain_suffix_set:
   - kanshuhai.com
   - kanshushi.com
   - kansp.com
+  - kantai8.com
   - kantao.net
   - kantianqi.net
   - kantsuu.com
@@ -57843,6 +57857,7 @@ domain_suffix_set:
   - leisu.com
   - leisu123.com
   - leisuapi.com
+  - leisudata.com
   - leisurelypanda.com
   - leitaibio.com
   - leiting.com
@@ -62863,6 +62878,8 @@ domain_suffix_set:
   - micro-game-client.com
   - micro-x.net
   - microad-cn.com
+  - microad.jp
+  - microad.net
   - microaiav.com
   - microbeee.com
   - microbell.com
@@ -63238,6 +63255,7 @@ domain_suffix_set:
   - minipacs.com
   - miniprogramadmin.com
   - minirizhi.com
+  - miniscloud.com
   - minisforum.com
   - minishops.co
   - miniso.com
@@ -64092,6 +64110,7 @@ domain_suffix_set:
   - moxuangenet.com
   - moyangmoyang.com
   - moyann.com
+  - moyincloud.com
   - moyoyo.com
   - moypk.com
   - moyubuluo.com
@@ -65263,6 +65282,7 @@ domain_suffix_set:
   - nasimobi.com
   - nasinet.com
   - naslab.club
+  - nassch.com
   - nastcorp.com
   - nasuiyile.com
   - nasyeo.com
@@ -66081,6 +66101,7 @@ domain_suffix_set:
   - nightmare.press
   - nihao.net
   - nihaoafrica.org
+  - nihaocdn.com
   - nihaodd.com
   - nihaotv.net
   - nihaotw.com
@@ -68894,6 +68915,7 @@ domain_suffix_set:
   - packsky.com
   - packtom.com
   - packty.com
+  - packyapi.com
   - pacmantwo.com
   - pacs-plus.com
   - pactera.com
@@ -72104,6 +72126,7 @@ domain_suffix_set:
   - qingyun.com
   - qingyuntrip.com
   - qingyunzu.com
+  - qingyxr.com
   - qingzhanshi.com
   - qingzhicheng.com
   - qingzhiwenku.com
@@ -74623,6 +74646,7 @@ domain_suffix_set:
   - roadsignads.com
   - roadtoempress.com
   - roadwaygroup.com
+  - roai.cloud
   - roai.shop
   - roaing.com
   - robam.com
@@ -74957,6 +74981,7 @@ domain_suffix_set:
   - rthpc.com
   - rtmap.com
   - rtmobi.cc
+  - rtnsvc.com
   - rtprc.org
   - rtrrx.com
   - rtsaas.com
@@ -77616,6 +77641,7 @@ domain_suffix_set:
   - shanglushan.com
   - shanglv51.com
   - shangnaxue.net
+  - shangou.com
   - shangpin.com
   - shangpinshou.com
   - shangpo.com
@@ -84805,6 +84831,7 @@ domain_suffix_set:
   - tebiefuza.cloud
   - tebiezhuan.com
   - teboncapital.com
+  - tec-do.com
   - tec73.com
   - tecbbs.com
   - tecenet.com
@@ -85686,6 +85713,7 @@ domain_suffix_set:
   - tianheoil.com
   - tianhepiano.com
   - tianheplaza.com
+  - tianheshiye.com
   - tianhetech.com
   - tianhongchina.com
   - tianhonglaser.com
@@ -93036,6 +93064,7 @@ domain_suffix_set:
   - wkdimg.com
   - wkdty.com
   - wkepu.com
+  - wkfm.net
   - wkhub.com
   - wkimg.com
   - wklken.me
@@ -95521,6 +95550,7 @@ domain_suffix_set:
   - xianyang888.com
   - xianyongyong.com
   - xianyouhe.com
+  - xianyu.com
   - xianyuange.com
   - xianyudanji.net
   - xianyugame.com
@@ -95842,6 +95872,7 @@ domain_suffix_set:
   - xiaopaotec.com
   - xiaopeiqing.com
   - xiaopeng.com
+  - xiaopeng.link
   - xiaophy.com
   - xiaopi.com
   - xiaopinchuxing.com
@@ -102840,6 +102871,7 @@ domain_suffix_set:
   - yunmianqian.com
   - yunmoseo.com
   - yunmoxing.com
+  - yunmu.plus
   - yunn-tech.com
   - yunna.me
   - yunnan.vip
@@ -103313,6 +103345,7 @@ domain_suffix_set:
   - yxtidc.com
   - yxtk.xyz
   - yxttzb.com
+  - yxtv.online
   - yxtvg.com
   - yxuankeji.com
   - yxun.net
@@ -107077,6 +107110,7 @@ domain_suffix_set:
   - zmnh.com
   - zmnjtwx.com
   - zmnoa.com
+  - zmoyun.com
   - zmpal.com
   - zmqdez.ru
   - zmqh.com

@@ -900,9 +900,9 @@
   "upstream": "2024-09-20"
  },
  "BankRu": {
-  "rules_hash": "26142db0c5dc9a02",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "3e43e174eb9e8c1c",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "BaoFengYingYin": {
   "rules_hash": "4ab2bebeb63990f7",
@@ -1520,9 +1520,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "91c77bafbfc4ab4e",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "933c59aa3ed6deef",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1545,19 +1545,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "e99c1b7d821e3797",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "cc93720793c173af",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "8a0bc53373ef3960",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "fad2448725604e6a",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "33fcd9841f79bd14",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "9f87314aa37a064d",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1575,9 +1575,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "73fa9f78f26e8725",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "27e740c825d05029",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -2855,9 +2855,9 @@
   "upstream": "2023-05-09"
  },
  "Finance": {
-  "rules_hash": "66d4402725481e52",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "308f2f9ed65da4a6",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "FindMy": {
   "rules_hash": "db6652ef5cfc34fb",
@@ -6320,9 +6320,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "9265a73acb00dd80",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "df317c3ef9826f19",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "ProxyGFWlist": {
   "rules_hash": "d753936f32ebca54",
@@ -6355,9 +6355,9 @@
   "upstream": "2026-01-17"
  },
  "PublicTracker": {
-  "rules_hash": "86f1af8c44b5e7f8",
-  "updated": "2026-12-24",
-  "upstream": "2026-12-24"
+  "rules_hash": "2797fd906c5ac662",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Publicdirectcdn": {
   "rules_hash": "f220399dc469bbd8",

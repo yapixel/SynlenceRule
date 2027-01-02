@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2027-01-02
+# UPSTREAM: 2027-01-02
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 907
-# TOTAL: 909
+# DOMAIN-SUFFIX: 908
+# TOTAL: 910
 # SOURCES: dlc
 
 DOMAIN,kp-config-smart-tv.akamaized.net
@@ -232,6 +232,7 @@ DOMAIN-SUFFIX,gismeteo.by
 DOMAIN-SUFFIX,gismeteo.com
 DOMAIN-SUFFIX,gismeteo.net
 DOMAIN-SUFFIX,gismeteo.st
+DOMAIN-SUFFIX,glinka.app
 DOMAIN-SUFFIX,gogettaxi.org
 DOMAIN-SUFFIX,goicq.org
 DOMAIN-SUFFIX,goodline.info
